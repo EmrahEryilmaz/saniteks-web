@@ -118,10 +118,10 @@ export default async function InsanKaynaklariPage() {
       >
         <div className="overflow-hidden rounded-sm border border-border">
           <Image
-            src="/images/careers/textile-teamwork.webp"
-            alt={t("Tekstil numunelerini birlikte inceleyen üç çalışanın temsili ekip çalışması sahnesi")}
-            width={1600}
-            height={1200}
+            src="/images/careers/textile-teamwork-2.webp"
+            alt={t("Tekstil numunelerini birlikte inceleyen iki çalışanın temsili ekip çalışması sahnesi")}
+            width={1060}
+            height={795}
             sizes="(min-width: 1440px) 590px, (min-width: 1024px) 42vw, 100vw"
             className="aspect-4/3 h-auto w-full object-cover object-center"
           />
