@@ -1,5 +1,5 @@
 import { cache } from "react";
-import { categories as baseCategories, categorySkus, type Category, type SkuEntry, type SkuIndexEntry } from "@/data/products";
+import { categories as baseCategories, categorySkus, productGroups as baseGroups, type Category, type ProductGroup, type SkuEntry, type SkuIndexEntry } from "@/data/products";
 import { getLocale, getT } from "./server";
 import { localizeDeep } from "./translate";
 
@@ -11,6 +11,15 @@ export const getCategories = cache(async (): Promise<Category[]> => {
   const t = await getT();
   return localizeDeep(baseCategories, t);
 });
+
+export const getProductGroups = cache(async (): Promise<ProductGroup[]> => {
+  const t = await getT();
+  return localizeDeep(baseGroups, t);
+});
+
+export async function getGroup(slug: string): Promise<ProductGroup | undefined> {
+  return (await getProductGroups()).find((g) => g.slug === slug);
+}
 
 export async function getCategory(slug: string): Promise<Category | undefined> {
   return (await getCategories()).find((c) => c.slug === slug);
@@ -27,7 +36,7 @@ export async function getAllSkus(): Promise<SkuIndexEntry[]> {
     category.products.flatMap((product) =>
       product.skus.map((sku) => ({
         ...sku,
-        category: { slug: category.slug, name: category.name },
+        category: { slug: category.slug, name: category.name, groupSlug: category.groupSlug },
         product: { slug: product.slug, name: product.name, categorySlug: product.categorySlug },
       })),
     ),

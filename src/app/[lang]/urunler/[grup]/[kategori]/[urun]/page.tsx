@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { categories as baseCategories, categoryHref, categorySkus, skuHref } from "@/data/products";
+import { categories as baseCategories, categoryHref, categorySkus, groupHref, skuHref } from "@/data/products";
 import { intlLocales, localizePath } from "@/i18n/config";
-import { getLocale, getSku } from "@/i18n/data";
+import { getGroup, getLocale, getSku } from "@/i18n/data";
 import { Link } from "@/i18n/Link";
 import { pageMetadata } from "@/i18n/metadata";
 import { getT } from "@/i18n/server";
@@ -18,17 +18,22 @@ import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { containerClass, cx, textLinkClass } from "@/components/ui/styles";
 
-type Props = { params: Promise<{ kategori: string; urun: string }> };
+type Props = { params: Promise<{ grup: string; kategori: string; urun: string }> };
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return baseCategories.flatMap((c) => categorySkus(c).map(({ sku }) => ({ kategori: c.slug, urun: sku.slug })));
+  return baseCategories.flatMap((c) => categorySkus(c).map(({ sku }) => ({ grup: c.groupSlug, kategori: c.slug, urun: sku.slug })));
+}
+
+async function findSku(params: Props["params"]) {
+  const { grup, kategori, urun } = await params;
+  const found = await getSku(kategori, urun);
+  return found?.category.groupSlug === grup ? found : undefined;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { kategori, urun } = await params;
-  const found = await getSku(kategori, urun);
+  const found = await findSku(params);
   if (!found) return {};
   const { category, product, sku } = found;
   const t = await getT();
@@ -43,10 +48,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 /** Product detail page of one SKU (shop-style): gallery, specs and inquiry, then group description and similar items. */
 export default async function SkuPage({ params }: Props) {
-  const { kategori, urun } = await params;
-  const found = await getSku(kategori, urun);
+  const found = await findSku(params);
   if (!found) notFound();
   const { category, product, sku } = found;
+  const group = await getGroup(category.groupSlug);
+  if (!group) notFound();
   const t = await getT();
   const locale = await getLocale();
   const intlLocale = intlLocales[locale];
@@ -55,6 +61,7 @@ export default async function SkuPage({ params }: Props) {
   const crumbs: Crumb[] = [
     { label: t("Ana Sayfa"), href: "/" },
     { label: t("Ürünler"), href: "/urunler" },
+    { label: group.name, href: groupHref(group) },
     { label: category.name, href: categoryHref(category) },
     { label: sku.name },
   ];
@@ -73,7 +80,7 @@ export default async function SkuPage({ params }: Props) {
     url: new URL(localizePath(path, locale), site.url).toString(),
     description: skuDescription(sku, product, t, intlLocale),
     brand: { "@type": "Brand", name: site.name },
-    category: `${category.name} > ${product.name}`,
+    category: `${group.name} > ${category.name} > ${product.name}`,
     ...(sku.productSize ? { size: sku.productSize } : {}),
   };
 

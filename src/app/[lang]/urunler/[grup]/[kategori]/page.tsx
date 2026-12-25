@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { categories as baseCategories, categoryHref, categorySkus, skuHref } from "@/data/products";
+import { categories as baseCategories, categoryHref, categorySkus, groupCategories, groupHref, skuHref } from "@/data/products";
 import { intlLocales, localizePath } from "@/i18n/config";
-import { getAllSkus, getCategories, getCategory, getLocale } from "@/i18n/data";
+import { getAllSkus, getCategories, getCategory, getGroup, getLocale, getProductGroups } from "@/i18n/data";
 import { pageMetadata } from "@/i18n/metadata";
 import { getT } from "@/i18n/server";
 import { site } from "@/lib/site";
@@ -18,16 +18,22 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
-type Props = { params: Promise<{ kategori: string }> };
+type Props = { params: Promise<{ grup: string; kategori: string }> };
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return baseCategories.map((c) => ({ kategori: c.slug }));
+  return baseCategories.map((c) => ({ grup: c.groupSlug, kategori: c.slug }));
+}
+
+async function findCategory(params: Props["params"]) {
+  const { grup, kategori } = await params;
+  const category = await getCategory(kategori);
+  return category?.groupSlug === grup ? category : undefined;
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const category = await getCategory((await params).kategori);
+  const category = await findCategory(params);
   if (!category) return {};
   return pageMetadata({
     title: category.name,
@@ -39,22 +45,32 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 /** Category page, shop-style: description, then every product of the category as a filterable grid of tiles. */
 export default async function CategoryPage({ params }: Props) {
-  const category = await getCategory((await params).kategori);
+  const category = await findCategory(params);
   if (!category) notFound();
   const t = await getT();
   const locale = await getLocale();
-  const categories = await getCategories();
+  const [categories, productGroups, group] = await Promise.all([getCategories(), getProductGroups(), getGroup(category.groupSlug)]);
+  if (!group) notFound();
 
   const path = categoryHref(category);
   const crumbs: Crumb[] = [
     { label: t("Ana Sayfa"), href: "/" },
     { label: t("Ürünler"), href: "/urunler" },
+    { label: group.name, href: groupHref(group) },
     { label: category.name },
   ];
   const entries = categorySkus(category);
   const groups = category.products.map((p) => ({ slug: p.slug, name: p.name, count: p.skus.length }));
   const matrices = category.products.flatMap((p) => (p.matrix ? [{ product: p, matrix: p.matrix }] : []));
-  const others = categories.filter((c) => c.slug !== category.slug);
+  // The other categories of the same group, then the other groups.
+  const others = [
+    ...groupCategories(group, categories)
+      .filter((c) => c.slug !== category.slug)
+      .map((c) => ({ key: c.slug, href: categoryHref(c), name: c.name, description: c.shortDescription, image: c.image, imageAlt: c.imageAlt, cta: undefined })),
+    ...productGroups
+      .filter((g) => g.slug !== group.slug)
+      .map((g) => ({ key: g.slug, href: groupHref(g), name: g.name, description: g.shortDescription, image: g.image, imageAlt: g.imageAlt, cta: t("Grubu inceleyin") })),
+  ];
   const [lead, ...moreIntro] = category.intro;
 
   const itemListJsonLd = {
@@ -74,7 +90,7 @@ export default async function CategoryPage({ params }: Props) {
     <>
       <PageHero
         crumbs={crumbs}
-        eyebrow={t("ÜRÜN KATEGORİSİ")}
+        eyebrow={group.name.toLocaleUpperCase(intlLocales[locale])}
         title={category.name}
         lead={lead}
         image={{ src: category.image, alt: category.imageAlt, width: 1200, height: 900, className: "aspect-4/3 h-auto w-full object-cover" }}
@@ -118,14 +134,15 @@ export default async function CategoryPage({ params }: Props) {
         <SectionHeading id="other-categories-title" eyebrow={t("DİĞER KATEGORİLER")} title={t("Diğer ürün gruplarını inceleyin.")} />
         <div className="mt-9 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {others.map((c, i) => (
-            <div key={c.slug}>
+            <div key={c.key}>
               <CategoryCard
-                href={categoryHref(c)}
+                href={c.href}
                 name={c.name}
-                description={c.shortDescription}
+                description={c.description}
                 image={c.image}
                 imageAlt={c.imageAlt}
                 number={String(i + 1).padStart(2, "0")}
+                ctaLabel={c.cta}
                 size="md"
                 sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
               />

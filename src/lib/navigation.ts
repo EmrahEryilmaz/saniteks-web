@@ -1,8 +1,8 @@
 import { corporatePages } from "@/data/corporate";
 import { privateLabelPath } from "@/data/privateLabel";
-import { categoryHref } from "@/data/products";
+import { groupHref } from "@/data/products";
 import { qualityHref, qualityPages } from "@/data/quality";
-import { getCategories, localized } from "@/i18n/data";
+import { getProductGroups, localized } from "@/i18n/data";
 import { getT } from "@/i18n/server";
 import { mainNav } from "./site";
 
@@ -13,20 +13,20 @@ export type NavEntry = NavLink & { children?: NavLink[]; activePrefix?: string }
 /** Header + mobile menu: "Kurumsal", "Ürünler" and "Kalite" open submenus. Labels in the current language. */
 export async function getHeaderNavigation(): Promise<NavEntry[]> {
   const t = await getT();
-  const [nav, corporate, quality, categories] = await Promise.all([
+  const [nav, corporate, quality, groups] = await Promise.all([
     localized(mainNav),
     localized(corporatePages),
     localized(qualityPages.map((p) => ({ slug: p.slug, label: p.label }))),
-    getCategories(),
+    getProductGroups(),
   ]);
   const catalogsLink: NavLink = { id: "catalogs", label: t("Kataloglar"), href: "/kataloglar" };
-  const privateLabelLink: NavLink = { id: "private-label", label: t("Özel Marka Üretimi"), href: privateLabelPath };
+  const privateLabelLink: NavLink = { id: "private-label", label: t("Özel Markalar"), href: privateLabelPath };
   return nav.map((item) => {
     if (item.href === "/urunler") {
       return {
         id: "products",
         ...item,
-        children: [...categories.map((c) => ({ id: c.slug, label: c.name, href: categoryHref(c) })), privateLabelLink, catalogsLink],
+        children: [...groups.map((g) => ({ id: g.slug, label: g.name, href: groupHref(g) })), privateLabelLink, catalogsLink],
       };
     }
     if (item.href.startsWith("/kurumsal")) {
@@ -44,14 +44,20 @@ export async function getHeaderNavigation(): Promise<NavEntry[]> {
   });
 }
 
-/** Footer: corporate sub-pages under "Kurumsal"; "Özel Marka Üretimi" and "Kataloglar" under "Ürünler". */
+/** Footer: corporate sub-pages under "Kurumsal"; the product groups, "Özel Markalar" and "Kataloglar" under "Ürünler". */
 export async function getFooterNavigation(): Promise<NavEntry[]> {
   const t = await getT();
-  const [nav, corporate] = await Promise.all([localized(mainNav), localized(corporatePages)]);
+  const [nav, corporate, groups] = await Promise.all([localized(mainNav), localized(corporatePages), getProductGroups()]);
   const catalogsLink: NavLink = { id: "catalogs", label: t("Kataloglar"), href: "/kataloglar" };
-  const privateLabelLink: NavLink = { id: "private-label", label: t("Özel Marka Üretimi"), href: privateLabelPath };
+  const privateLabelLink: NavLink = { id: "private-label", label: t("Özel Markalar"), href: privateLabelPath };
   return nav.map((item) => {
-    if (item.href === "/urunler") return { id: "products", ...item, children: [privateLabelLink, catalogsLink] };
+    if (item.href === "/urunler") {
+      return {
+        id: "products",
+        ...item,
+        children: [...groups.map((g) => ({ id: g.slug, label: g.name, href: groupHref(g) })), privateLabelLink, catalogsLink],
+      };
+    }
     if (item.href.startsWith("/kurumsal")) {
       return { id: "corporate", ...item, activePrefix: "/kurumsal", children: corporate.map((p) => ({ id: p.href, label: p.label, href: p.href })) };
     }

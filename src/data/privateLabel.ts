@@ -6,7 +6,7 @@
  * Company decision 2026-11-10: only the retailer names/logos are shown — no brand owners (Banat removed) and no
  * photos of customers' private-label products.
  */
-import { categories, categoryHref } from "./products";
+import { categories, categoryHref, getGroup, groupCategories } from "./products";
 
 export const privateLabelPath = "/urunler/ozel-marka-uretimi";
 
@@ -41,9 +41,8 @@ export const retailers: Retailer[] = [
   { slug: "koctas", name: "Koçtaş", segment: "Yapı market ve ev" },
 ].map((r) => ({ ...r, logo: retailerLogos[r.slug] }));
 
-/** Product groups offered for private label (raw materials are supplied unbranded, so excluded). */
-export const privateLabelCategories = categories
-  .filter((c) => c.slug !== "hammadde")
+/** Product groups offered for private label: the packaged (Sanitex) range; semi-finished goods and raw materials are not. */
+export const privateLabelCategories = groupCategories(getGroup("sanitex-urunleri")!, categories)
   .map((c) => ({ name: c.name, href: categoryHref(c), description: c.shortDescription, image: c.image, imageAlt: c.imageAlt }));
 
 export const privateLabelSteps = [

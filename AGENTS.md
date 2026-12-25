@@ -32,11 +32,14 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
 - Product studio photos (2026): `public/images/urunler/<code>-<n>.webp` (code lower-cased, dots → dashes; max 1200 px),
   listed per code in `PHOTOS` in `products.ts` (one letter per photo: P ambalaj, U ürün, C ambalaj+ürün, L kullanımda).
   A SKU with photos shows a thumbnail gallery on its product page (`ProductGallery`). The originals are on the `urun_gorselleri` branch.
-- Product data lives only in `src/data/products.ts` (Category → ProductType → Sku). Pages read from it; never duplicate it.
-- Product pages are shop-style (owner decision 2026-11-23): `/urunler/<category>` shows the description and then every
-  SKU as a tile grid (`CategoryShop` + `ShopProductCard`, product types are only filter chips); each SKU has its own
-  page `/urunler/<category>/<sku-slug>`. Product types have no page — `next.config.ts` redirects their old URLs to the
-  category (generated from `productTypePaths`); `products.ts` throws if a SKU slug equals a type slug.
+- Product data lives only in `src/data/products.ts` (ProductGroup → Category → ProductType → Sku). Pages read from it;
+  never duplicate it. Build links with `groupHref` / `categoryHref` / `skuHref`, never by hand.
+- Product pages are shop-style (owner decisions 2026-11-23, 2026-12-25): `/urunler/<group>` shows the group's
+  categories; `/urunler/<group>/<category>` shows the description and then every SKU as a tile grid (`CategoryShop` +
+  `ShopProductCard`, product types are only filter chips); each SKU has its own page `/urunler/<group>/<category>/<sku>`.
+  Product types have no page. URLs from before 2026-12-25 (`/urunler/<old-category>/…`) redirect to the new place via
+  `legacyProductRedirects` (built from `LEGACY_CATEGORY`, frozen: types added later are not listed); `products.ts` throws if
+  a SKU slug equals a type slug.
 - Site-wide constants (contact info, nav) live in `src/lib/site.ts`.
 - i18n (`src/i18n/`): routes live under `src/app/[lang]/`; `src/proxy.ts` rewrites unprefixed URLs to Turkish and sends
   first-time visitors to their browser language (not offered → English; no Accept-Language → Turkish; the choice is
@@ -57,25 +60,31 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
 ## Project decisions (keep unless the owner says otherwise)
 - No source of the live site existed; this repo is a rebuild from its HTML. Product data was transcribed from the
   February 2016 Sanifoam/Sanitex catalogue PDF (not in the repo); catalogue packshots were cut from it.
-- Scope: only the 6 product categories listed below (no detergents or personal care). Show code, size and case info; never barcodes.
+- Scope: only the product groups listed below (no detergents or personal care). Show code, size and case info; never barcodes.
 - The current range is the shipping list `saniteks ürünler.xlsx` (business data, deliberately kept out of the repo).
   Catalogue SKUs missing from it carry `madeToOrder` ("Talep üzerine üretim") via `MADE_TO_ORDER` in `products.ts`.
   Products photographed in 2026 count as current (owner's catalogue rebuild, 2026-11-17); items with only an old
   catalogue photo stay listed. Items without any photo are hidden (owner decision 2026-11-27): they stay in the data, are
-  filtered out at the end of `products.ts` (`hiddenSkuPaths`) and their URLs redirect (307) to the category.
-- "Plaka ve Rulo Ürünler" summarises the ERP felt (126.0.xxx) and non-woven cloth (800.4.xxx) roll lists as grammage ×
+  filtered out at the end of `products.ts` (`hiddenSkuPaths`) and their URLs redirect (307) to the category. Exception:
+  product types with `listWithoutPhoto` (the cut and folded bulk cloths, owner request 2026-12-25) show a placeholder.
+- Hammaddeler and the felt sheets summarise the ERP felt (126.0.xxx) and non-woven cloth (800.4.xxx) roll lists as grammage ×
   colour tables and a few varieties — never the full list, never customer prints/brands (Remax, Pure, Banat, Aro, BQ,
   Vileda), seconds or defective stock.
-- Categories (2026-11-23): Temizlik Süngerleri, Temizlik Bezleri, Ovucu Materyaller, Özel Formlu Süngerler, Doğal Ürünler
-  (natürel lifli and selülozik items only — do not call anything biodegradable/organic etc. without the owner's evidence),
-  Plaka ve Rulo Ürünler.
-- Category images are the owner's photos (2026-11-23), all in one scene style (products on travertine steps):
-  `public/images/products/kategori-<slug>-foto.webp` for the five product categories and
-  `kategori-plaka-ve-rulo-urunler-foto.webp` for `hammadde`; 4:3, used both as page hero and on cards.
-- Category slug `hammadde` is titled "Plaka ve Rulo Ürünler" (owner decision 2026-11-11; slug kept so links do not
-  break; Dökme Ürünler is currently empty because its items have no photo). Its category image is the owner's photo above; the older
-  owner photo `public/images/products/hammadde/rulo-nonwoven-kece*.webp` is kept but no longer shown on a page;
-  recoloured-photo and procedural 3D versions were rejected.
+- Product structure (owner decision 2026-12-25), "Ürünler":
+  1. Sanitex Ürünleri (`sanitex-urunleri`, the packed consumer range): Bulaşık Süngerleri (incl. natürel and selülozik
+     dish sponges), Temizlik Bezleri (incl. packed perforated roll cloths), Diğer Ürünler (scouring pads/balls, bath,
+     car, home–kitchen, selülozik bath sponges).
+  2. Yarı Mamuller: Lamine Plakalar, Keçe Plakaları, Kesilmiş ve Katlanmış Bezler (= the owner's "dökme bezler").
+  3. Hammaddeler: Rulo Temizlik Bezleri (jumbo non-woven rolls), Rulo Keçeler.
+  4. Özel Markalar → the private-label page (`privateLabelPath`).
+  The former categories (Temizlik Süngerleri, Ovucu Materyaller, Özel Formlu Süngerler, Doğal Ürünler, "Plaka ve Rulo
+  Ürünler" = `hammadde`) no longer exist; do not call anything biodegradable/organic etc. without the owner's evidence.
+- Category images: the owner's travertine-step photos (`public/images/products/kategori-*-foto.webp`, 2026-11-23) for
+  Bulaşık Süngerleri, Temizlik Bezleri, Diğer Ürünler and the Hammaddeler group; the other categories use existing
+  photos (`hammadde/*`, `corporate/converting-robot.webp`) or are composed from 2026 packshots (`kesilmis-katlanmis-bezler.webp`). The Sanitex group image
+  `sanitex-urunleri-paketler.webp` is composed from 2026 packshots (no barcodes visible). The older owner photo
+  `public/images/products/hammadde/rulo-nonwoven-kece*.webp` is kept but not shown; recoloured-photo and procedural 3D
+  versions were rejected.
 - Kalite menu (owner decision 2026-11-23): one page `/kalite/politikalarimiz` holds the quality, environment and OHS
   policies (anchors `#kalite-politikamiz`, `#cevre-politikamiz`, `#isg-politikamiz`; the old single pages redirect there
   via `mergedPolicyPaths` in `src/data/quality.ts`), plus Şikâyet Prosedürleri and Kalite Belgelerimiz.

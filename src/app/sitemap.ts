@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { kvkkNotice } from "@/components/legal/kvkk";
-import { categories, categoryHref, categorySkus, skuHref } from "@/data/products";
+import { categories, categoryHref, categorySkus, groupHref, productGroups, skuHref } from "@/data/products";
 import { qualityHref, qualityPages } from "@/data/quality";
 import { localizePath, locales } from "@/i18n/config";
 import { site } from "@/lib/site";
@@ -25,10 +25,13 @@ const staticRoutes: Entry[] = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const productRoutes: Entry[] = categories.flatMap((category) => [
+  const productRoutes: Entry[] = [
+    ...productGroups.map((group) => ({ path: groupHref(group), priority: 0.8, changeFrequency: "monthly" }) satisfies Entry),
+    ...categories.flatMap((category) => [
     { path: categoryHref(category), priority: 0.8, changeFrequency: "monthly" } satisfies Entry,
-    ...categorySkus(category).map(({ sku }) => ({ path: skuHref(category.slug, sku.slug), priority: 0.6, changeFrequency: "monthly" }) satisfies Entry),
-  ]);
+      ...categorySkus(category).map(({ sku }) => ({ path: skuHref(category.slug, sku.slug), priority: 0.6, changeFrequency: "monthly" }) satisfies Entry),
+    ]),
+  ];
 
   // Every page in every language, each entry listing its language versions (hreflang).
   return [...staticRoutes, ...productRoutes].flatMap(({ path, priority, changeFrequency }) => {

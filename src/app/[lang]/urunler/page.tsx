@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { categoryHref, skuHref } from "@/data/products";
+import { categoryHref, groupCategories, groupHref, skuHref } from "@/data/products";
 import { intlLocales } from "@/i18n/config";
-import { getAllSkus, getCategories, getLocale, localized } from "@/i18n/data";
+import { getAllSkus, getCategories, getLocale, getProductGroups, localized } from "@/i18n/data";
 import { Link } from "@/i18n/Link";
 import { pageMetadata } from "@/i18n/metadata";
 import { getT } from "@/i18n/server";
@@ -28,23 +28,18 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({
     title: t("Ürünler"),
     description: t(
-      "Saniteks temizlik süngerleri, temizlik bezleri, ovucu materyaller, özel formlu süngerler, doğal ürünler ile rulo non-woven temizlik bezi ve ovucu keçe ürün gruplarını keşfedin.",
+      "Saniteks ürünleri: Sanitex bulaşık süngerleri ve temizlik bezleri, lamine ve keçe plakalar, kesilmiş bezler, rulo non-woven temizlik bezi ve ovucu keçe ile özel marka üretimi.",
     ),
     path: PATH,
   });
 }
 
-/** Grid rhythm for six categories: 7/5 · 5/7 · 6/6. */
-const cardSpans = ["lg:col-span-7", "lg:col-span-5", "lg:col-span-5", "lg:col-span-7", "lg:col-span-6", "lg:col-span-6"];
-const wide = "(min-width: 1024px) 58vw, (min-width: 768px) 50vw, 100vw";
-const narrow = "(min-width: 1024px) 42vw, (min-width: 768px) 50vw, 100vw";
-const half = "(min-width: 1024px) 50vw, (min-width: 768px) 50vw, 100vw";
-const cardSizes = [wide, narrow, narrow, wide, half, half];
+const cardSizes = "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw";
 
 export default async function ProductsPage() {
   const t = await getT();
   const locale = await getLocale();
-  const categories = await getCategories();
+  const [categories, groups] = await Promise.all([getCategories(), getProductGroups()]);
   const retailers = await localized(baseRetailers);
   const crumbs: Crumb[] = [{ label: t("Ana Sayfa"), href: "/" }, { label: t("Ürünler") }];
   const retailerList = new Intl.ListFormat(intlLocales[locale], { style: "long", type: "conjunction" }).format(retailers.map((r) => r.name));
@@ -85,29 +80,44 @@ export default async function ProductsPage() {
         </div>
       </Section>
 
-      <Section labelledBy="product-catalog-title" tone="muted">
-        <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-14">
-          <SectionHeading id="product-catalog-title" eyebrow={t("KATEGORİLER")} title={t("Ürün gruplarımızı keşfedin.")} />
-          <p className="max-w-lg text-base leading-7 text-muted-foreground">
-            {t("Temizlik rutinlerinden farklı uygulama alanlarına uzanan temel ürün gruplarımız.")}
-          </p>
-        </div>
-        <div className="mt-9 grid gap-5 md:grid-cols-2 lg:grid-cols-12 lg:gap-6">
-          {categories.map((c, i) => (
-            <div key={c.slug} className={cardSpans[i] ?? "lg:col-span-6"}>
-              <CategoryCard
-                href={categoryHref(c)}
-                name={c.name}
-                description={c.shortDescription}
-                image={c.image}
-                imageAlt={c.imageAlt}
-                number={String(i + 1).padStart(2, "0")}
-                sizes={cardSizes[i]}
-              />
+      {groups.map((group, gi) => {
+        const number = String(gi + 1).padStart(2, "0");
+        return (
+          <Section key={group.slug} labelledBy={`${group.slug}-title`} tone={gi % 2 === 0 ? "muted" : undefined}>
+            <div className="grid gap-5 lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-14">
+              <div>
+                <Eyebrow variant="line" index={number}>{t("ÜRÜN GRUBU")}</Eyebrow>
+                <h2 id={`${group.slug}-title`} className={headingLgClass}>
+                  <Link href={groupHref(group)} className={cx(textLinkClass, "text-foreground no-underline hover:text-link")}>
+                    {group.name}
+                  </Link>
+                </h2>
+              </div>
+              <div>
+                <p className="max-w-lg text-base leading-7 text-muted-foreground">{group.shortDescription}</p>
+                <ArrowLink href={groupHref(group)} className="mt-3">
+                  {t("Grubu inceleyin")}
+                </ArrowLink>
+              </div>
             </div>
-          ))}
-        </div>
-      </Section>
+            <div className="mt-9 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {groupCategories(group, categories).map((c, i) => (
+                <CategoryCard
+                  key={c.slug}
+                  href={categoryHref(c)}
+                  name={c.name}
+                  description={c.shortDescription}
+                  image={c.image}
+                  imageAlt={c.imageAlt}
+                  number={String(i + 1).padStart(2, "0")}
+                  size="md"
+                  sizes={cardSizes}
+                />
+              ))}
+            </div>
+          </Section>
+        );
+      })}
 
       <Section
         labelledBy="pl-teaser-title"
@@ -115,7 +125,7 @@ export default async function ProductsPage() {
         containerClassName="grid items-end gap-8 lg:grid-cols-[1fr_auto] lg:gap-16"
       >
         <div>
-          <Eyebrow variant="dark">{t("ÖZEL MARKA ÜRETİMİ")}</Eyebrow>
+          <Eyebrow variant="dark">{`${String(groups.length + 1).padStart(2, "0")} / ${t("ÖZEL MARKALAR")}`}</Eyebrow>
           <h2 id="pl-teaser-title" className={headingHomeClass}>
             {t("Perakende zincirlerinin kendi markalarıyla.")}
           </h2>
