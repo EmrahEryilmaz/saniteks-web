@@ -1,11 +1,6 @@
 import type { Metadata } from "next";
-import { AboutSection } from "@/components/home/AboutSection";
-import { ApproachSection } from "@/components/home/ApproachSection";
-import { ContactSection } from "@/components/home/ContactSection";
-import { HeroSlider } from "@/components/home/HeroSlider";
-import { heroSlides } from "@/components/home/heroSlides";
-import { ProductGroupsSection } from "@/components/home/ProductGroupsSection";
-import { SustainabilitySection } from "@/components/home/SustainabilitySection";
+import { HomeHero } from "@/components/home/HomeHero";
+import { homeHero } from "@/components/home/homeHeroContent";
 import { localized } from "@/i18n/data";
 import { pageMetadata } from "@/i18n/metadata";
 import { getT } from "@/i18n/server";
@@ -24,17 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return { ...base, title: { absolute: title }, openGraph: { ...base.openGraph, title }, twitter: { ...base.twitter, title } };
 }
 
+/** Home page (owner decision 2026-12-25): a single static hero; the footer follows it. */
 export default async function HomePage() {
-  const t = await getT();
-  const slides = await localized(heroSlides);
-  return (
-    <>
-      <HeroSlider title={t("Saniteks temizlik çözümleri")} slides={slides} />
-      <AboutSection />
-      <ProductGroupsSection />
-      <ApproachSection />
-      <SustainabilitySection />
-      <ContactSection />
-    </>
-  );
+  return <HomeHero hero={await localized(homeHero)} />;
 }

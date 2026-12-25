@@ -103,7 +103,7 @@ export default async function RootLayout({ children, params }: { children: React
             {t("Ana içeriğe geç")}
           </a>
           <Header />
-          <main id="main-content" tabIndex={-1} className="min-w-0 flex-1 pt-24 outline-none has-[#hero-slider]:pt-0">
+          <main id="main-content" tabIndex={-1} className="min-w-0 flex-1 pt-24 outline-none has-[#home-hero]:pt-0">
             {children}
           </main>
           <Footer />

@@ -111,9 +111,6 @@
   "{label}: ürün grubuna göre süz": [
     "src/components/products/CategoryShop.tsx"
   ],
-  "{name} — İnceleyin": [
-    "src/components/home/ProductGroupsSection.tsx"
-  ],
   "{name} için bilgi alın": [
     "src/components/products/ShopProductCard.tsx"
   ],
@@ -567,9 +564,6 @@
   "A101": [
     "data:privateLabel"
   ],
-  "Açık iletişim": [
-    "src/components/home/ApproachSection.tsx"
-  ],
   "Açık Pozisyonlar": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
@@ -879,15 +873,8 @@
   "bize sorun": [
     "src/components/products/SkuSearch.tsx"
   ],
-  "Bize ulaşın": [
-    "data:heroSlides"
-  ],
   "Bize yazın": [
-    "src/components/contact/ContactForm.tsx",
-    "src/components/home/ContactSection.tsx"
-  ],
-  "Bizi arayın": [
-    "src/components/home/ContactSection.tsx"
+    "src/components/contact/ContactForm.tsx"
   ],
   "Bordo": [
     "data:categories"
@@ -915,9 +902,6 @@
   ],
   "Bu site": [
     "data:corporate"
-  ],
-  "BUGÜNDEN YARINA": [
-    "src/components/home/SustainabilitySection.tsx"
   ],
   "Bulaşık Kurutma Süngeri": [
     "data:categories"
@@ -1063,9 +1047,6 @@
   "ÇÖZÜM ORTAKLARIMIZ": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
-  "Çözüm, doğru\nmalzemeyle başlar.": [
-    "data:heroSlides"
-  ],
   "Çuval içi adet": [
     "src/components/products/format.ts"
   ],
@@ -1111,9 +1092,6 @@
   "Desenli Bulaşık Altlığı: ürün": [
     "data:categories"
   ],
-  "Detaylara özen": [
-    "src/components/home/ApproachSection.tsx"
-  ],
   "Diğer": [
     "src/components/contact/ContactForm.tsx"
   ],
@@ -1153,9 +1131,6 @@
   ],
   "Doğaya atılmış PET şişelerden çıkan liflerin beyaz polyester yalıtım rulosuna dönüşümünü gösteren görsel": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
-  ],
-  "DOKU. İŞLEV. ÖZEN.": [
-    "src/components/home/AboutSection.tsx"
   ],
   "DOKÜMAN TALEBİ": [
     "src/app/[lang]/kataloglar/page.tsx"
@@ -1532,16 +1507,10 @@
     "data:categories",
     "data:privateLabel"
   ],
-  "Günlük temizlikten farklı kullanım alanlarına uzanan ürün seçeneklerimizi keşfedin. Saniteks ile ihtiyacınıza uygun ürünler üzerine konuşalım, birlikte çözüm geliştirelim.": [
-    "src/components/home/AboutSection.tsx"
-  ],
   "Günlük yaşam için temizlik çözümleri": [
     "data:siteText",
     "src/app/[lang]/layout.tsx",
     "src/i18n/metadata.ts"
-  ],
-  "GÜNLÜK YAŞAMIN İÇİNDE": [
-    "data:heroSlides"
   ],
   "Güven": [
     "src/app/[lang]/insan-kaynaklari/page.tsx",
@@ -1559,9 +1528,6 @@
   ],
   "Hammaddeden ambalajlı ürüne: non-woven keçe ve temizlik bezi üretimi, laminasyon, kesim, konverting ve paketleme adımlarını kendi üretimimizde bir araya getiriyoruz.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
-  ],
-  "Hareket azaltma tercihi nedeniyle otomatik geçiş kapalı": [
-    "src/components/home/HeroSlider.tsx"
   ],
   "Haritada göster": [
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
@@ -1599,14 +1565,8 @@
   "Her aşamada amaca uygunluğu ve özeni birlikte gözetmek.": [
     "src/components/corporate/AboutSections.tsx"
   ],
-  "Her çözümün başlangıcında kullanım alanını ve beklentileri birlikte ele almak var.": [
-    "src/components/home/ApproachSection.tsx"
-  ],
-  "Her dokuda özen. Her adımda çözüm.": [
-    "src/components/home/AboutSection.tsx"
-  ],
   "Her gün için\ndoğru bir dokunuş.": [
-    "data:heroSlides"
+    "data:homeHero"
   ],
   "Her iki ürün de günlük ev temizliğinde farklı yüzeylere eşlik edecek şekilde tekli ve çok renkli paketlerle sunulur.": [
     "data:categories"
@@ -1644,27 +1604,12 @@
   "İhtiyaca göre": [
     "data:categories"
   ],
-  "İhtiyaca göre şekillenen ürünler.": [
-    "src/components/home/ProductGroupsSection.tsx"
-  ],
-  "İHTİYACA ODAKLANAN SEÇENEKLER": [
-    "data:heroSlides"
-  ],
-  "İhtiyaca uygun ürün seçimi ve bilinçli kullanım üzerine birlikte düşünelim. Sürdürülebilirlik konusundaki sorularınız ve iş birliği önerileriniz için bize ulaşın.": [
-    "src/components/home/SustainabilitySection.tsx"
-  ],
-  "İhtiyacı anlamak": [
-    "src/components/home/ApproachSection.tsx"
-  ],
   "İhtiyacınıza uygun çözümü konuşalım.": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
     "src/app/[lang]/kurumsal/hakkinda/page.tsx"
   ],
   "İhtiyacınıza uygun seçenekleri birlikte değerlendirelim.": [
     "src/app/[lang]/urunler/page.tsx"
-  ],
-  "İhtiyacınızı birlikte değerlendirelim.": [
-    "src/components/home/ContactSection.tsx"
   ],
   "İhtiyaç ve ürün seçimi": [
     "data:privateLabel"
@@ -1733,9 +1678,6 @@
     "src/app/[lang]/urunler/[kategori]/page.tsx",
     "src/app/[lang]/urunler/page.tsx"
   ],
-  "İLETİŞİME GEÇİN": [
-    "src/components/home/ContactSection.tsx"
-  ],
   "İlgili kişinin hakları": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
   ],
@@ -1747,9 +1689,6 @@
   ],
   "İncele": [
     "src/components/products/ShopProductCard.tsx"
-  ],
-  "İnceleyin": [
-    "src/components/home/ProductGroupsSection.tsx"
   ],
   "İndirim marketi": [
     "data:privateLabel"
@@ -1993,9 +1932,6 @@
   ],
   "Kendi adını taşıyan markanın yanı sıra STAR ve Blues markalarıyla bulaşık, banyo ve oto süngerleri üretir. Mikrofiber temizlik bezleri, ovucu keçeler ve çelik ovma telleri ile geniş bir evsel ve endüstriyel temizlik ürün gamı sunar.": [
     "data:corporate"
-  ],
-  "Kendi tesisimizde ürettiğimiz hammaddeleri ihtiyacınıza göre birlikte değerlendirelim.": [
-    "data:heroSlides"
   ],
   "Kendi tesisimizde ürettiğimiz, rulo halinde non-woven temizlik bezi ve ovucu keçe ile plaka ürünler.": [
     "data:categories"
@@ -2373,11 +2309,8 @@
   "Mutfak, banyo ve hassas yüzey ayrımı": [
     "data:categories"
   ],
-  "Mutfakta birlikte bulaşık yıkayıp kurulayan anne ve iki çocuğu": [
-    "data:heroSlides"
-  ],
   "Mutfakta bulaşık yıkarken kızının burnuna süngerle dokunan anne": [
-    "data:heroSlides"
+    "data:homeHero"
   ],
   "Müşteri beklentisine uygun üretim": [
     "data:quality"
@@ -2478,12 +2411,6 @@
   ],
   "Oto süngerleri, köşesiz oval formu ve iri gözenekli yapısıyla araç gövdesi gibi geniş ve kavisli yüzeylerin yıkanmasına yöneliktir.": [
     "data:categories"
-  ],
-  "Otomatik geçişi başlat": [
-    "src/components/home/HeroSlider.tsx"
-  ],
-  "Otomatik geçişi durdur": [
-    "src/components/home/HeroSlider.tsx"
   ],
   "otomatik sistemlerle analiz sonucunun aleyhinize olmasına itiraz etme,": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
@@ -2608,9 +2535,6 @@
   "Önce insan, önce güvenlik.": [
     "data:quality"
   ],
-  "Önceki slayt": [
-    "src/components/home/HeroSlider.tsx"
-  ],
   "Önceliklerimiz": [
     "data:quality"
   ],
@@ -2639,7 +2563,6 @@
   ],
   "Özel Marka Üretimi": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
-    "src/components/home/ProductGroupsSection.tsx",
     "src/lib/navigation.ts"
   ],
   "ÖZEL MARKA ÜRETİMİ": [
@@ -2898,9 +2821,6 @@
     "src/components/layout/Footer.tsx",
     "src/components/layout/Header.tsx"
   ],
-  "SANİTEKS HAKKINDA": [
-    "src/components/home/AboutSection.tsx"
-  ],
   "Saniteks için bu yaklaşımın odağında, ihtiyaca uygun ürünleri düşünmek, kaynakları bilinçli kullanmak ve gelişime açık alanları belirlemek yer alır.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
@@ -2921,9 +2841,6 @@
   ],
   "Saniteks temizlik bezleri, süngerleri ve malzeme seçeneklerini keşfedin. Ürünler ve iş birliği için bizimle iletişime geçin.": [
     "src/app/[lang]/layout.tsx",
-    "src/app/[lang]/page.tsx"
-  ],
-  "Saniteks temizlik çözümleri": [
     "src/app/[lang]/page.tsx"
   ],
   "Saniteks temizlik süngerleri, temizlik bezleri, ovucu materyaller, özel formlu süngerler, doğal ürünler ile rulo non-woven temizlik bezi ve ovucu keçe ürün gruplarını keşfedin.": [
@@ -2965,12 +2882,6 @@
   "Saniteks; A101, BİM, FİLE, ŞOK, Metro, Gratis, CarrefourSA ve Koçtaş için zincirlerin kendi markalarıyla temizlik süngeri, bez ve ovucu ürünler üretir.": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
-  "Saniteks’i keşfedin": [
-    "src/components/home/HeroSlider.tsx"
-  ],
-  "Saniteks’i tanıyın": [
-    "data:heroSlides"
-  ],
   "Saniteks’in çalışma yaklaşımını ve çalışma kültürünü keşfedin. Açık pozisyonlar ve genel başvuru olanakları hakkında bilgi edinin.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
@@ -3011,9 +2922,7 @@
     "data:categories"
   ],
   "Sarı, mavi, pembe ve gri non-woven temizlik bezi ruloları ile yeşil, mor, fuşya ve kenevir renginde ovucu keçe ruloları": [
-    "data:heroSlides",
-    "src/app/[lang]/kabiliyetler/page.tsx",
-    "src/components/home/SustainabilitySection.tsx"
+    "src/app/[lang]/kabiliyetler/page.tsx"
   ],
   "Satın alma yeri ve tarihi": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -3123,29 +3032,8 @@
   "Siyah 3'lü Ovma Fiberi (Simli): ürün": [
     "data:categories"
   ],
-  "Slayt": [
-    "src/components/home/HeroSlider.tsx"
-  ],
-  "Slayt {index} / {total}: {title}": [
-    "src/components/home/HeroSlider.tsx"
-  ],
-  "Slayt gösterisi": [
-    "src/components/home/HeroSlider.tsx"
-  ],
-  "Slayt seçimi": [
-    "src/components/home/HeroSlider.tsx"
-  ],
-  "Slayta git: {number}": [
-    "src/components/home/HeroSlider.tsx"
-  ],
   "Son güncelleme:": [
     "src/components/legal/LegalDocument.tsx"
-  ],
-  "Sonraki slayt": [
-    "src/components/home/HeroSlider.tsx"
-  ],
-  "Soruları dinleyen, bilgi paylaşımını önemseyen bir iş birliği yaklaşımı.": [
-    "src/components/home/ApproachSection.tsx"
   ],
   "Sorumlu Üretim": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -3228,9 +3116,6 @@
   ],
   "Su Yönetimi": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
-  ],
-  "Suya düşerek sıçratan sarı gövdeli, yeşil keçeli bulaşık süngeri": [
-    "src/components/home/AboutSection.tsx"
   ],
   "Suyun değerini gözetmek, kullanım ihtiyacını anlamak ve verimlilik olanaklarını gözden geçirmek.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -3397,8 +3282,7 @@
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
   "SÜRDÜRÜLEBİLİRLİK": [
-    "src/app/[lang]/kalite/[slug]/page.tsx",
-    "src/components/home/SustainabilitySection.tsx"
+    "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
   "SÜRDÜRÜLEBİLİRLİK HEDEFLERİ": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -3553,10 +3437,7 @@
     "data:quality"
   ],
   "TEMİZLİĞE ÖZEN KATIYORUZ": [
-    "data:heroSlides"
-  ],
-  "Temizliğin her\nadımında yanınızda.": [
-    "data:heroSlides"
+    "data:homeHero"
   ],
   "Temizlik bezi gramaj ve renk seçenekleri": [
     "data:categories"
@@ -3579,12 +3460,6 @@
   ],
   "Temizlik rutinlerinden farklı uygulama alanlarına uzanan temel ürün gruplarımız.": [
     "src/app/[lang]/urunler/page.tsx"
-  ],
-  "Temizlik rutinlerine eşlik eden bez ve sünger seçeneklerini tanıyın.": [
-    "data:heroSlides"
-  ],
-  "Temizlik rutinlerine eşlik eden ürünlerden doğal ürünlere, kendi tesisimizde ürettiğimiz rulo ve plaka ürünlerden perakende zincirleri için özel marka üretimine uzanan seçenekler.": [
-    "src/components/home/ProductGroupsSection.tsx"
   ],
   "Temizlik süngerleri": [
     "data:capabilities"
@@ -3695,8 +3570,7 @@
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
   "Üretim hattında ilerleyen sarı gövdeli, yeşil keçeli bulaşık süngerleri": [
-    "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
-    "src/components/home/ProductGroupsSection.tsx"
+    "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
   "Üretim hattında ilerleyen sarı-yeşil bulaşık süngerleri": [
     "data:corporate"
@@ -3772,8 +3646,7 @@
     "src/app/[lang]/kataloglar/page.tsx"
   ],
   "ÜRÜN GRUPLARIMIZ": [
-    "src/app/[lang]/urunler/page.tsx",
-    "src/components/home/ProductGroupsSection.tsx"
+    "src/app/[lang]/urunler/page.tsx"
   ],
   "Ürün gruplarımız hakkında bilgi almak ve kullanım ihtiyacınızı paylaşmak için ekibimize ulaşın.": [
     "src/app/[lang]/urunler/page.tsx"
@@ -3821,9 +3694,6 @@
   "Ürün seçiminde dikkatli bir değerlendirme.": [
     "src/app/[lang]/urunler/page.tsx"
   ],
-  "Ürün seçiminde işlevi, kullanım deneyimini ve detayları bir arada düşünmek.": [
-    "src/components/home/ApproachSection.tsx"
-  ],
   "Ürün tipi, ölçü, keçe ve sünger rengi ile paket içeriği raf ve fiyat hedefinize göre birlikte belirlenir.": [
     "data:privateLabel"
   ],
@@ -3865,9 +3735,6 @@
   "Ürünleri tekli paketten 12'li askılı karta kadar farklı ambalajlarda hazırlıyoruz.": [
     "data:capabilities"
   ],
-  "Ürünlerimiz hakkında bilgi almak ve iş birliği olanaklarını konuşmak için ekibimize ulaşın.": [
-    "src/components/home/ContactSection.tsx"
-  ],
   "Ürünlerimiz rulo ve plaka formunda hazırlanabilir. Gramaj, kalınlık, renk ve ölçü gibi özellikler ihtiyaca göre birlikte değerlendirilir.": [
     "data:categories"
   ],
@@ -3881,8 +3748,7 @@
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
   ],
   "Ürünlerimizi keşfedin": [
-    "data:heroSlides",
-    "src/components/home/AboutSection.tsx"
+    "data:homeHero"
   ],
   "Ürünlerimizin üretimi, ISO 9001 kalite yönetim sistemi standardı çerçevesinde yürütülür.": [
     "data:quality"
@@ -3892,9 +3758,6 @@
   ],
   "Ürünün kullanım amacına uygunluğunu ve süreçteki iyileştirme alanlarını değerlendirmek.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
-  ],
-  "Ürünün ötesinde, ortak bir anlayış.": [
-    "src/components/home/ApproachSection.tsx"
   ],
   "Üst üste dizilmiş mor, mavi, yeşil, sarı ve kırmızı ovucu keçeler": [
     "data:categories"
@@ -3927,14 +3790,10 @@
     "data:quality"
   ],
   "YAKLAŞIMIMIZ": [
-    "src/app/[lang]/surdurulebilirlik/page.tsx",
-    "src/components/home/ApproachSection.tsx"
+    "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
   "Yaklaşımımız hakkında sorularınız ve iş birliği önerileriniz için bize ulaşın.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
-  ],
-  "Yaklaşımımızı keşfedin": [
-    "src/components/home/SustainabilitySection.tsx"
   ],
   "Yan yana dizilmiş dokuz renkte dar en ovucu keçe ruloları": [
     "data:categories"
@@ -3958,8 +3817,7 @@
     "data:categories"
   ],
   "Yarına, bugünden bir özen.": [
-    "src/app/[lang]/kalite/[slug]/page.tsx",
-    "src/components/home/SustainabilitySection.tsx"
+    "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
   "Yasal": [
     "src/components/layout/Footer.tsx"
@@ -3968,7 +3826,7 @@
     "data:quality"
   ],
   "Yaşamın içinden gelen ihtiyaçlara, özenle düşünülen temizlik çözümleri.": [
-    "data:heroSlides"
+    "data:homeHero"
   ],
   "Yaşanan sorunun kısa açıklaması": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
