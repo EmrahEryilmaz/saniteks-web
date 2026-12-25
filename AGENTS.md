@@ -74,7 +74,7 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
   `kategori-plaka-ve-rulo-urunler-foto.webp` for `hammadde`; 4:3, used both as page hero and on cards.
 - Category slug `hammadde` is titled "Plaka ve Rulo Ürünler" (owner decision 2026-11-11; slug kept so links do not
   break; Dökme Ürünler is currently empty because its items have no photo). Its category image is the owner's photo above; the older
-  owner photo `public/images/products/hammadde/rulo-nonwoven-kece*.webp` is still used on the home page and elsewhere;
+  owner photo `public/images/products/hammadde/rulo-nonwoven-kece*.webp` is kept but no longer shown on a page;
   recoloured-photo and procedural 3D versions were rejected.
 - Kalite menu (owner decision 2026-11-23): one page `/kalite/politikalarimiz` holds the quality, environment and OHS
   policies (anchors `#kalite-politikamiz`, `#cevre-politikamiz`, `#isg-politikamiz`; the old single pages redirect there
@@ -92,6 +92,11 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
   The live site still has the green version — never bring it back. Files: `public/images/logo/saniteks-logo.png`,
   `public/images/icons/saniteks-*.png` and `src/app/favicon.ico` (favicons transparent; the Apple touch icon keeps a white
   background). Never serve anything under `/icons/`: on the Plesk/Apache host it is a server-wide alias to Apache's icons.
+- Corporate (owner decisions 2026-12-25): `/kurumsal/hakkinda` shows only the hero and "Tarihçe & gelişim". The İstanbul
+  office is called "Genel Merkez" (never "Merkez Ofis"), postal code 34212; the plant address starts with "Sakarya 2. Organize
+  Sanayi Bölgesi" and has postal code 54300; its "Haritada göster" link searches Google Maps for "Sanifoam Hendek"
+  (`mapsQuery` in `corporate.ts`). Header and footer logos share `logoClass`. The capability formerly titled "Konverting"
+  is "Converting" (anchor `#konverting` kept).
 - HR: job applications and "İnsan Kaynakları" contact messages go to `site.contact.hrEmail` (ik@sanifoam.com.tr)
   unless `HR_TO` is set.
 - Home page (owner decision 2026-12-25): only one static hero (`HomeHero`, content in `homeHeroContent.ts`) followed

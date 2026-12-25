@@ -38,7 +38,7 @@ function useCurrent() {
 const linkClass: Record<Variant, string> = {
   desktop: "py-3 text-sm font-semibold",
   mobile: "min-w-0 flex-1 py-5 text-2xl font-medium text-primary-foreground md:text-3xl",
-  footer: "w-fit py-2 text-sm text-primary-foreground/85 hover:text-primary-foreground",
+  footer: "w-fit py-1 text-[13px] text-primary-foreground/85 hover:text-primary-foreground",
 };
 
 const submenuClass: Record<Variant, string> = {
@@ -50,7 +50,7 @@ const submenuClass: Record<Variant, string> = {
 const submenuLinkClass: Record<Variant, string> = {
   desktop: "px-4 py-3 text-sm font-semibold text-foreground hover:bg-surface-muted hover:text-link active:bg-surface-strong",
   mobile: "py-3 text-lg font-medium text-primary-foreground",
-  footer: "w-fit py-2 text-sm text-primary-foreground/85 hover:text-primary-foreground",
+  footer: "w-fit py-1 text-[13px] text-primary-foreground/85 hover:text-primary-foreground",
 };
 
 export function NavigationLinks({ items, variant }: { items: NavEntry[]; variant: Variant }) {

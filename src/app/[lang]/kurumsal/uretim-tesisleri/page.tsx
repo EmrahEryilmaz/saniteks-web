@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return corporateMetadata({
     title: t("Üretim Tesisleri"),
-    description: t("Saniteks'in İstanbul'daki merkez ofisi ve Sakarya Hendek'teki üretim tesisi: adres, iletişim ve üretim bilgileri."),
+    description: t("Saniteks'in İstanbul'daki genel merkezi ve Sakarya Hendek'teki üretim tesisi: adres, iletişim ve üretim bilgileri."),
     path: PATH,
     image: await localized(corporateHeroImage),
   });
@@ -58,7 +58,7 @@ export default async function PlantsPage() {
         current={PATH}
         align="center"
         title={t("Üretim Tesislerimiz")}
-        subtitle={t("Yönetim merkezimiz İstanbul'da; üretimimiz Sakarya Hendek'teki tesisimizde yapılır.")}
+        subtitle={t("Genel merkezimiz İstanbul'da; üretimimiz Sakarya Hendek'teki tesisimizde yapılır.")}
         image={heroImage}
       />
 
@@ -126,7 +126,7 @@ export default async function PlantsPage() {
                     <address className="not-italic">
                       <p className="font-semibold text-foreground">{loc.address}</p>
                       <p className="mt-1">
-                        <a className={cx(linkClass, "inline-flex min-h-11 items-center gap-2 text-sm font-semibold")} href={mapsHref(locations[index].address)} target="_blank" rel="noopener noreferrer">
+                        <a className={cx(linkClass, "inline-flex min-h-11 items-center gap-2 text-sm font-semibold")} href={mapsHref(locations[index])} target="_blank" rel="noopener noreferrer">
                           {t("Haritada göster")}{" "}
                           <span aria-hidden="true" className="inline-block rtl:-scale-x-100">
                             ↗

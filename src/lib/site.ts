@@ -18,9 +18,10 @@ export const site = {
     phoneDisplay: "0 850 304 01 10",
     phoneHref: "tel:+908503040110",
     phoneE164: "+908503040110",
-    address: "15 Temmuz Mah. Bahar Cad. Polat İş Merkezi C Blok 6/2 Zemin No:1 Güneşli - Bağcılar / İSTANBUL",
+    address: "15 Temmuz Mah. Bahar Cad. Polat İş Merkezi C Blok 6/2 Zemin No:1 34212 Güneşli - Bağcılar / İSTANBUL",
     addressParts: {
       street: "15 Temmuz Mah. Bahar Cad. Polat İş Merkezi C Blok 6/2 Zemin No:1",
+      postalCode: "34212",
       district: "Güneşli - Bağcılar",
       city: "İstanbul",
       country: "TR",

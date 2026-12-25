@@ -1,22 +1,17 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { corporateHeroImage, groupFoundedYear, locations, mission, tradeName, vision } from "@/data/corporate";
+import { corporateHeroImage, groupFoundedYear, tradeName } from "@/data/corporate";
 import { localized } from "@/i18n/data";
-import { Link } from "@/i18n/Link";
 import { getLocale, getT } from "@/i18n/server";
 import { site } from "@/lib/site";
-import { CorporateValuesSection, ProductionApproachSection, ResponsibleApproachSection } from "@/components/corporate/AboutSections";
 import { CorporateHero } from "@/components/corporate/CorporateHero";
-import { CorporateIcon } from "@/components/corporate/CorporateIcon";
 import { corporateMetadata } from "@/components/corporate/pageMetadata";
 import { withElements } from "@/components/corporate/withElements";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, type Crumb } from "@/components/ui/Breadcrumbs";
-import { CtaSection } from "@/components/ui/CtaSection";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Section } from "@/components/ui/Section";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { cx, focusStyle, headingLgClass } from "@/components/ui/styles";
+import { cx, headingLgClass } from "@/components/ui/styles";
 
 const PATH = "/kurumsal/hakkinda";
 
@@ -25,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return corporateMetadata({
     title: t("Hakkında"),
     description: t(
-      "Sanifoam grup şirketi Saniteks'i tanıyın: temizlik süngerleri, bezleri ve ovucu ürünlerde üretim, Hendek tesisimiz, misyonumuz ve vizyonumuz.",
+      "Sanifoam grup şirketi Saniteks'i tanıyın: tarihçemiz, grup deneyimimiz ve Hendek tesisimizde temizlik süngerleri, bezleri ve ovucu ürünlerde üretimimiz.",
     ),
     path: PATH,
     image: await localized(corporateHeroImage),
@@ -40,15 +35,11 @@ function experienceLabel() {
 
 const strong = "font-semibold text-foreground";
 
+/** Owner decision 2026-12-25: the page keeps only the hero and "Tarihçe & gelişim". */
 export default async function AboutPage() {
   const t = await getT();
   const locale = await getLocale();
-  const [heroImage, localeLocations, localeMission, localeVision] = await Promise.all([
-    localized(corporateHeroImage),
-    localized(locations),
-    localized(mission),
-    localized(vision),
-  ]);
+  const heroImage = await localized(corporateHeroImage);
   const crumbs: Crumb[] = [
     { label: t("Ana Sayfa"), href: "/" },
     { label: t("Kurumsal"), href: PATH },
@@ -122,125 +113,6 @@ export default async function AboutPage() {
           </div>
         </div>
       </Section>
-
-      <ProductionApproachSection />
-
-      {/* Üretim ağı */}
-      <Section labelledBy="network-title" tone="dark" className="relative overflow-hidden">
-        <div className="grid gap-5 lg:grid-cols-[1.1fr_0.9fr] lg:items-end lg:gap-16">
-          <SectionHeading id="network-title" eyebrow={t("ÜRETİM AĞI")} title={t("Yönetimden üretime, iki noktada.")} onDark />
-          <p className="max-w-lg text-base leading-7 text-primary-foreground/75">
-            {t(
-              "Yönetim merkezimiz İstanbul'da; üretimimiz Sakarya Hendek'teki tesisimizde. Sanifoam grubunun Türkiye ve Avrupa'daki altyapısının bir parçasıyız.",
-            )}
-          </p>
-        </div>
-        <ul className="mt-9 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {localeLocations.map((loc) => (
-            <li
-              key={loc.id}
-              className="flex flex-col rounded-sm border border-primary-foreground/20 bg-primary-foreground/5 p-6 transition-colors hover:border-primary motion-reduce:transition-none"
-            >
-              <span className="flex size-12 items-center justify-center rounded-sm bg-primary text-primary-foreground">
-                <CorporateIcon name={loc.icon} />
-              </span>
-              <h3 className="mt-5 text-xl font-semibold leading-snug">{loc.name}</h3>
-              <p className="mt-2 flex items-center gap-2 text-sm font-semibold text-accent">
-                <CorporateIcon name="pin" className="size-4" />
-                {loc.district} / {loc.city}
-              </p>
-              <p className="mt-3 text-sm leading-6 text-primary-foreground/70">{loc.role}</p>
-            </li>
-          ))}
-          <li className="flex flex-col rounded-sm border border-primary-foreground/20 bg-primary-foreground/5 p-6">
-            <span className="flex size-12 items-center justify-center rounded-sm border border-primary-foreground/30 text-primary-foreground">
-              <CorporateIcon name="group" />
-            </span>
-            <h3 className="mt-5 text-xl font-semibold leading-snug">{t("Sanifoam Grubu")}</h3>
-            <p className="mt-2 flex items-center gap-2 text-sm font-semibold text-accent">
-              <CorporateIcon name="pin" className="size-4" />
-              {t("Türkiye ve Avrupa")}
-            </p>
-            <p className="mt-3 text-sm leading-6 text-primary-foreground/70">{t("Grup şirketleri ve üretim altyapısı")}</p>
-          </li>
-        </ul>
-        <div className="mt-8 flex flex-wrap gap-x-8 gap-y-2">
-          {[
-            { href: "/kurumsal/uretim-tesisleri", label: t("Üretim tesislerini inceleyin") },
-            { href: "/kurumsal/grup-sirketleri", label: t("Grup şirketlerini tanıyın") },
-          ].map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className={cx(
-                "inline-flex min-h-11 items-center gap-3 text-sm font-semibold text-primary-foreground underline-offset-4 hover:underline",
-                focusStyle,
-              )}
-            >
-              {l.label}
-              <span aria-hidden="true" className="inline-block rtl:-scale-x-100">
-                ↗
-              </span>
-            </Link>
-          ))}
-        </div>
-      </Section>
-
-      {/* Misyon & vizyon */}
-      <Section labelledBy="mission-vision-title" tone="muted">
-        <SectionHeading id="mission-vision-title" eyebrow={t("MİSYON VE VİZYON")} title={t("Misyonumuz ve vizyonumuz.")} />
-        <div className="mt-9 grid gap-6 lg:grid-cols-2">
-          {[
-            { data: localeMission, icon: "mission" as const, dark: false },
-            { data: localeVision, icon: "vision" as const, dark: true },
-          ].map(({ data, icon, dark }) => (
-            <article
-              key={data.title}
-              className={cx(
-                "relative overflow-hidden rounded-sm border p-8 shadow-sm md:p-10",
-                dark ? "border-foreground bg-foreground text-primary-foreground" : "border-border bg-surface",
-              )}
-            >
-              <span
-                aria-hidden="true"
-                className={cx("absolute -top-8 -end-8 size-32 rounded-es-full", dark ? "bg-primary-foreground/5" : "bg-surface-strong")}
-              />
-              <div className="relative">
-                <span
-                  className={cx(
-                    "flex size-14 items-center justify-center rounded-sm",
-                    dark ? "border border-primary-foreground/25 text-accent" : "bg-primary text-primary-foreground",
-                  )}
-                >
-                  <CorporateIcon name={icon} className="size-7" />
-                </span>
-                <h3 className="mt-8 text-3xl font-semibold tracking-[-0.02em]">{data.title}</h3>
-                <p className="mt-4 text-xl font-semibold leading-snug">{data.statement}</p>
-                <ul className={cx("mt-6 space-y-4 text-base leading-7 md:text-lg md:leading-8", dark ? "text-primary-foreground/80" : "text-muted-foreground")}>
-                  {data.items.map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <CorporateIcon name="check" className={cx("mt-1 size-6 shrink-0", dark ? "text-accent" : "text-primary")} />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </article>
-          ))}
-        </div>
-      </Section>
-
-      <CorporateValuesSection />
-
-      <ResponsibleApproachSection />
-
-      <CtaSection
-        id="corporate-contact-title"
-        eyebrow={t("BİRLİKTE ÇALIŞALIM")}
-        title={t("İhtiyacınıza uygun çözümü konuşalım.")}
-        text={t("Ürün ihtiyaçlarınız ve kurumsal iş birliği olanakları için ekibimizle iletişime geçin.")}
-        action={{ href: "/iletisim", label: t("İletişime geçin") }}
-      />
 
       <JsonLd data={breadcrumbJsonLd(crumbs, site.url, PATH, locale)} />
     </>

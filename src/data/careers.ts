@@ -2,6 +2,7 @@
 // "Başvurulan pozisyon" options of the application form (client and /api/apply) and the JobPosting JSON-LD.
 // Publish a position by adding an entry to `openPositions`; remove the entry when the position is filled.
 
+import { plantAddress } from "@/data/corporate";
 import { site } from "@/lib/site";
 
 /** Employment types as shown on the cards, with their schema.org JobPosting `employmentType`. */
@@ -19,6 +20,7 @@ export type JobLocation = {
   /** Shown on the card, e.g. "Hendek / Sakarya". */
   label: string;
   streetAddress?: string;
+  postalCode?: string;
   addressLocality: string;
   addressRegion: string;
 };
@@ -27,13 +29,12 @@ export type JobLocation = {
 export const jobLocations = {
   hendek: {
     label: "Hendek / Sakarya",
-    streetAddress: "Kargalıhanbaba OSB Mah. Organize Sanayi 18. Sk. No:3/1",
-    addressLocality: "Hendek",
-    addressRegion: "Sakarya",
+    ...plantAddress,
   },
   merkez: {
-    label: "İstanbul (Merkez Ofis)",
+    label: "İstanbul (Genel Merkez)",
     streetAddress: site.contact.addressParts.street,
+    postalCode: site.contact.addressParts.postalCode,
     addressLocality: site.contact.addressParts.district,
     addressRegion: site.contact.addressParts.city,
   },

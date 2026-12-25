@@ -576,9 +576,6 @@
   "Açık yeşil selülozik oval banyo süngeri": [
     "data:categories"
   ],
-  "Açık, tutarlı ve sözünün arkasında duran ilişkiler kurmak.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Ad Soyad": [
     "src/components/careers/ApplicationForm.tsx",
     "src/components/contact/ContactForm.tsx"
@@ -778,9 +775,6 @@
   "Başvuruyu gönder": [
     "src/components/careers/ApplicationForm.tsx"
   ],
-  "Beklentileri dinlemek, kullanım koşullarını anlamak ve doğru çözümü birlikte şekillendirmek.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Belge no": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
@@ -829,9 +823,6 @@
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx",
     "src/app/[lang]/urunler/[kategori]/page.tsx"
   ],
-  "Bilgiyi paylaşmak ve çözümü ortak anlayışla geliştirmek.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Bilgiyi paylaşmak, birbirini dinlemek ve ortak amaçlara birlikte katkıda bulunmak.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
@@ -849,8 +840,7 @@
   ],
   "BİRLİKTE ÇALIŞALIM": [
     "src/app/[lang]/kabiliyetler/page.tsx",
-    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
+    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
   ],
   "Birlikte çalışmaya ve üretmeye bakışımızı, birbirini tamamlayan bu değerlerle ifade ediyoruz.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
@@ -963,6 +953,9 @@
   "CONTRACTOR": [
     "data:careers"
   ],
+  "Converting": [
+    "data:capabilities"
+  ],
   "Corefix": [
     "data:corporate"
   ],
@@ -980,9 +973,6 @@
   ],
   "Çalışma Kültürümüz": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
-  ],
-  "Çalışma kültürümüze yön veren ilkeler.": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Çalışma şekli": [
     "src/components/careers/OpenPositions.tsx"
@@ -1062,9 +1052,6 @@
   "Değerlendirme durumuna ilişkin bilgilendirmenin paylaşılması.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
-  "Değişen ihtiyaçlara açık bir bakış.": [
-    "data:corporate"
-  ],
   "Deneyim paylaşımı, yapılan işi daha iyi anlamaya yardımcı olur. Birlikte düşünmek ve öğrenilenleri çalışma sürecine taşımak, gelişime açık bir bakışın parçasıdır.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
@@ -1073,9 +1060,6 @@
   ],
   "DENEYİMDEN GELECEĞE": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
-  ],
-  "Deneyimlerden öğrenerek ürün ve süreçlerde iyileştirme alanları aramak.": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Departman": [
     "src/components/careers/OpenPositions.tsx"
@@ -1413,6 +1397,12 @@
   "Genel bilgi, satış ve insan kaynakları sorularınız için bize ulaşabilirsiniz.": [
     "src/app/[lang]/iletisim/page.tsx"
   ],
+  "Genel Merkez": [
+    "data:corporate"
+  ],
+  "Genel merkezimiz İstanbul'da; üretimimiz Sakarya Hendek'teki tesisimizde yapılır.": [
+    "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
+  ],
   "GENEL SÜREÇ AKIŞI": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
@@ -1485,14 +1475,8 @@
     "data:corporate",
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
   ],
-  "Grup şirketleri ve üretim altyapısı": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
-  ],
   "Grup Şirketlerimiz": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
-  ],
-  "Grup şirketlerini tanıyın": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
   ],
   "Güncel belgelerimiz bu sayfada yayımlanacaktır.": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -1513,8 +1497,7 @@
     "src/i18n/metadata.ts"
   ],
   "Güven": [
-    "src/app/[lang]/insan-kaynaklari/page.tsx",
-    "src/components/corporate/AboutSections.tsx"
+    "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
   "Güvenli ve sağlıklı bir çalışma ortamı yaratmak, iş kazalarını sıfıra indirmek ve meslek hastalıklarını önlemek için sürekli eğitimler düzenliyor ve önleyici tedbirler alıyoruz.": [
     "data:quality"
@@ -1526,7 +1509,7 @@
   "Haklarınıza ilişkin taleplerinizi, kimliğinizi ve talebinizi açıklayan bilgilerle birlikte şirketimizin yukarıda belirtilen posta adresine yazılı olarak veya mevzuatın izin verdiği diğer yöntemlerle iletebilirsiniz.": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
   ],
-  "Hammaddeden ambalajlı ürüne: non-woven keçe ve temizlik bezi üretimi, laminasyon, kesim, konverting ve paketleme adımlarını kendi üretimimizde bir araya getiriyoruz.": [
+  "Hammaddeden ambalajlı ürüne: non-woven keçe ve temizlik bezi üretimi, laminasyon, kesim, converting ve paketleme adımlarını kendi üretimimizde bir araya getiriyoruz.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
   ],
   "Haritada göster": [
@@ -1561,9 +1544,6 @@
   ],
   "Her adımda aynı özen.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
-  ],
-  "Her aşamada amaca uygunluğu ve özeni birlikte gözetmek.": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Her gün için\ndoğru bir dokunuş.": [
     "data:homeHero"
@@ -1605,17 +1585,13 @@
     "data:categories"
   ],
   "İhtiyacınıza uygun çözümü konuşalım.": [
-    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
+    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
   ],
   "İhtiyacınıza uygun seçenekleri birlikte değerlendirelim.": [
     "src/app/[lang]/urunler/page.tsx"
   ],
   "İhtiyaç ve ürün seçimi": [
     "data:privateLabel"
-  ],
-  "İhtiyaçlara duyarlılık": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "İletişim": [
     "data:footerNav",
@@ -1672,7 +1648,6 @@
     "src/app/[lang]/kalite/[slug]/page.tsx",
     "src/app/[lang]/kataloglar/page.tsx",
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx",
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx",
     "src/app/[lang]/surdurulebilirlik/page.tsx",
     "src/app/[lang]/urunler/[kategori]/page.tsx",
@@ -1711,9 +1686,6 @@
   "İnsana saygı, güvenli çalışma koşulları, eşitlik ve açık iletişim; sorumlu bir üretim kültürü için yol gösteren ilkelerdir.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
-  "İnsana, kaynaklara ve yapılan işe karşı dikkatli davranmak.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "İri gözenekli yapı": [
     "data:categories"
   ],
@@ -1729,7 +1701,7 @@
   "İstanbul": [
     "data:corporate"
   ],
-  "İstanbul (Merkez Ofis)": [
+  "İstanbul (Genel Merkez)": [
     "data:careers"
   ],
   "isteğe bağlı": [
@@ -1743,8 +1715,7 @@
     "src/lib/contact-validation.ts"
   ],
   "İş birliği": [
-    "src/app/[lang]/insan-kaynaklari/page.tsx",
-    "src/components/corporate/AboutSections.tsx"
+    "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
   "İş ortaklarıyla bilgi paylaşımına ve sürdürülebilirlik üzerine diyaloğa açık olmak.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -1767,9 +1738,6 @@
   "işlenmişse buna ilişkin bilgi talep etme,": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
   ],
-  "İşlevsel ve sorumlu çözümler geliştiren; malzeme, süreç ve kullanım deneyimini birlikte düşünen bir yaklaşımı ileri taşımak.": [
-    "data:corporate"
-  ],
   "İyileştirme alanlarını belirlemek": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
@@ -1786,8 +1754,7 @@
   "Kalite": [
     "data:footerNav",
     "data:mainNav",
-    "src/app/[lang]/kalite/[slug]/page.tsx",
-    "src/components/corporate/AboutSections.tsx"
+    "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
   "KALİTE": [
     "src/app/[lang]/kabiliyetler/page.tsx",
@@ -1804,9 +1771,6 @@
   ],
   "Kalite kontrol": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
-  ],
-  "Kalite odaklı üretim": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Kalite Politikamız": [
     "data:quality"
@@ -1838,9 +1802,6 @@
   "Kalite, çevre ve iş sağlığı ve güvenliği politikalarımız bir arada.": [
     "data:quality"
   ],
-  "Kaliteyi, güveni ve ihtiyacı birlikte gözetmek.": [
-    "data:corporate"
-  ],
   "kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini isteme": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
   ],
@@ -1858,9 +1819,6 @@
   ],
   "Kapsam": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
-  ],
-  "Kararlarımızda ve ilişkilerimizde ortak bir dil oluşturan altı temel değer.": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "KARİYER OLANAKLARI": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
@@ -2035,9 +1993,6 @@
   "Konu seçin": [
     "src/components/contact/ContactForm.tsx"
   ],
-  "Konverting": [
-    "data:capabilities"
-  ],
   "Koyu yeşil": [
     "data:categories"
   ],
@@ -2069,9 +2024,6 @@
   ],
   "KURUMSAL": [
     "src/components/corporate/CorporateHero.tsx"
-  ],
-  "KURUMSAL DEĞERLER": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Kurumsal sayfalar": [
     "src/components/corporate/CorporateHero.tsx"
@@ -2152,12 +2104,6 @@
   ],
   "Makyaj Temizleme Süngeri (4'lü): ürün": [
     "data:categories"
-  ],
-  "Malzeme ile üretim adımlarını birbiriyle uyumlu ve düzenli biçimde yönetmek.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
-  "Malzeme ve süreç kararlarını kaynaklara, insana ve çevreye karşı sorumlulukla değerlendiren yaklaşımımızı inceleyin.": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Malzeme ve süreç seçimlerini çevresel ve sosyal etkileriyle birlikte ele almak.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -2249,9 +2195,6 @@
   "Menüyü kapat": [
     "src/components/layout/MobileMenu.tsx"
   ],
-  "Merkez Ofis": [
-    "data:corporate"
-  ],
   "Mesaj": [
     "src/components/contact/ContactForm.tsx"
   ],
@@ -2287,15 +2230,6 @@
   ],
   "Mikrofiber Bez: ürün": [
     "data:categories"
-  ],
-  "MİSYON VE VİZYON": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
-  ],
-  "Misyonumuz": [
-    "data:corporate"
-  ],
-  "Misyonumuz ve vizyonumuz.": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
   ],
   "Mop bezi": [
     "data:categories"
@@ -2378,6 +2312,9 @@
   ],
   "Non-Woven Temizlik Bezi Üretimi": [
     "data:capabilities"
+  ],
+  "Non-woven üretim hattında silindirlerin arasından akan beyaz elyaf tülü": [
+    "src/app/[lang]/kabiliyetler/page.tsx"
   ],
   "Nonwoven tekstil malzemesinin üretim sürecinden yakın görünüm": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -2505,9 +2442,6 @@
   ],
   "Ovucu materyaller, yapışmış ve yanmış kalıntılar gibi zorlu kirlerde yüzeyle güçlü temas kurmaya yönelik ovucu keçe (ovma fiberi), ovma teli ve benzeri ovucu ürünleri kapsar.": [
     "data:categories"
-  ],
-  "Öğrenilenleri daha iyi ürün ve süreçlere dönüştürmek.": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Ölçü": [
     "data:categories",
@@ -2779,11 +2713,11 @@
   "Sanifoam Endüstri ve Tüketim Ürünleri San. Tic. A.Ş. — Veliköy OSB, Çerkezköy / Tekirdağ": [
     "data:quality"
   ],
-  "Sanifoam GmbH": [
+  "Sanifoam genel merkez binasının girişi: cam cephe, Sanifoam tabelası ve merdivenli giriş": [
     "data:corporate"
   ],
-  "Sanifoam Grubu": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
+  "Sanifoam GmbH": [
+    "data:corporate"
   ],
   "SANİFOAM GRUBU": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
@@ -2801,7 +2735,7 @@
   "Sanifoam grup şirketi": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
   ],
-  "Sanifoam grup şirketi Saniteks'i tanıyın: temizlik süngerleri, bezleri ve ovucu ürünlerde üretim, Hendek tesisimiz, misyonumuz ve vizyonumuz.": [
+  "Sanifoam grup şirketi Saniteks'i tanıyın: tarihçemiz, grup deneyimimiz ve Hendek tesisimizde temizlik süngerleri, bezleri ve ovucu ürünlerde üretimimiz.": [
     "src/app/[lang]/kurumsal/hakkinda/page.tsx"
   ],
   "Sanifoam ve Sanitex logoları ile temizlik süngeri bulunan katalog kapağı": [
@@ -2846,7 +2780,7 @@
   "Saniteks temizlik süngerleri, temizlik bezleri, ovucu materyaller, özel formlu süngerler, doğal ürünler ile rulo non-woven temizlik bezi ve ovucu keçe ürün gruplarını keşfedin.": [
     "src/app/[lang]/urunler/page.tsx"
   ],
-  "Saniteks üretim kabiliyetleri: non-woven keçe üretimi, non-woven temizlik bezi üretimi, laminasyon, sünger kesim ve şekillendirme, konverting ve paketleme.": [
+  "Saniteks üretim kabiliyetleri: non-woven keçe üretimi, non-woven temizlik bezi üretimi, laminasyon, sünger kesim ve şekillendirme, converting ve paketleme.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
   ],
   "Saniteks üretiminin yapıldığı Hendek (Sakarya) fabrikasının dış cephesi ve yükleme rampaları": [
@@ -2885,7 +2819,7 @@
   "Saniteks’in çalışma yaklaşımını ve çalışma kültürünü keşfedin. Açık pozisyonlar ve genel başvuru olanakları hakkında bilgi edinin.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
-  "Saniteks'in İstanbul'daki merkez ofisi ve Sakarya Hendek'teki üretim tesisi: adres, iletişim ve üretim bilgileri.": [
+  "Saniteks'in İstanbul'daki genel merkezi ve Sakarya Hendek'teki üretim tesisi: adres, iletişim ve üretim bilgileri.": [
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
   ],
   "Saniteks’in sürdürülebilirlik yaklaşımını; kaynak verimliliği, sorumlu üretim, çevresel ve sosyal sorumluluk öncelikleriyle keşfedin.": [
@@ -2901,6 +2835,9 @@
     "data:categories"
   ],
   "Sarı non-woven temizlik bezinin silindirlerden geçerek büyük bir ruloya sarıldığı üretim hattı": [
+    "data:capabilities"
+  ],
+  "Sarı sünger ve yeşil ovucu keçe lamineli plakaların üzerinde çalışan otomatik robot kafası": [
     "data:capabilities"
   ],
   "Sarı, beyaz, mavi, pembe ve antrasit non-woven temizlik bezi ruloları, uçları açılmış": [
@@ -2920,9 +2857,6 @@
   ],
   "Sarı, mavi, pembe ve antrasit non-woven temizlik bezi ruloları, yeşil, mor ve natürel keçe ruloları ile üst üste keçe plakaları": [
     "data:categories"
-  ],
-  "Sarı, mavi, pembe ve gri non-woven temizlik bezi ruloları ile yeşil, mor, fuşya ve kenevir renginde ovucu keçe ruloları": [
-    "src/app/[lang]/kabiliyetler/page.tsx"
   ],
   "Satın alma yeri ve tarihi": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -3038,12 +2972,8 @@
   "Sorumlu Üretim": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
-  "SORUMLU YAKLAŞIM": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Sorumluluk": [
-    "src/app/[lang]/insan-kaynaklari/page.tsx",
-    "src/components/corporate/AboutSections.tsx"
+    "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
   "Sorunuzu ve iletişim bilgilerinizi paylaşın. Telefon alanı isteğe bağlıdır.": [
     "src/components/contact/ContactForm.tsx"
@@ -3131,9 +3061,6 @@
   ],
   "Sünger Bez, Mikrofiber ve Cam Bezi": [
     "data:categories"
-  ],
-  "Sünger bloğunu dikey bıçakla dilimleyen otomatik kesim makinesi": [
-    "data:capabilities"
   ],
   "Sünger dilimleme": [
     "data:capabilities"
@@ -3291,18 +3218,13 @@
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
   "Sürdürülebilirlik yaklaşımımız": [
-    "src/app/[lang]/kalite/[slug]/page.tsx",
-    "src/components/corporate/AboutSections.tsx"
+    "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
   "Sürdürülebilirlik, tek bir aşamayla sınırlı değildir. Süreci bütün olarak ele alan bir yaklaşım için dört temel değerlendirme noktası.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
-  "Süreci bir bütün olarak değerlendiriyoruz.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Sürekli gelişim": [
-    "src/app/[lang]/insan-kaynaklari/page.tsx",
-    "src/components/corporate/AboutSections.tsx"
+    "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
   "Sürekli iyileştirme prensibi": [
     "data:quality"
@@ -3405,9 +3327,6 @@
   ],
   "Tekliden 12'li karta paket": [
     "data:capabilities"
-  ],
-  "Teknoloji ve süreç yönetimi": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Tekrar deneyin": [
     "src/app/[lang]/error.tsx"
@@ -3523,9 +3442,6 @@
   "Tümünü görün": [
     "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
   ],
-  "Türkiye ve Avrupa": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
-  ],
   "Ultech Ulaşım Araçları": [
     "data:corporate"
   ],
@@ -3560,12 +3476,6 @@
     "data:corporate",
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
   ],
-  "ÜRETİM AĞI": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
-  ],
-  "ÜRETİM ANLAYIŞIMIZ": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Üretim hattında ilerleyen bulaşık süngerleri": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
@@ -3594,9 +3504,6 @@
   "Üretim Tesislerimiz": [
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
   ],
-  "Üretim tesislerini inceleyin": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
-  ],
   "ÜRETİM VE KALİTE": [
     "src/app/[lang]/urunler/page.tsx"
   ],
@@ -3614,9 +3521,6 @@
   ],
   "Üretim, kendi markalarımızda uyguladığımız kalite yaklaşımı ve kontrol adımlarıyla yürütülür.": [
     "data:privateLabel"
-  ],
-  "Üretimi gelecekle birlikte düşünmek.": [
-    "src/components/corporate/AboutSections.tsx"
   ],
   "Üretimin çevresel etkilerini değerlendirirken birbirini tamamlayan bu alanları birlikte ele almak önemlidir.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -3661,11 +3565,7 @@
     "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
   ],
   "Ürün ihtiyaçlarınız ve kurumsal iş birliği olanakları için ekibimizle iletişime geçin.": [
-    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
-  ],
-  "Ürün kararlarını kullanım amacı, malzeme yapısı ve üretim adımları arasındaki ilişkiyi gözeterek ele alıyoruz.": [
-    "src/components/corporate/AboutSections.tsx"
+    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
   ],
   "Ürün kataloğu": [
     "src/app/[lang]/kataloglar/page.tsx"
@@ -3709,9 +3609,6 @@
   "Ürün, malzeme ve süreç kararlarında kaliteyi, insanı ve çevresel etkileri birlikte değerlendirmek.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
-  "Ürün, üretim süreci ve iletişimin her aşamasında tutarlı, özenli ve gelişime açık bir çalışma anlayışı sunmak.": [
-    "data:corporate"
-  ],
   "Ürünler": [
     "data:footerNav",
     "data:mainNav",
@@ -3753,9 +3650,6 @@
   "Ürünlerimizin üretimi, ISO 9001 kalite yönetim sistemi standardı çerçevesinde yürütülür.": [
     "data:quality"
   ],
-  "Ürünün kullanım amacına uygunluğunu süreç boyunca dikkatle değerlendirmek.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Ürünün kullanım amacına uygunluğunu ve süreçteki iyileştirme alanlarını değerlendirmek.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
@@ -3779,9 +3673,6 @@
   ],
   "Verimli üretim": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
-  ],
-  "Vizyonumuz": [
-    "data:corporate"
   ],
   "Web sitesini ziyaret edin": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
@@ -3846,12 +3737,6 @@
   "Yeni bilgiler öğrenmeye, deneyimlerden yararlanmaya ve iyileştirme fikirlerine açık olmak.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
-  "Yeni ihtiyaçları anlamaya ve farklı çözümleri değerlendirmeye açık olmak.": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
-  "Yenilikçilik": [
-    "src/components/corporate/AboutSections.tsx"
-  ],
   "Yer Bezi": [
     "data:categories"
   ],
@@ -3908,20 +3793,11 @@
   "Yönetim": [
     "data:corporate"
   ],
-  "Yönetim merkezimiz İstanbul'da; üretimimiz Sakarya Hendek'teki tesisimizde yapılır.": [
-    "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
-  ],
-  "Yönetim merkezimiz İstanbul'da; üretimimiz Sakarya Hendek'teki tesisimizde. Sanifoam grubunun Türkiye ve Avrupa'daki altyapısının bir parçasıyız.": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
-  ],
   "Yönetim sistemi": [
     "data:quality"
   ],
   "Yönetim sistemi belgelerimizle ilgili talepleriniz için bizimle iletişime geçebilirsiniz.": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
-  ],
-  "Yönetimden üretime, iki noktada.": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
   ],
   "yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"

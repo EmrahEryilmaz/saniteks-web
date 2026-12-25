@@ -2,10 +2,12 @@
  * Corporate section content (/kurumsal/*), structured after sanifoam.com.tr's "Kurumsal" pages.
  *
  * Sources — nothing here is invented:
- *  - Saniteks live site: vision / mission wording, "kendi tesisimizde ürettiğimiz rulo ve tabaka hammadde".
+ *  - Saniteks live site: "kendi tesisimizde ürettiğimiz rulo ve tabaka hammadde".
  *  - sanifoam.com.tr: group founded 1990 in İstanbul, group sectors, group company descriptions, Hendek plant address.
  *  - Saniteks logo on sanifoam.com.tr: trade name "Saniteks Sünger Sanayi Turizm ve Ticaret A.Ş.".
  *  - Company decision (2026-11): head office İstanbul, production in Hendek / Sakarya.
+ *  - Owner (2026-12-25): "Genel Merkez" (not "Merkez Ofis"), postal codes 34212 / 54300, the plant address starts with
+ *    "Sakarya 2. Organize Sanayi Bölgesi", the plant's map link opens Sanifoam Hendek on Google Maps, head office photo.
  */
 import { site } from "@/lib/site";
 
@@ -30,6 +32,14 @@ export const corporateHeroImage = {
   height: 1200,
 };
 
+/** Hendek plant address, shared with the job-posting data (careers.ts); schema.org key names keep it out of translation. */
+export const plantAddress = {
+  streetAddress: "Sakarya 2. Organize Sanayi Bölgesi, Kargalıhanbaba OSB Mah. Organize Sanayi 18. Sk. No:3/1",
+  postalCode: "54300",
+  addressLocality: "Hendek",
+  addressRegion: "Sakarya",
+};
+
 /* ------------------------------------------------------------------ */
 /* Locations                                                           */
 /* ------------------------------------------------------------------ */
@@ -43,6 +53,8 @@ export type Location = {
   products?: string;
   production?: string;
   address: string;
+  /** Google Maps search text for "Haritada göster"; defaults to the address. */
+  mapsQuery?: string;
   phoneDisplay: string;
   phoneHref: string;
   email: string;
@@ -59,7 +71,8 @@ export const locations: Location[] = [
     role: "Üretim",
     products: "Temizlik süngerleri, temizlik bezleri, ovucu materyaller ve özel formlu süngerler.",
     production: "Ürünlerimizde kullanılan rulo ve tabaka hammaddeler de bu tesiste üretilir.",
-    address: "Kargalıhanbaba OSB Mah. Organize Sanayi 18. Sk. No:3/1 Hendek / SAKARYA",
+    address: `${plantAddress.streetAddress} ${plantAddress.postalCode} ${plantAddress.addressLocality} / ${plantAddress.addressRegion.toLocaleUpperCase("tr")}`,
+    mapsQuery: "Sanifoam Hendek",
     phoneDisplay: site.contact.phoneDisplay,
     phoneHref: site.contact.phoneHref,
     email: site.contact.email,
@@ -73,7 +86,7 @@ export const locations: Location[] = [
   },
   {
     id: "merkez",
-    name: "Merkez Ofis",
+    name: "Genel Merkez",
     city: "İstanbul",
     district: "Güneşli - Bağcılar",
     role: "Yönetim",
@@ -81,29 +94,19 @@ export const locations: Location[] = [
     phoneDisplay: site.contact.phoneDisplay,
     phoneHref: site.contact.phoneHref,
     email: site.contact.email,
+    image: {
+      src: "/images/corporate/genel-merkez-ofis.webp",
+      alt: "Sanifoam genel merkez binasının girişi: cam cephe, Sanifoam tabelası ve merdivenli giriş",
+      width: 1600,
+      height: 759,
+    },
     icon: "office",
   },
 ];
 
-export function mapsHref(address: string) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
+export function mapsHref(location: Pick<Location, "address" | "mapsQuery">) {
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(location.mapsQuery ?? location.address)}`;
 }
-
-/* ------------------------------------------------------------------ */
-/* Mission & vision (live Saniteks wording)                            */
-/* ------------------------------------------------------------------ */
-
-export const mission = {
-  title: "Misyonumuz",
-  statement: "Kaliteyi, güveni ve ihtiyacı birlikte gözetmek.",
-  items: ["Ürün, üretim süreci ve iletişimin her aşamasında tutarlı, özenli ve gelişime açık bir çalışma anlayışı sunmak."],
-};
-
-export const vision = {
-  title: "Vizyonumuz",
-  statement: "Değişen ihtiyaçlara açık bir bakış.",
-  items: ["İşlevsel ve sorumlu çözümler geliştiren; malzeme, süreç ve kullanım deneyimini birlikte düşünen bir yaklaşımı ileri taşımak."],
-};
 
 /* ------------------------------------------------------------------ */
 /* Group companies (descriptions from sanifoam.com.tr)                 */

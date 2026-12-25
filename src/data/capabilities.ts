@@ -10,6 +10,8 @@ export type Capability = {
   /** Short label for the in-page tab strip. */
   label: string;
   title: string;
+  /** Language of label/title when the Turkish copy uses a foreign term ("Converting"): upper-cased and announced in it. */
+  termLang?: "en";
   paragraphs: string[];
   facts: string[];
   image: { src: string; alt: string; width: number; height: number };
@@ -103,18 +105,19 @@ export const capabilities: Capability[] = [
   },
   {
     id: "konverting",
-    label: "Konverting",
-    title: "Konverting",
+    label: "Converting",
+    title: "Converting",
+    termLang: "en",
     paragraphs: [
       "Sünger ve rulo hammaddeleri ihtiyaç duyulan ölçü ve formlara dönüştürüyoruz: sünger blokları dilimleniyor, rulo bezler perforeli rulo, katlanmış bez ve kesilmiş yaprak formlarına getiriliyor.",
       "Ölçü, form ve kesim şekli kullanılacak ürüne göre birlikte belirlenir.",
     ],
     facts: ["Sünger dilimleme", "Perforeli rulo ve katlanmış bez", "Kesilmiş yaprak"],
     image: {
-      src: "/images/corporate/konverting-kesim-hatti.webp",
-      alt: "Sünger bloğunu dikey bıçakla dilimleyen otomatik kesim makinesi",
-      width: 384,
-      height: 278,
+      src: "/images/corporate/converting-robot.webp",
+      alt: "Sarı sünger ve yeşil ovucu keçe lamineli plakaların üzerinde çalışan otomatik robot kafası",
+      width: 1280,
+      height: 853,
     },
     related: [
       { href: "/urunler/temizlik-bezleri/110-0-840-12", label: "Perforeli rulo temizlik bezi" },

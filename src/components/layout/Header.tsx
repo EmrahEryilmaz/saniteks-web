@@ -4,7 +4,7 @@ import { getT } from "@/i18n/server";
 import { localized } from "@/i18n/data";
 import { getHeaderNavigation } from "@/lib/navigation";
 import { site } from "@/lib/site";
-import { containerClass, focusStyle } from "@/components/ui/styles";
+import { containerClass, focusStyle, logoClass } from "@/components/ui/styles";
 import { HeaderFrame } from "./HeaderFrame";
 import { MobileMenu } from "./MobileMenu";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -36,7 +36,7 @@ export async function Header() {
         className={`${containerClass} flex min-h-20 items-center justify-between gap-5 transition-[min-height] duration-300 group-data-[scrolled=true]/header:min-h-20 lg:min-h-24 motion-reduce:transition-none`}
       >
         <Link className={`shrink-0 ${focusStyle}`} href="/">
-          <Image src={site.logo} alt={t("Saniteks ana sayfa")} width={955} height={250} loading="eager" className="h-auto w-40 lg:w-44 xl:w-52" />
+          <Image src={site.logo} alt={t("Saniteks ana sayfa")} width={955} height={250} loading="eager" className={logoClass} />
         </Link>
         {/* Desktop: the logo links home, so "Ana Sayfa" is left out (as on sanifoam.com.tr); 8 sections need ≥1280px. */}
         <div className="hidden items-center gap-3 xl:flex 2xl:gap-5">
