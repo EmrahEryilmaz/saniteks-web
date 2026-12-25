@@ -1791,10 +1791,13 @@ export const legacyProductRedirects: ProductRedirect[] = [];
  * product type left without products disappears from the filter chips. Exception: types with listWithoutPhoto.
  */
 export const hiddenSkuPaths: { category: string; sku: string }[] = [];
+/** Every product type slug, hidden ones included (collected before hidden products are filtered out). */
+const allTypeSlugs = new Set<string>();
 {
   const hidden = new Set<Sku>();
   for (const category of categories) {
     for (const product of category.products) {
+      allTypeSlugs.add(product.slug);
       if (product.categorySlug !== category.slug) throw new Error(`${product.slug}: categorySlug ${product.categorySlug} ≠ ${category.slug}`);
       // Product types added after 2026-12-25 have no old URL (they are simply not in LEGACY_CATEGORY).
       const legacy = LEGACY_CATEGORY[product.slug];
@@ -1831,7 +1834,11 @@ export const hiddenSkuPaths: { category: string; sku: string }[] = [];
 }
 
 {
-  const typeSlugs = new Set(Object.keys(LEGACY_CATEGORY));
+  const typeSlugs = allTypeSlugs;
+  for (const slug of [...Object.keys(LEGACY_CATEGORY), ...Object.keys(LEGACY_TYPE_TARGET)]) {
+    // A renamed or mistyped product type would otherwise lose its old-URL redirects silently.
+    if (!typeSlugs.has(slug)) throw new Error(`LEGACY_CATEGORY/LEGACY_TYPE_TARGET: unknown product type ${slug}`);
+  }
   const groupSlugs = new Set(productGroups.map((g) => g.slug));
   for (const group of productGroups) {
     for (const slug of group.categorySlugs) {

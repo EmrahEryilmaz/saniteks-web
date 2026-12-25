@@ -10,7 +10,12 @@ import { useEffect } from "react";
 export function HashForward({ targets }: { targets: Record<string, string> }) {
   const router = useRouter();
   useEffect(() => {
-    const id = decodeURIComponent(window.location.hash.slice(1));
+    let id: string;
+    try {
+      id = decodeURIComponent(window.location.hash.slice(1));
+    } catch {
+      return; // malformed %-sequence in the hash
+    }
     if (id && !document.getElementById(id) && targets[id]) router.replace(targets[id]);
   }, [targets, router]);
   return null;
