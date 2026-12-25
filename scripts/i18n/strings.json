@@ -1907,9 +1907,6 @@
   "Katlanmış çok amaçlı temizlik bezleri": [
     "data:categories"
   ],
-  "Katlanmış ve rulo halinde temizlik bezleri": [
-    "data:categories"
-  ],
   "Kavrama oluklu gövde": [
     "data:categories"
   ],
@@ -2673,7 +2670,7 @@
   "Plaka ölçüsü": [
     "data:categories"
   ],
-  "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.": [
+  "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir.": [
     "data:categories"
   ],
   "Plakalar kendi ürünlerimizde kullanılmanın yanı sıra, istenen ölçüye göre kesilmek üzere tabaka hammadde olarak da tedarik edilebilir. Keçe rengi, sünger rengi ve kalınlık ihtiyaca göre birlikte değerlendirilir.": [
@@ -2990,9 +2987,6 @@
   ],
   "Sekiz temizlik ürünü için görsel, ürün ölçüsü, ürün kodu ve HS kodu bilgilerini içeren İngilizce katalog.": [
     "src/app/[lang]/kataloglar/page.tsx"
-  ],
-  "Selülozik banyo süngerleri ve makyaj temizleme süngerleri Doğal Ürünler grubunda yer alır.": [
-    "data:categories"
   ],
   "Selülozik Banyo ve Bakım Süngerleri": [
     "data:categories"
@@ -3745,6 +3739,9 @@
     "data:categories"
   ],
   "Üst üste dizilmiş sarı sünger ve yeşil keçe lamineli plakalar": [
+    "data:categories"
+  ],
+  "Üst üste kesilmiş sarı temizlik bezleri": [
     "data:categories"
   ],
   "Üst üste yerleştirilmiş tabaka hammaddeler": [

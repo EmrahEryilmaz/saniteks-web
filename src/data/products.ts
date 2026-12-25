@@ -850,7 +850,6 @@ const banyoVeBakimSungerleri: ProductType = {
   shortDescription: "Oval ve kelebek formlu masajlı banyo süngerleri ile masajlı banyo eldiveni.",
   description: [
     "Banyo ve bakım süngerleri, kişisel kullanım için şekillendirilmiş formlardan oluşur: oval ve kelebek formlu masajlı banyo süngerleri ile ele geçirilerek kullanılan masajlı banyo eldiveni.",
-    "Selülozik banyo süngerleri ve makyaj temizleme süngerleri Doğal Ürünler grubunda yer alır.",
   ],
   highlights: ["Oval ve kelebek formlu masajlı süngerler", "Masajlı banyo eldiveni", "Naylon torba ve koli sevkiyat"],
   image: photo("104.0.102-80T", 3),
@@ -1096,7 +1095,7 @@ const selulozikBanyoVeBakim: ProductType = {
  * and form only. Customer-specific prints and brands, seconds and defective stock are deliberately left out.
  * Felt series codes carry the grammage: ST 25 = 250 gr/m², STA 55 = 550 gr/m² (matches the 2016 catalogue table).
  */
-/** Felt grammage × colour table, shown with both the roll and the sheet felt. */
+/** Felt grammage × colour table (roll felt, 250–1000 gr/m²). */
 const FELT_MATRIX: SpecMatrix = {
     title: "Ovucu keçe gramaj ve renk seçenekleri",
     note: "Keçeler aşağıdaki gramaj ve renk kombinasyonlarıyla üretilebilir. Listede olmayan bir kombinasyon için bize ulaşın.",
@@ -1178,13 +1177,12 @@ const ovucuKecePlakalari: ProductType = {
   shortDescription: "Ovucu keçe ve Inox keçe plakaları ile formlu ve kesilmiş keçe; farklı ölçü, gramaj ve renklerde.",
   description: [
     "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara plaka, formlu veya kesilmiş olarak tedarik ediyoruz.",
-    "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.",
+    "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir.",
   ],
   highlights: ["Farklı plaka ölçüleri", "250–750 gr/m² gramaj", "Inox keçe plakası", "Formlu ve kesilmiş keçe"],
   image: "/images/products/hammadde/ovucu-kece-plakasi.webp",
   imageAlt: "Zemine serilmiş 1 × 2 m yeşil ovucu keçe plakası",
   imageStyle: "styled",
-  matrix: FELT_MATRIX,
   skus: [
     {
       slug: "kece-plakasi",
@@ -1416,8 +1414,8 @@ const kesilmisKatlanmisBezler: ProductType = {
     "Ölçü, adet ve sevkiyat şekli ihtiyaca göre birlikte değerlendirilir.",
   ],
   highlights: ["Ambalajsız toplu tedarik", "Kendi ambalajınızda satışa uygun", "Temizlik bezi ve sünger bez"],
-  image: "/images/products/category-cloths.webp",
-  imageAlt: "Katlanmış ve rulo halinde temizlik bezleri",
+  image: "/images/products/kesilmis-katlanmis-bezler.webp",
+  imageAlt: "Üst üste kesilmiş sarı temizlik bezleri",
   imageStyle: "styled",
   listWithoutPhoto: true,
   skus: [
@@ -1539,7 +1537,7 @@ export const categories: Category[] = [
     shortDescription: "Ovucu keçe ve Inox keçe plakaları ile formlu ve kesilmiş keçe; farklı ölçü, gramaj ve renklerde.",
     intro: [
       "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara plaka, formlu veya kesilmiş olarak tedarik ediyoruz.",
-      "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.",
+      "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir.",
     ],
     image: "/images/products/hammadde/ovucu-kece-plakasi.webp",
     imageAlt: "Zemine serilmiş 1 × 2 m yeşil ovucu keçe plakası",
@@ -1554,8 +1552,8 @@ export const categories: Category[] = [
       "Kesilmiş ve katlanmış bezler, perakende ambalajı olmadan toplu (dökme) olarak tedarik edilen temizlik bezi ve sünger bezlerdir; kendi ambalajında satış yapacak firmalar ve endüstriyel kullanıcılar için hazırlanır.",
       "Ölçü, adet ve sevkiyat şekli ihtiyaca göre birlikte değerlendirilir.",
     ],
-    image: "/images/products/category-cloths.webp",
-    imageAlt: "Katlanmış ve rulo halinde temizlik bezleri",
+    image: "/images/products/kesilmis-katlanmis-bezler.webp",
+    imageAlt: "Üst üste kesilmiş sarı temizlik bezleri",
     products: [kesilmisKatlanmisBezler],
   },
   {
@@ -1627,7 +1625,7 @@ export const productGroups: ProductGroup[] = [
 
 /**
  * Category of every product type before the 2026-12-25 restructuring (URLs were /urunler/<category>/<sku>), for the
- * redirects in next.config.ts (legacyProductRedirects below).
+ * redirects in next.config.ts (legacyProductRedirects below). Frozen: do not add product types created later.
  */
 const LEGACY_CATEGORY: Record<string, string> = {
   "klasik-temizlik-sungeri": "temizlik-sungerleri",
@@ -1798,17 +1796,17 @@ export const hiddenSkuPaths: { category: string; sku: string }[] = [];
   for (const category of categories) {
     for (const product of category.products) {
       if (product.categorySlug !== category.slug) throw new Error(`${product.slug}: categorySlug ${product.categorySlug} ≠ ${category.slug}`);
+      // Product types added after 2026-12-25 have no old URL (they are simply not in LEGACY_CATEGORY).
       const legacy = LEGACY_CATEGORY[product.slug];
-      if (!legacy) throw new Error(`${product.slug}: missing from LEGACY_CATEGORY`);
       const typeTarget = LEGACY_TYPE_TARGET[product.slug] ? getCategory(LEGACY_TYPE_TARGET[product.slug])! : category;
-      legacyProductRedirects.push({ source: `/urunler/${legacy}/${product.slug}`, destination: categoryHref(typeTarget), permanent: true });
+      if (legacy) legacyProductRedirects.push({ source: `/urunler/${legacy}/${product.slug}`, destination: categoryHref(typeTarget), permanent: true });
       for (const sku of product.skus) {
         const visible = Boolean(sku.image) || Boolean(product.listWithoutPhoto);
         if (!visible) {
           hidden.add(sku);
           hiddenSkuPaths.push({ category: category.slug, sku: sku.slug });
         }
-        legacyProductRedirects.push({
+        if (legacy) legacyProductRedirects.push({
           source: `/urunler/${legacy}/${sku.slug}`,
           destination: visible ? `${categoryHref(category)}/${sku.slug}` : categoryHref(category),
           permanent: visible,

@@ -1,7 +1,6 @@
 # Saniteks web sitesi
 
-Saniteks'in kurumsal ve ürün sitesi (temizlik süngerleri, temizlik bezleri, ovucu materyaller, özel formlu süngerler ve
-hammadde). Site, yayındaki https://www.saniteks.com.tr tasarımı birebir korunarak Next.js ile yeniden oluşturulmuştur.
+Saniteks'in kurumsal ve ürün sitesi (Sanitex ürünleri, yarı mamuller, hammaddeler ve özel marka üretimi). Site, yayındaki https://www.saniteks.com.tr tasarımı birebir korunarak Next.js ile yeniden oluşturulmuştur.
 Site beş dildedir: Türkçe (kaynak dil, önek yok), İngilizce (`/en`), Almanca (`/de`), Arapça (`/ar`, sağdan sola) ve
 Rusça (`/ru`). İlk ziyarette tarayıcı diline göre yönlendirilir; listede olmayan diller İngilizce açılır.
 
@@ -102,7 +101,8 @@ kaydı silin; eski `?pozisyon=` bağlantıları "Genel başvuru" seçili olarak 
 
 ## Ürün veya SKU ekleme / düzenleme
 
-Tüm ürün bilgisi `src/data/products.ts` dosyasındadır. Yapı: **Kategori → Ürün tipi (sayfa) → SKU (paket çeşidi)**.
+Tüm ürün bilgisi `src/data/products.ts` dosyasındadır. Yapı: **Ürün grubu → Kategori → Ürün tipi (süzgeç) → SKU (paket
+çeşidi)**. Gruplar `productGroups`, kategoriler `categories` dizisindedir (her kategorinin `groupSlug` değeri vardır).
 
 - Bir **SKU** eklemek için ilgili ürün tipinin `skus` dizisine yeni bir kayıt ekleyin:
 
@@ -122,11 +122,15 @@ Tüm ürün bilgisi `src/data/products.ts` dosyasındadır. Yapı: **Kategori �
   },
   ```
 
-- Her **ürünün (SKU)** kendi sayfası vardır: `/urunler/<kategori>/<sku-slug>`; site haritası kaydı otomatik oluşur.
-  Kategori sayfası (`/urunler/<kategori>`) açıklamanın altında kategorideki tüm ürünleri mağaza düzeninde listeler.
-- Bir **ürün tipi** (`ProductType`) yalnızca kategori sayfasındaki süzgeç düğmesidir; kendi sayfası yoktur, eski adresi
-  kategoriye yönlendirilir (`next.config.ts`, `productTypePaths`). SKU `slug` değerleri kategori içinde benzersiz olmalı
-  ve hiçbir ürün tipi `slug` değeriyle aynı olmamalıdır; `products.ts` derlemede bunu denetler.
+- Her **ürünün (SKU)** kendi sayfası vardır: `/urunler/<grup>/<kategori>/<sku-slug>`; site haritası kaydı otomatik
+  oluşur. Grup sayfası (`/urunler/<grup>`) kategorileri, kategori sayfası (`/urunler/<grup>/<kategori>`) açıklamanın
+  altında kategorideki tüm ürünleri mağaza düzeninde listeler. Bağlantıları `groupHref` / `categoryHref` / `skuHref`
+  ile oluşturun.
+- Bir **ürün tipi** (`ProductType`) yalnızca kategori sayfasındaki süzgeç düğmesidir; kendi sayfası yoktur. 25.12.2026
+  öncesi adresler (`/urunler/<eski-kategori>/…`) `LEGACY_CATEGORY` listesinden üretilen `legacyProductRedirects` ile
+  yeni yerlerine yönlendirilir; bu liste donmuştur, yeni ürün tiplerini eklemeyin. SKU `slug`
+  değerleri kategori içinde benzersiz olmalı ve hiçbir ürün tipi `slug` değeriyle aynı olmamalıdır; `products.ts`
+  derlemede bunu denetler.
 - Ürün verisini başka bir dosyaya kopyalamayın; sayfalar her zaman bu dosyadan okur.
 
 **Ürün fotoğrafları:** SKU paket fotoğrafları `public/images/catalog/<sku-slug>.webp` yoluna konur (dosya adı SKU'nun

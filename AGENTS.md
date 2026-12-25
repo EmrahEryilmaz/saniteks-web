@@ -38,7 +38,7 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
   categories; `/urunler/<group>/<category>` shows the description and then every SKU as a tile grid (`CategoryShop` +
   `ShopProductCard`, product types are only filter chips); each SKU has its own page `/urunler/<group>/<category>/<sku>`.
   Product types have no page. URLs from before 2026-12-25 (`/urunler/<old-category>/…`) redirect to the new place via
-  `legacyProductRedirects` (built from `LEGACY_CATEGORY`, which every product type must be in); `products.ts` throws if
+  `legacyProductRedirects` (built from `LEGACY_CATEGORY`, frozen: types added later are not listed); `products.ts` throws if
   a SKU slug equals a type slug.
 - Site-wide constants (contact info, nav) live in `src/lib/site.ts`.
 - i18n (`src/i18n/`): routes live under `src/app/[lang]/`; `src/proxy.ts` rewrites unprefixed URLs to Turkish and sends
@@ -81,7 +81,7 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
   Ürünler" = `hammadde`) no longer exist; do not call anything biodegradable/organic etc. without the owner's evidence.
 - Category images: the owner's travertine-step photos (`public/images/products/kategori-*-foto.webp`, 2026-11-23) for
   Bulaşık Süngerleri, Temizlik Bezleri, Diğer Ürünler and the Hammaddeler group; the other categories use existing
-  photos (`hammadde/*`, `corporate/converting-robot.webp`, `category-cloths.webp`). The Sanitex group image
+  photos (`hammadde/*`, `corporate/converting-robot.webp`) or are composed from 2026 packshots (`kesilmis-katlanmis-bezler.webp`). The Sanitex group image
   `sanitex-urunleri-paketler.webp` is composed from 2026 packshots (no barcodes visible). The older owner photo
   `public/images/products/hammadde/rulo-nonwoven-kece*.webp` is kept but not shown; recoloured-photo and procedural 3D
   versions were rejected.

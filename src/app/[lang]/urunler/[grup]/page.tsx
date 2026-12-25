@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { categoryHref, groupCategories, groupHref, productGroups as baseGroups } from "@/data/products";
+import { categoryHref, groupCategories, groupHref, productGroups as baseGroups, skuHref } from "@/data/products";
 import { privateLabelPath } from "@/data/privateLabel";
-import { intlLocales } from "@/i18n/config";
-import { getCategories, getGroup, getLocale, getProductGroups } from "@/i18n/data";
+import { intlLocales, localizePath } from "@/i18n/config";
+import { getAllSkus, getCategories, getGroup, getLocale, getProductGroups } from "@/i18n/data";
 import { pageMetadata } from "@/i18n/metadata";
 import { getT } from "@/i18n/server";
 import { site } from "@/lib/site";
+import { HashForward } from "@/components/products/HashForward";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, type Crumb } from "@/components/ui/Breadcrumbs";
 import { CategoryCard } from "@/components/ui/CategoryCard";
@@ -128,6 +129,9 @@ export default async function GroupPage({ params }: Props) {
         action={{ href: "/iletisim", label: t("İletişime geçin") }}
       />
 
+      <HashForward
+        targets={Object.fromEntries((await getAllSkus()).map((s) => [s.slug, localizePath(skuHref(s.category.slug, s.slug), locale)]))}
+      />
       <JsonLd data={breadcrumbJsonLd(crumbs, site.url, path, locale)} />
     </>
   );
