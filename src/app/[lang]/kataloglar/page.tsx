@@ -11,6 +11,7 @@ import { intlLocales } from "@/i18n/config";
 import { pageMetadata } from "@/i18n/metadata";
 import { getLocale, getT } from "@/i18n/server";
 import { site } from "@/lib/site";
+import { pageTexts } from "@/lib/pageTexts";
 
 const path = "/kataloglar";
 
@@ -28,8 +29,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   const heroImage = await getHeroImage();
   return pageMetadata({
-    title: t("Kataloglar"),
-    description: t("Saniteks ürün kataloglarını yayımlandıklarında görüntüleyin veya PDF olarak indirin."),
+    ...pageTexts.catalogs(t),
     path,
     image: { url: heroImage.src, alt: heroImage.alt, width: heroImage.width, height: heroImage.height },
   });

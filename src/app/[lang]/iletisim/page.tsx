@@ -13,18 +13,10 @@ import { pageMetadata } from "@/i18n/metadata";
 import { getLocale, getT } from "@/i18n/server";
 import type { Translate } from "@/i18n/translate";
 import { contactMessages } from "@/lib/contact-validation";
+import { pageTexts } from "@/lib/pageTexts";
 import { site } from "@/lib/site";
 
 const path = "/iletisim";
-
-function pageText(t: Translate) {
-  return {
-    title: t("İletişim"),
-    description: t(
-      "Saniteks iletişim bilgilerine ulaşın. Ürünler, satış ve iş birliği sorularınız için telefon veya e-posta üzerinden bizimle iletişime geçin.",
-    ),
-  };
-}
 
 function heroImage(t: Translate): HeroImage {
   return {
@@ -37,7 +29,7 @@ function heroImage(t: Translate): HeroImage {
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
-  const { title, description } = pageText(t);
+  const { title, description } = pageTexts.contact(t);
   const image = heroImage(t);
   return pageMetadata({
     title,
@@ -52,7 +44,7 @@ const contactLinkClass = `${textLinkClass} mt-2 inline-flex min-h-11 max-w-full 
 export default async function ContactPage() {
   const t = await getT();
   const locale = await getLocale();
-  const { title, description } = pageText(t);
+  const { title, description } = pageTexts.contact(t);
   const crumbs: Crumb[] = [{ label: t("Ana Sayfa"), href: "/" }, { label: title }];
   const pageUrl = `${site.url}${localizePath(path, locale)}`;
   const contactPageJsonLd = {

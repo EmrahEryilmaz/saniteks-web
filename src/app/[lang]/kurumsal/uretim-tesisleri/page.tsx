@@ -14,15 +14,14 @@ import { CtaSection } from "@/components/ui/CtaSection";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cx, focusStyle } from "@/components/ui/styles";
+import { pageTexts } from "@/lib/pageTexts";
 
 const PATH = "/kurumsal/uretim-tesisleri";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return corporateMetadata({
-    title: t("Üretim Tesisleri"),
-    description: t("Saniteks'in İstanbul'daki genel merkezi ve Sakarya Hendek'teki üretim tesisi: adres, iletişim ve üretim bilgileri."),
-    path: PATH,
+    ...pageTexts.facilities(t),
     image: await localized(corporateHeroImage),
   });
 }

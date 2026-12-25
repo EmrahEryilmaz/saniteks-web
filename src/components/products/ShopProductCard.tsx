@@ -67,14 +67,20 @@ export async function ShopProductCard({ entry, sizes, headingLevel = "h3" }: { e
             {sku.name}
           </Link>
         </Heading>
-        {sku.code ? <p className="mt-1 text-sm font-semibold tabular-nums text-link">{sku.code}</p> : null}
+        {sku.code ? (
+          <p className="mt-1 text-sm font-semibold tabular-nums text-link">
+            <bdi dir="ltr">{sku.code}</bdi>
+          </p>
+        ) : null}
         {sku.madeToOrder ? <p className="mt-1 text-xs font-semibold text-muted-foreground sm:hidden">{madeToOrderLabel(t)}</p> : null}
         {rows.length ? (
           <dl className="mt-3 space-y-1 text-xs leading-5 sm:text-sm">
             {rows.map((row) => (
               <div key={row.label} className="flex flex-wrap gap-x-1.5">
                 <dt className="text-muted-foreground">{row.label}:</dt>
-                <dd className="min-w-0 font-semibold tabular-nums break-words">{row.value}</dd>
+                <dd className="min-w-0 font-semibold tabular-nums break-words">
+                  <bdi>{row.value}</bdi>
+                </dd>
               </div>
             ))}
           </dl>

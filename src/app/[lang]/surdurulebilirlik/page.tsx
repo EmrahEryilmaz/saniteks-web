@@ -12,6 +12,7 @@ import { Section } from "@/components/ui/Section";
 import { containerClass, cx, headingLgClass } from "@/components/ui/styles";
 import { getLocale, getT } from "@/i18n/server";
 import { site } from "@/lib/site";
+import { pageTexts } from "@/lib/pageTexts";
 
 const PATH = "/surdurulebilirlik";
 
@@ -32,11 +33,7 @@ async function getHeroImage(): Promise<PageImage> {
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return corporateMetadata({
-    title: t("Sürdürülebilirlik"),
-    description: t(
-      "Saniteks’in sürdürülebilirlik yaklaşımını; kaynak verimliliği, sorumlu üretim, çevresel ve sosyal sorumluluk öncelikleriyle keşfedin.",
-    ),
-    path: PATH,
+    ...pageTexts.sustainability(t),
     image: await getHeroImage(),
   });
 }

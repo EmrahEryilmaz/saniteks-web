@@ -12,17 +12,14 @@ import { breadcrumbJsonLd, type Crumb } from "@/components/ui/Breadcrumbs";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Section } from "@/components/ui/Section";
 import { cx, headingLgClass } from "@/components/ui/styles";
+import { pageTexts } from "@/lib/pageTexts";
 
 const PATH = "/kurumsal/hakkinda";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return corporateMetadata({
-    title: t("Hakkında"),
-    description: t(
-      "Sanifoam grup şirketi Saniteks'i tanıyın: tarihçemiz, grup deneyimimiz ve Hendek tesisimizde temizlik süngerleri, bezleri ve ovucu ürünlerde üretimimiz.",
-    ),
-    path: PATH,
+    ...pageTexts.about(t),
     image: await localized(corporateHeroImage),
   });
 }

@@ -20,17 +20,14 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cx, headingHomeClass, headingLgClass, textLinkClass } from "@/components/ui/styles";
 import { privateLabelPath, retailers as baseRetailers } from "@/data/privateLabel";
 import { RetailerLogoStrip } from "@/components/products/PrivateLabel";
+import { pageTexts } from "@/lib/pageTexts";
 
 const PATH = "/urunler";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return pageMetadata({
-    title: t("Ürünler"),
-    description: t(
-      "Saniteks ürünleri: Sanitex bulaşık süngerleri ve temizlik bezleri, lamine ve keçe plakalar, kesilmiş bezler, rulo non-woven temizlik bezi ve ovucu keçe ile özel marka üretimi.",
-    ),
-    path: PATH,
+    ...pageTexts.products(t),
   });
 }
 

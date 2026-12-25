@@ -125,7 +125,9 @@ export default async function SkuPage({ params }: Props) {
                   {rows.map((row) => (
                     <div key={row.label} className="grid grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-4 py-3">
                       <dt className="text-muted-foreground">{row.label}</dt>
-                      <dd className="min-w-0 font-semibold tabular-nums break-words">{row.value}</dd>
+                      <dd className="min-w-0 font-semibold tabular-nums break-words">
+                        <bdi>{row.value}</bdi>
+                      </dd>
                     </div>
                   ))}
                 </dl>

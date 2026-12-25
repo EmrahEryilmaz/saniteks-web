@@ -72,6 +72,10 @@
   "… {products} …": [
     "src/components/corporate/withElements.tsx"
   ],
+  "“{query}” için {count} sonuç bulundu.": [
+    "src/components/search/HeaderSearch.tsx",
+    "src/components/search/SiteSearch.tsx"
+  ],
   "(yeni sekmede açılır)": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx",
@@ -572,7 +576,8 @@
     "data:privateLabel"
   ],
   "Açık Pozisyonlar": [
-    "src/app/[lang]/insan-kaynaklari/page.tsx"
+    "src/app/[lang]/insan-kaynaklari/page.tsx",
+    "src/lib/searchIndex.ts"
   ],
   "Açık pozisyonlardan birine ya da genel başvuru olarak başvurabilirsiniz. Formu gönderdiğinizde bilgileriniz ve CV dosyanız e-posta ile ilgili ekibimize iletilir; dosyanız web sitesinde saklanmaz.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
@@ -618,6 +623,7 @@
   "Ana Sayfa": [
     "data:footerNav",
     "data:mainNav",
+    "src/app/[lang]/arama/page.tsx",
     "src/app/[lang]/error.tsx",
     "src/app/[lang]/iletisim/page.tsx",
     "src/app/[lang]/insan-kaynaklari/page.tsx",
@@ -636,6 +642,10 @@
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
     "src/app/[lang]/urunler/page.tsx"
   ],
+  "Ara": [
+    "src/components/search/HeaderSearch.tsx",
+    "src/components/search/SiteSearch.tsx"
+  ],
   "Araç yıkamaya yönelik, iri gözenekli büyük oval süngerler.": [
     "data:categories"
   ],
@@ -648,8 +658,33 @@
   "Aradığınız sayfa taşınmış, kaldırılmış ya da adresi hatalı yazılmış olabilir. Aşağıdaki bağlantılardan devam edebilirsiniz.": [
     "src/app/[lang]/not-found.tsx"
   ],
+  "Arama": [
+    "src/lib/pageTexts.ts"
+  ],
+  "Arama sayfasında aç": [
+    "src/components/search/HeaderSearch.tsx"
+  ],
+  "Arama sonuçları": [
+    "src/app/[lang]/arama/page.tsx"
+  ],
+  "Arama şu anda yüklenemedi. Enter tuşuyla arama sayfasını açabilirsiniz.": [
+    "src/components/search/HeaderSearch.tsx"
+  ],
+  "Aramak istediğiniz kelimeyi yazın.": [
+    "src/components/search/SiteSearch.tsx"
+  ],
+  "Aramanızla eşleşen bir sonuç bulunamadı.": [
+    "src/components/search/SiteSearch.tsx"
+  ],
   "Aramanızla eşleşen bir ürün bulunamadı.": [
     "src/components/products/SkuSearch.tsx"
+  ],
+  "Aramayı kapat": [
+    "src/components/search/HeaderSearch.tsx"
+  ],
+  "Aranacak kelime veya ürün kodu": [
+    "src/components/search/HeaderSearch.tsx",
+    "src/components/search/SiteSearch.tsx"
   ],
   "Aranan nitelikler": [
     "src/components/careers/OpenPositions.tsx"
@@ -873,7 +908,8 @@
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
   "bize sorun": [
-    "src/components/products/SkuSearch.tsx"
+    "src/components/products/SkuSearch.tsx",
+    "src/components/search/SiteSearch.tsx"
   ],
   "Bize yazın": [
     "src/components/contact/ContactForm.tsx"
@@ -1352,6 +1388,9 @@
   "Farklı bir kelime deneyin veya aradığınız ürünü": [
     "src/components/products/SkuSearch.tsx"
   ],
+  "Farklı bir kelime veya ürün kodu deneyin, tüm ürünlere göz atın ya da": [
+    "src/components/search/SiteSearch.tsx"
+  ],
   "Farklı deneyimlere ve görüşlere saygıyla yaklaşmak, herkesin katkısını önemsemek.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
@@ -1530,7 +1569,8 @@
   ],
   "Grup Şirketleri": [
     "data:corporate",
-    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
+    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "Grup Şirketlerimiz": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
@@ -1561,7 +1601,8 @@
   ],
   "Hakkında": [
     "data:corporate",
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
+    "src/app/[lang]/kurumsal/hakkinda/page.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "Haklarınıza ilişkin taleplerinizi, kimliğinizi ve talebinizi açıklayan bilgilerle birlikte şirketimizin yukarıda belirtilen posta adresine yazılı olarak veya mevzuatın izin verdiği diğer yöntemlerle iletebilirsiniz.": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
@@ -1659,9 +1700,9 @@
   "İletişim": [
     "data:footerNav",
     "data:mainNav",
-    "src/app/[lang]/iletisim/page.tsx",
     "src/app/[lang]/not-found.tsx",
-    "src/components/layout/Footer.tsx"
+    "src/components/layout/Footer.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "İletişim bilgileri": [
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
@@ -1742,7 +1783,8 @@
     "data:footerNav",
     "data:mainNav",
     "src/app/[lang]/insan-kaynaklari/page.tsx",
-    "src/components/contact/ContactForm.tsx"
+    "src/components/contact/ContactForm.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "İnsan kaynakları hakkında konuşalım.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
@@ -1807,7 +1849,9 @@
   ],
   "Kabiliyetler": [
     "data:mainNav",
-    "src/app/[lang]/kabiliyetler/page.tsx"
+    "src/app/[lang]/kabiliyetler/page.tsx",
+    "src/lib/pageTexts.ts",
+    "src/lib/searchIndex.ts"
   ],
   "KABİLİYETLER": [
     "src/app/[lang]/kabiliyetler/page.tsx"
@@ -1818,7 +1862,8 @@
   "Kalite": [
     "data:footerNav",
     "data:mainNav",
-    "src/app/[lang]/kalite/[slug]/page.tsx"
+    "src/app/[lang]/kalite/[slug]/page.tsx",
+    "src/lib/searchIndex.ts"
   ],
   "KALİTE": [
     "src/app/[lang]/kabiliyetler/page.tsx",
@@ -1893,7 +1938,8 @@
   "Kataloglar": [
     "data:footerNav",
     "src/app/[lang]/kataloglar/page.tsx",
-    "src/lib/navigation.ts"
+    "src/lib/navigation.ts",
+    "src/lib/pageTexts.ts"
   ],
   "KATALOGLAR": [
     "src/app/[lang]/kataloglar/page.tsx"
@@ -2119,7 +2165,8 @@
   "KVKK Aydınlatma Metni": [
     "data:legalNav",
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx",
-    "src/components/careers/ApplicationForm.tsx"
+    "src/components/careers/ApplicationForm.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "KVKK’nin 11. maddesi kapsamında şirketimize başvurarak:": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
@@ -2559,8 +2606,15 @@
   "Örn. 100.0.350 veya oluklu": [
     "src/components/products/SkuSearch.tsx"
   ],
+  "Örn. oluklu sünger, 100.0.350 veya kalite": [
+    "src/components/search/HeaderSearch.tsx",
+    "src/components/search/SiteSearch.tsx"
+  ],
   "Özel Bulaşık Süngerleri": [
     "data:categories"
+  ],
+  "Özel marka": [
+    "src/lib/searchIndex.ts"
   ],
   "ÖZEL MARKA (PL) ÜRETİMİ": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
@@ -2571,14 +2625,16 @@
     "src/app/[lang]/urunler/page.tsx"
   ],
   "Özel Marka Üretimi": [
-    "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
+    "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "Özel marka üretimi yaptığımız zincirler": [
     "src/components/products/PrivateLabel.tsx"
   ],
   "Özel Markalar": [
     "src/app/[lang]/urunler/[grup]/page.tsx",
-    "src/lib/navigation.ts"
+    "src/lib/navigation.ts",
+    "src/lib/searchIndex.ts"
   ],
   "ÖZEL MARKALAR": [
     "src/app/[lang]/urunler/page.tsx"
@@ -2820,7 +2876,7 @@
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
   ],
   "Sanifoam grup şirketi Saniteks'i tanıyın: tarihçemiz, grup deneyimimiz ve Hendek tesisimizde temizlik süngerleri, bezleri ve ovucu ürünlerde üretimimiz.": [
-    "src/app/[lang]/kurumsal/hakkinda/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Sanifoam ve Sanitex logoları ile temizlik süngeri bulunan katalog kapağı": [
     "src/app/[lang]/kataloglar/page.tsx"
@@ -2843,7 +2899,7 @@
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
   "Saniteks iletişim bilgilerine ulaşın. Ürünler, satış ve iş birliği sorularınız için telefon veya e-posta üzerinden bizimle iletişime geçin.": [
-    "src/app/[lang]/iletisim/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks kalite, çevre ve iş sağlığı ve güvenliği politikaları: sürekli iyileştirme, sıfır hata, çevreye duyarlı üretim ve güvenli çalışma ortamı.": [
     "data:quality"
@@ -2862,16 +2918,16 @@
     "src/app/[lang]/page.tsx"
   ],
   "Saniteks üretim kabiliyetleri: non-woven keçe üretimi, non-woven temizlik bezi üretimi, laminasyon, sünger kesim ve şekillendirme, converting ve paketleme.": [
-    "src/app/[lang]/kabiliyetler/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks üretiminin yapıldığı Hendek (Sakarya) fabrikasının dış cephesi ve yükleme rampaları": [
     "data:corporate"
   ],
   "Saniteks ürün kataloglarını yayımlandıklarında görüntüleyin veya PDF olarak indirin.": [
-    "src/app/[lang]/kataloglar/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks ürünleri: Sanitex bulaşık süngerleri ve temizlik bezleri, lamine ve keçe plakalar, kesilmiş bezler, rulo non-woven temizlik bezi ve ovucu keçe ile özel marka üretimi.": [
-    "src/app/[lang]/urunler/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks ürünlerinin üretimine ilişkin ISO 9001 kalite yönetim sistemi belgesi.": [
     "data:quality"
@@ -2880,13 +2936,16 @@
     "data:quality"
   ],
   "Saniteks web sitesi ve iletişim formu kapsamındaki kişisel veri işleme süreçlerine ilişkin bilgilendirme.": [
-    "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
+    "src/lib/pageTexts.ts"
+  ],
+  "Saniteks web sitesinde ürün, ürün kodu ve sayfa arayın.": [
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks, kendi adını taşıyan markanın yanı sıra STAR ve Blues markalarıyla bulaşık, banyo ve oto süngerleri üretir; mikrofiber temizlik bezleri, ovucu keçeler ve çelik ovma telleriyle evsel ve endüstriyel kullanıma yönelik geniş bir temizlik ürün gamı sunar.": [
     "src/app/[lang]/kurumsal/hakkinda/page.tsx"
   ],
   "Saniteks, Sanifoam çatısı altında faaliyet gösteren grup şirketlerinden biridir: Sanifoam, Saniteks, Sanifoam GmbH, Ultech, Corefix ve Sanicar.": [
-    "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks, Sanifoam grubunun Çevre Politikası doğrultusunda çevre üzerinde oluşabilecek olumsuz etkileri azaltmayı ve önlemeyi hedefler. Ulusal ve uluslararası yasal düzenlemelere, çevreyle ilgili kanun, mevzuat ve diğer yükümlülüklere eksiksiz uyarız.": [
     "data:quality"
@@ -2898,16 +2957,16 @@
     "data:productGroups"
   ],
   "Saniteks; A101, BİM, FİLE, ŞOK, Metro, Gratis, CarrefourSA ve Koçtaş için zincirlerin kendi markalarıyla temizlik süngeri, bez ve ovucu ürünler üretir.": [
-    "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks’in çalışma yaklaşımını ve çalışma kültürünü keşfedin. Açık pozisyonlar ve genel başvuru olanakları hakkında bilgi edinin.": [
-    "src/app/[lang]/insan-kaynaklari/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks'in İstanbul'daki genel merkezi ve Sakarya Hendek'teki üretim tesisi: adres, iletişim ve üretim bilgileri.": [
-    "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks’in sürdürülebilirlik yaklaşımını; kaynak verimliliği, sorumlu üretim, çevresel ve sosyal sorumluluk öncelikleriyle keşfedin.": [
-    "src/app/[lang]/surdurulebilirlik/page.tsx"
+    "src/lib/pageTexts.ts"
   ],
   "Saniteks’te çalışma yaklaşımını, birlikte üretmenin değerini ve kariyer olanaklarına ilişkin bilgileri keşfedin.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
@@ -2957,6 +3016,10 @@
   ],
   "Satış": [
     "src/components/contact/ContactForm.tsx"
+  ],
+  "Sayfa": [
+    "src/components/search/SearchResults.tsx",
+    "src/lib/searchIndex.ts"
   ],
   "Sayfa bulunamadı": [
     "src/app/[lang]/not-found.tsx"
@@ -3042,8 +3105,14 @@
   "Site bağlantıları": [
     "src/components/layout/Footer.tsx"
   ],
+  "SİTE İÇİ ARAMA": [
+    "src/app/[lang]/arama/page.tsx"
+  ],
   "Site menüsü": [
     "src/components/layout/MobileMenu.tsx"
+  ],
+  "Sitede ara": [
+    "src/components/search/HeaderSearch.tsx"
   ],
   "Siyah": [
     "data:categories"
@@ -3297,7 +3366,8 @@
   "Sürdürülebilirlik": [
     "data:footerNav",
     "data:mainNav",
-    "src/app/[lang]/surdurulebilirlik/page.tsx"
+    "src/app/[lang]/surdurulebilirlik/page.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "SÜRDÜRÜLEBİLİRLİK": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -3505,6 +3575,12 @@
   "Tüm faaliyetlerimiz “Toplam Kalite Sorumluluğu” bilinciyle sürdürülür ve geliştirilir.": [
     "data:quality"
   ],
+  "Tüm sonuçları göster ({count})": [
+    "src/components/search/HeaderSearch.tsx"
+  ],
+  "Tüm ürünler": [
+    "src/components/search/SiteSearch.tsx"
+  ],
   "Tüm ürünler.": [
     "src/app/[lang]/urunler/page.tsx"
   ],
@@ -3573,7 +3649,8 @@
   ],
   "Üretim Tesisleri": [
     "data:corporate",
-    "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
+    "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx",
+    "src/lib/pageTexts.ts"
   ],
   "Üretim Tesislerimiz": [
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
@@ -3608,6 +3685,9 @@
   "Üretimin her aşamasını sürekli iyileştirme ve sıfır hata ilkeleriyle yürütüyoruz. Kalite, çevre ve iş sağlığı ve güvenliği politikalarımızı inceleyin.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
   ],
+  "Ürün": [
+    "src/components/search/SearchResults.tsx"
+  ],
   "Ürün adı ve varsa ürün kodu (ambalaj üzerinde yer alır)": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
@@ -3617,8 +3697,17 @@
   "Ürün adı, ürün kodu veya kategoriye göre arayın; her ürün ölçü ve koli bilgileriyle kendi sayfasında yer alır.": [
     "src/app/[lang]/urunler/page.tsx"
   ],
+  "Ürün adı, ürün kodu veya konu yazarak sitede arayın.": [
+    "src/app/[lang]/arama/page.tsx"
+  ],
+  "Ürün adı, ürün kodu veya konu yazın.": [
+    "src/components/search/HeaderSearch.tsx"
+  ],
   "Ürün bilgilerine düzenli ve kolay erişim.": [
     "src/app/[lang]/kataloglar/page.tsx"
+  ],
+  "Ürün grubu": [
+    "src/components/search/SearchResults.tsx"
   ],
   "ÜRÜN GRUBU": [
     "src/app/[lang]/urunler/[grup]/page.tsx",
@@ -3697,7 +3786,9 @@
     "src/app/[lang]/urunler/[grup]/page.tsx",
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
     "src/app/[lang]/urunler/page.tsx",
-    "src/i18n/server.ts"
+    "src/i18n/server.ts",
+    "src/lib/pageTexts.ts",
+    "src/lib/searchIndex.ts"
   ],
   "ÜRÜNLER": [
     "src/app/[lang]/urunler/[grup]/page.tsx"
@@ -3893,6 +3984,9 @@
   ],
   "yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
+  ],
+  "Yükleniyor…": [
+    "src/components/search/HeaderSearch.tsx"
   ],
   "Zemin rengi": [
     "data:categories"
