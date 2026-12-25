@@ -1,0 +1,45 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/[lang]/layout,_N_T_/[lang]/urunler/layout,_N_T_/[lang]/urunler/[grup]/layout,_N_T_/[lang]/urunler/[grup]/page,_N_T_/en/urunler/hammaddeler"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/$d$lang",
+    "/$d$lang/urunler/$d$grup/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 32,
+        "slots": {
+          "children": {
+            "hints": 64,
+            "slots": {
+              "children": {
+                "hints": 96,
+                "slots": {
+                  "children": {
+                    "hints": 160,
+                    "slots": null
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/c53e801f0628ac3c79a25a9a6b87c357e77f86b7a1986635579c70c8af0f45eb/$/en/urunler/hammaddeler",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/[lang]/urunler/[grup]/page"
+    },
+    "isFallback": false
+  }
+}
