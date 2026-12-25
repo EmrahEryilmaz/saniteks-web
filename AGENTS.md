@@ -17,7 +17,7 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
 ## Stack
 - Next.js 16 App Router (`src/app`), React 19, TypeScript strict, alias `@/*` → `src/*`.
 - Tailwind CSS 4, CSS-first config in `src/app/globals.css` (design tokens live there — no tailwind.config).
-- Swiper 14 for the home hero slider; nodemailer for `/api/contact` and `/api/apply`.
+- nodemailer for `/api/contact` and `/api/apply`.
 
 ## Conventions
 - Design tokens: use semantic utilities only (`bg-surface`, `bg-surface-muted`, `bg-surface-strong`, `text-foreground`,
@@ -68,7 +68,7 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
   Vileda), seconds or defective stock.
 - Categories (2026-11-23): Temizlik Süngerleri, Temizlik Bezleri, Ovucu Materyaller, Özel Formlu Süngerler, Doğal Ürünler
   (natürel lifli and selülozik items only — do not call anything biodegradable/organic etc. without the owner's evidence),
-  Plaka ve Rulo Ürünler. The home page shows these six plus an "Özel Marka Üretimi" card.
+  Plaka ve Rulo Ürünler.
 - Category images are the owner's photos (2026-11-23), all in one scene style (products on travertine steps):
   `public/images/products/kategori-<slug>-foto.webp` for the five product categories and
   `kategori-plaka-ve-rulo-urunler-foto.webp` for `hammadde`; 4:3, used both as page hero and on cards.
@@ -94,8 +94,8 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
   background). Never serve anything under `/icons/`: on the Plesk/Apache host it is a server-wide alias to Apache's icons.
 - HR: job applications and "İnsan Kaynakları" contact messages go to `site.contact.hrEmail` (ik@sanifoam.com.tr)
   unless `HR_TO` is set.
-- Home slider lifestyle photos come from the 2016 catalogue (licence unverified); slide 3 was AI-upscaled and retouched
-  (detergent bottle removed).
+- Home page (owner decision 2026-12-25): only one static hero (`HomeHero`, content in `homeHeroContent.ts`) followed
+  by the footer — no slider, no other sections. Its lifestyle photo comes from the 2016 catalogue (licence unverified).
 
 ## Working rules
 - `/images/*` is served with a 30-day cache header: when an image's content changes, save it under a new filename and

@@ -10,7 +10,7 @@ import * as corporate from "@/data/corporate";
 import * as privateLabel from "@/data/privateLabel";
 import { categories } from "@/data/products";
 import * as quality from "@/data/quality";
-import { heroSlides } from "@/components/home/heroSlides";
+import { homeHero } from "@/components/home/homeHeroContent";
 import { footerNav, legalNav, mainNav, site } from "@/lib/site";
 
 export const translatableData: Record<string, unknown> = {
@@ -20,7 +20,7 @@ export const translatableData: Record<string, unknown> = {
   corporate: { ...corporate },
   privateLabel: { ...privateLabel },
   quality: { ...quality },
-  heroSlides,
+  homeHero,
   siteText: { tagline: site.tagline, footerTagline: site.footerTagline },
   mainNav,
   footerNav,
