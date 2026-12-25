@@ -1261,7 +1261,7 @@
  "Ürünün formu, yapısı ve kullanım alanı birlikte değerlendirilerek ihtiyaca uygun seçenek belirlenebilir.": "Unter Berücksichtigung von Form, Aufbau und Einsatzbereich des Produkts lässt sich die passende Variante bestimmen.",
  "Yarı Mamuller": "Halbfabrikate",
  "Yarı mamuller, temizlik ürünleri üreten ve kendi ambalajında satış yapan firmalar için hazırladığımız plaka ve bez ürünlerdir.": "Halbfabrikate sind Platten und Tücher, die wir für Hersteller von Reinigungsprodukten und für Unternehmen vorbereiten, die in eigener Verpackung verkaufen.",
- "“{query}” için {count} sonuç bulundu.": "{count} Ergebnisse für „{query}“ gefunden.",
+ "“{query}” için {count} sonuç bulundu.": "Ergebnisse für „{query}“: {count}.",
  "Ara": "Suchen",
  "Arama": "Suche",
  "Arama sayfasında aç": "Auf der Suchseite öffnen",

@@ -46,7 +46,10 @@ export async function Header() {
           </nav>
           <div className="flex items-center gap-1">
             <HeaderSearch />
-            <LanguageSwitcher />
+            {/* Below sm the row has no room for it next to search and menu; the mobile menu lists the languages. */}
+            <div className="hidden sm:block">
+              <LanguageSwitcher />
+            </div>
           </div>
           <div className="xl:hidden">
             <MobileMenu

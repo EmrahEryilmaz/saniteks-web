@@ -8,6 +8,7 @@ import { localizePath, type Locale } from "@/i18n/config";
 import { Link } from "@/i18n/Link";
 import { MAX_QUERY_LENGTH, prepareIndex, search, type SearchEntry } from "@/lib/search";
 import { SearchResults } from "./SearchResults";
+import { useSettled } from "./useSettled";
 
 /** How many results the dialog shows; the rest are on the /arama page. */
 const PREVIEW = 6;
@@ -52,13 +53,24 @@ export function HeaderSearch() {
   const [entries, setEntries] = useState<SearchEntry[] | null>(null);
   const [failed, setFailed] = useState(false);
   const titleId = useId();
-  const statusId = useId();
   const searchPath = localizePath("/arama", locale);
 
   const index = useMemo(() => (entries ? prepareIndex(entries) : null), [entries]);
   const hits = useMemo(() => (index ? search(index, query) : []), [index, query]);
   const trimmed = query.trim();
   const fullHref = trimmed ? `/arama?q=${encodeURIComponent(trimmed)}` : "/arama";
+  const status = useSettled(
+    failed
+      ? t("Arama şu anda yüklenemedi. Enter tuşuyla arama sayfasını açabilirsiniz.")
+      : !trimmed
+        ? t("Ürün adı, ürün kodu veya konu yazın.")
+        : !entries
+          ? t("Yükleniyor…")
+          : t("“{query}” için {count} sonuç bulundu.", {
+              query: trimmed,
+              count: hits.length,
+            }),
+  );
 
   const open = () => {
     const dialog = dialogRef.current;
@@ -161,7 +173,6 @@ export function HeaderSearch() {
               placeholder={t("Örn. oluklu sünger, 100.0.350 veya kalite")}
               autoComplete="off"
               enterKeyHint="search"
-              aria-describedby={statusId}
               className={cx(
                 "min-h-12 w-full min-w-0 rounded-sm border border-border-strong bg-surface px-4 text-base placeholder:text-subtle-foreground",
                 focusStyle,
@@ -179,14 +190,8 @@ export function HeaderSearch() {
             </button>
           </form>
 
-          <p id={statusId} role="status" aria-live="polite" className="mt-4 text-sm text-muted-foreground tabular-nums">
-            {failed
-              ? t("Arama şu anda yüklenemedi. Enter tuşuyla arama sayfasını açabilirsiniz.")
-              : !trimmed
-                ? t("Ürün adı, ürün kodu veya konu yazın.")
-                : !entries
-                  ? t("Yükleniyor…")
-                  : t("“{query}” için {count} sonuç bulundu.", { query: trimmed, count: hits.length })}
+          <p role="status" aria-live="polite" className="mt-4 text-sm text-muted-foreground tabular-nums">
+            {status}
           </p>
 
           {trimmed && hits.length ? (

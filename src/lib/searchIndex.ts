@@ -83,6 +83,7 @@ export async function buildSearchIndex(locale: Locale): Promise<SearchEntry[]> {
   });
 
   entries.push(
+    page(pageTexts.products(t)),
     page(pageTexts.privateLabel(t), [t("Özel Markalar"), t("Özel marka")].join(" ")),
     page(pageTexts.catalogs(t)),
     page(pageTexts.about(t)),

@@ -18,7 +18,11 @@ function PageIcon() {
 /** Result list shared by the /arama page and the header search dialog (entries already localized). */
 export function SearchResults({ hits, compact = false, onNavigate }: { hits: SearchHit[]; compact?: boolean; onNavigate?: () => void }) {
   const t = useT();
-  const kindLabel = { product: t("Ürün"), category: t("Ürün grubu"), page: t("Sayfa") };
+  const kindLabel = {
+    product: t("Ürün"),
+    category: t("Ürün grubu"),
+    page: t("Sayfa"),
+  };
   return (
     <ul className={compact ? "divide-y divide-border" : "grid gap-3"}>
       {hits.map((hit) => (
@@ -39,13 +43,7 @@ export function SearchResults({ hits, compact = false, onNavigate }: { hits: Sea
               )}
             >
               {hit.image ? (
-                <Image
-                  src={hit.image}
-                  alt=""
-                  fill
-                  sizes="80px"
-                  className={hit.kind === "product" ? "object-contain p-1" : "object-cover"}
-                />
+                <Image src={hit.image} alt="" fill sizes="80px" className={hit.kind === "product" ? "object-contain p-1" : "object-cover"} />
               ) : (
                 <PageIcon />
               )}
@@ -57,7 +55,11 @@ export function SearchResults({ hits, compact = false, onNavigate }: { hits: Sea
               </span>
               <span className="mt-0.5 block font-semibold leading-snug break-words group-hover:text-link">
                 {hit.title}
-                {hit.code ? <span dir="ltr" className="ms-2 inline-block text-sm font-normal tabular-nums text-link">{hit.code}</span> : null}
+                {hit.code ? (
+                  <span className="ms-2 inline-block text-sm font-normal tabular-nums text-link">
+                    <bdi dir="ltr">{hit.code}</bdi>
+                  </span>
+                ) : null}
               </span>
               {hit.excerpt && !compact ? <span className="mt-1 block text-sm leading-6 text-muted-foreground">{hit.excerpt}</span> : null}
               {hit.excerpt && compact ? <span className="mt-0.5 block truncate text-xs text-muted-foreground">{hit.excerpt}</span> : null}

@@ -1,11 +1,13 @@
 "use client";
 
+import { useRouter } from "next/navigation";
 import { useDeferredValue, useEffect, useId, useMemo, useRef, useState } from "react";
 import { cx, focusStyle } from "@/components/ui/styles";
 import { useT } from "@/i18n/client";
 import { Link } from "@/i18n/Link";
 import { MAX_QUERY_LENGTH, prepareIndex, search, type SearchEntry } from "@/lib/search";
 import { SearchResults } from "./SearchResults";
+import { useSettled } from "./useSettled";
 
 /**
  * Search form and results of the /arama page. Rendered on the server with the query from the URL, so a plain form
@@ -13,44 +15,61 @@ import { SearchResults } from "./SearchResults";
  */
 export function SiteSearch({ entries, initialQuery, action }: { entries: SearchEntry[]; initialQuery: string; action: string }) {
   const t = useT();
+  const router = useRouter();
   const [query, setQuery] = useState(initialQuery);
   const deferred = useDeferredValue(query);
   const index = useMemo(() => prepareIndex(entries), [entries]);
   const hits = useMemo(() => search(index, deferred), [index, deferred]);
   const inputId = useId();
-  const statusId = useId();
 
-  // A new search from the header while this page is open renders it again with another query: follow it.
-  const lastInitial = useRef(initialQuery);
+  // The query that ?q= holds: the one this page was rendered with, or the last one written to the URL below.
+  const urlQuery = useRef(initialQuery);
+
+  // Rendered again with a query this component did not write (a header search, Back/Forward): follow it.
   useEffect(() => {
-    if (initialQuery !== lastInitial.current) {
-      lastInitial.current = initialQuery;
+    if (initialQuery !== urlQuery.current) {
+      urlQuery.current = initialQuery;
       setQuery(initialQuery);
     }
   }, [initialQuery]);
 
-  // Keep ?q= in step with the input so the result can be shared or bookmarked. The native history API updates the
-  // address without a server round trip or a history entry per keystroke.
+  // Keep ?q= in step with the input (without a history entry per keystroke), so the result can be shared and is still
+  // there after opening a result and going back. Through the router, so that its history entry has the query too.
   useEffect(() => {
+    const trimmed = query.trim();
+    if (trimmed === urlQuery.current) return;
     const id = window.setTimeout(() => {
+      urlQuery.current = trimmed;
       const url = new URL(window.location.href);
-      const trimmed = query.trim();
-      if ((url.searchParams.get("q") ?? "") === trimmed) return;
       if (trimmed) url.searchParams.set("q", trimmed);
       else url.searchParams.delete("q");
-      window.history.replaceState(null, "", url);
-    }, 300);
+      router.replace(`${url.pathname}${url.search}`, { scroll: false });
+    }, 400);
     return () => window.clearTimeout(id);
-  }, [query]);
+  }, [query, router]);
 
   const trimmed = deferred.trim();
+  const status = useSettled(
+    trimmed
+      ? t("“{query}” için {count} sonuç bulundu.", {
+          query: trimmed,
+          count: hits.length,
+        })
+      : t("Aramak istediğiniz kelimeyi yazın."),
+  );
   return (
     <div>
-      <form role="search" action={action} method="get" onSubmit={(e) => {
+      <form
+        role="search"
+        action={action}
+        method="get"
+        onSubmit={(e) => {
           // Results already follow the input; just close the on-screen keyboard.
           e.preventDefault();
           (document.activeElement as HTMLElement | null)?.blur();
-        }} className="max-w-3xl">
+        }}
+        className="max-w-3xl"
+      >
         <label htmlFor={inputId} className="mb-2 block text-sm font-semibold">
           {t("Aranacak kelime veya ürün kodu")}
         </label>
@@ -65,7 +84,6 @@ export function SiteSearch({ entries, initialQuery, action }: { entries: SearchE
             placeholder={t("Örn. oluklu sünger, 100.0.350 veya kalite")}
             autoComplete="off"
             enterKeyHint="search"
-            aria-describedby={statusId}
             autoFocus={!initialQuery}
             className={cx(
               "min-h-12 w-full min-w-0 rounded-sm border border-border-strong bg-surface px-4 text-base placeholder:text-subtle-foreground",
@@ -84,8 +102,8 @@ export function SiteSearch({ entries, initialQuery, action }: { entries: SearchE
         </div>
       </form>
 
-      <p id={statusId} role="status" aria-live="polite" className="mt-6 text-sm text-muted-foreground tabular-nums">
-        {trimmed ? t("“{query}” için {count} sonuç bulundu.", { query: trimmed, count: hits.length }) : t("Aramak istediğiniz kelimeyi yazın.")}
+      <p role="status" aria-live="polite" className="mt-6 text-sm text-muted-foreground tabular-nums">
+        {status}
       </p>
 
       {trimmed && hits.length ? (
@@ -104,8 +122,11 @@ export function SiteSearch({ entries, initialQuery, action }: { entries: SearchE
             </Link>
             .
           </p>
-          <p className="mt-4">
-            <Link className={cx("text-sm font-semibold text-link underline underline-offset-4", focusStyle)} href="/urunler">
+          <p className="mt-2">
+            <Link
+              className={cx("inline-flex min-h-11 items-center text-sm font-semibold text-link underline underline-offset-4", focusStyle)}
+              href="/urunler"
+            >
               {t("Tüm ürünler")}
             </Link>
           </p>

@@ -30,8 +30,14 @@ export function foldSearch(value: string): string {
     .replace(/ı/g, "i")
     .normalize("NFD")
     .replace(/\p{M}/gu, "")
-    .replace(/ß/g, "ss");
+    .replace(/ß/g, "ss")
+    .replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660)) // Arabic-Indic digits
+    .replace(/[\u06f0-\u06f9]/g, (d) => String(d.charCodeAt(0) - 0x06f0)) // Persian digits
+    .replace(/\u066b/g, "."); // Arabic decimal separator
 }
+
+/** "non-woven" is also found as "nonwoven". */
+const joinHyphens = (value: string) => value.replace(/(\p{L})-(?=\p{L})/gu, "$1");
 
 /** Product codes are found with or without separators: "100.0.350", "1000350", "100 0 350". */
 const compactCode = (value: string) => value.replace(/[^0-9a-z]/gi, "").toLowerCase();
@@ -45,7 +51,7 @@ export function searchTerms(query: string): string[] {
     .slice(0, 8);
 }
 
-type Prepared = { entry: SearchEntry; title: string; code: string; codeCompact: string; trail: string; rest: string };
+type Prepared = { entry: SearchEntry; title: string; code: string; codeCompact: string; trail: string; rest: string; joined: string };
 
 export function prepareIndex(entries: SearchEntry[]): Prepared[] {
   return entries.map((entry) => ({
@@ -55,6 +61,7 @@ export function prepareIndex(entries: SearchEntry[]): Prepared[] {
     codeCompact: compactCode(entry.code ?? ""),
     trail: foldSearch(entry.trail),
     rest: foldSearch([entry.excerpt, entry.keywords].filter(Boolean).join(" ")),
+    joined: joinHyphens(foldSearch([entry.title, entry.trail, entry.excerpt, entry.keywords].filter(Boolean).join(" "))),
   }));
 }
 
@@ -62,12 +69,14 @@ const startsWord = (text: string, term: string) => text.startsWith(term) || text
 
 function scoreTerm(p: Prepared, term: string): number {
   const compact = compactCode(term);
-  if (p.code && (p.code.includes(term) || (compact.length >= 3 && /\d/.test(compact) && p.codeCompact.includes(compact)))) {
+  // Without separators only from the start of the code: "1000350" finds 100.0.350-30, but "350" does not find 114.0.003-50.
+  if (p.code && (p.code.includes(term) || (compact.length >= 3 && /\d/.test(compact) && p.codeCompact.startsWith(compact)))) {
     return p.code.startsWith(term) || p.codeCompact.startsWith(compact) ? 12 : 9;
   }
   if (p.title.includes(term)) return startsWord(p.title, term) ? 8 : 5;
   if (p.trail.includes(term)) return startsWord(p.trail, term) ? 4 : 3;
   if (p.rest.includes(term)) return startsWord(p.rest, term) ? 2 : 1;
+  if (p.joined.includes(term)) return 1;
   return 0;
 }
 

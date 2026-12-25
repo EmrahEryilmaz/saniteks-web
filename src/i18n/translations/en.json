@@ -1261,7 +1261,7 @@
  "Ürünün formu, yapısı ve kullanım alanı birlikte değerlendirilerek ihtiyaca uygun seçenek belirlenebilir.": "The right option can be found by considering the product's shape, structure and area of use together.",
  "Yarı Mamuller": "Semi-Finished Products",
  "Yarı mamuller, temizlik ürünleri üreten ve kendi ambalajında satış yapan firmalar için hazırladığımız plaka ve bez ürünlerdir.": "Semi-finished products are the sheets and cloths we prepare for companies that make cleaning products or sell them in their own packaging.",
- "“{query}” için {count} sonuç bulundu.": "{count} results found for “{query}”.",
+ "“{query}” için {count} sonuç bulundu.": "Results for “{query}”: {count}.",
  "Ara": "Search",
  "Arama": "Search",
  "Arama sayfasında aç": "Open on the search page",

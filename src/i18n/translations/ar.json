@@ -1261,7 +1261,7 @@
  "Ürünün formu, yapısı ve kullanım alanı birlikte değerlendirilerek ihtiyaca uygun seçenek belirlenebilir.": "يمكن تحديد الخيار المناسب بمراعاة شكل المنتج وبنيته ومجال استخدامه معًا.",
  "Yarı Mamuller": "المنتجات نصف المصنّعة",
  "Yarı mamuller, temizlik ürünleri üreten ve kendi ambalajında satış yapan firmalar için hazırladığımız plaka ve bez ürünlerdir.": "المنتجات نصف المصنّعة هي ألواح وأقمشة نجهّزها للشركات التي تصنع منتجات التنظيف أو تبيعها بتغليفها الخاص.",
- "“{query}” için {count} sonuç bulundu.": "تم العثور على {count} نتيجة لـ «{query}».",
+ "“{query}” için {count} sonuç bulundu.": "نتائج البحث عن «{query}»: {count}.",
  "Ara": "بحث",
  "Arama": "البحث",
  "Arama sayfasında aç": "فتح في صفحة البحث",

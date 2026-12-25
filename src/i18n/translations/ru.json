@@ -1261,7 +1261,7 @@
  "Ürünün formu, yapısı ve kullanım alanı birlikte değerlendirilerek ihtiyaca uygun seçenek belirlenebilir.": "Подходящий вариант можно подобрать, учитывая форму, структуру и область применения изделия.",
  "Yarı Mamuller": "Полуфабрикаты",
  "Yarı mamuller, temizlik ürünleri üreten ve kendi ambalajında satış yapan firmalar için hazırladığımız plaka ve bez ürünlerdir.": "Полуфабрикаты — это листы и салфетки, которые мы готовим для производителей чистящих товаров и компаний, продающих их в собственной упаковке.",
- "“{query}” için {count} sonuç bulundu.": "По запросу «{query}» найдено результатов: {count}.",
+ "“{query}” için {count} sonuç bulundu.": "Результаты по запросу «{query}»: {count}.",
  "Ara": "Найти",
  "Arama": "Поиск",
  "Arama sayfasında aç": "Открыть на странице поиска",
