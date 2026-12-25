@@ -1,0 +1,1902 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    },
+    {
+      "source": "/kurumsal",
+      "destination": "/kurumsal/hakkinda",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kurumsal(?:/)?$"
+    },
+    {
+      "source": "/kalite",
+      "destination": "/kalite/politikalarimiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kalite(?:/)?$"
+    },
+    {
+      "source": "/kalite/kalite-politikamiz",
+      "destination": "/kalite/politikalarimiz#kalite-politikamiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kalite/kalite-politikamiz(?:/)?$"
+    },
+    {
+      "source": "/kalite/cevre-politikamiz",
+      "destination": "/kalite/politikalarimiz#cevre-politikamiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kalite/cevre-politikamiz(?:/)?$"
+    },
+    {
+      "source": "/kalite/isg-politikasi",
+      "destination": "/kalite/politikalarimiz#isg-politikamiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/kalite/isg-politikasi(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/klasik-temizlik-sungeri",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/klasik-temizlik-sungeri(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/super-tekli-duz",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/super-tekli-duz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/super-tekli-duz(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-302-72",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-302-72",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-302-72(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-350-40",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-350-40",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-350-40(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-376-24",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-376-24",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-376-24(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-410-30",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-410-30",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-410-30(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-800-66t",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-800-66t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-800-66t(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-750-48",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-750-48",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-750-48(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-850-36t",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-850-36t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-850-36t(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/oluklu-temizlik-sungeri",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/oluklu-temizlik-sungeri(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/super-tekli-oluklu",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/super-tekli-oluklu",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/super-tekli-oluklu(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/100-0-350-30",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-350-30",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/100-0-350-30(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/100-0-400-16",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-400-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/100-0-400-16(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/100-0-600-c",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-600-c",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/100-0-600-c(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/100-0-800-120t",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-800-120t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/100-0-800-120t(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/100-0-850-60t",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-850-60t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/100-0-850-60t(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/100-0-876-60t",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-876-60t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/100-0-876-60t(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/ozel-bulasik-sungerleri",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/ozel-bulasik-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/101-0-304-36",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-304-36",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/101-0-304-36(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/endustriyel-temizlik-sungeri",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/endustriyel-temizlik-sungeri(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/102-0-600-60",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-600-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/102-0-600-60(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/102-0-090-16",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-090-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/102-0-090-16(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/102-0-101-16",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-101-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/102-0-101-16(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri/102-0-102-16",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-102-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri/102-0-102-16(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/dogal-bulasik-sungerleri",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/dogal-bulasik-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/101-0-303-36",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-303-36",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/101-0-303-36(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/103-0-003-20",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri/103-0-003-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/103-0-003-20(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/cok-amacli-temizlik-bezi",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/cok-amacli-temizlik-bezi(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-050-20",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-050-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-050-20(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-001-20",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-001-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-001-20(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-002-20",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-002-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-002-20(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-201-20",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-201-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-201-20(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-650-c",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-650-c",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-650-c(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-663-c",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-663-c",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-663-c(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/rulo-temizlik-bezi",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/rulo-temizlik-bezi(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-840-12",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-840-12",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-840-12(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-841-12",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-841-12",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-841-12(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/110-0-842-12",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-842-12",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/110-0-842-12(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/cam-ve-mikrofiber-bez",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/cam-ve-mikrofiber-bez(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/113-0-001-48",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/113-0-001-48",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/113-0-001-48(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/116-0-005-50",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/116-0-005-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/116-0-005-50(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/112-0-002-60",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/112-0-002-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/112-0-002-60(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/yer-bezi",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/yer-bezi(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/114-0-003-50",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/114-0-003-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/114-0-003-50(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/114-0-001-50",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/114-0-001-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/114-0-001-50(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri/114-0-100-50",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri/114-0-100-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri/114-0-100-50(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/ovucu-kece",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/ovucu-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/125-0-105-100",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/125-0-105-100",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/125-0-105-100(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/125-0-114-120",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/125-0-114-120",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/125-0-114-120(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/125-0-502-90",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/125-0-502-90",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/125-0-502-90(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/125-0-115-80",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/125-0-115-80",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/125-0-115-80(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/ovma-teli",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/ovma-teli(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/120-0-101-60",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/120-0-101-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/120-0-101-60(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/120-0-401-60",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/120-0-401-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/120-0-401-60(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/120-0-910",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/120-0-910",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/120-0-910(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/banyo-ve-bakim-sungerleri",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/banyo-ve-bakim-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/104-0-102-80t",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/104-0-102-80t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/104-0-102-80t(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/104-0-103-100",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/104-0-103-100",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/104-0-103-100(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/104-0-104-90",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/104-0-104-90",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/104-0-104-90(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/selulozik-banyo-ve-bakim",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/selulozik-banyo-ve-bakim(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/103-0-200-40",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/103-0-200-40",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/103-0-200-40(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/103-0-302-45",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/103-0-302-45",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/103-0-302-45(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/103-0-508",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/103-0-508(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler/103-0-510",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/dogal-urunler/103-0-510(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/oto-sungerleri",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/oto-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/105-0-105-168t",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/105-0-105-168t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/105-0-105-168t(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/105-0-204-168t",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/105-0-204-168t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/105-0-204-168t(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/ev-ve-mutfak-yardimcilari",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/ev-ve-mutfak-yardimcilari(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/106-0-001-36",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/106-0-001-36",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/106-0-001-36(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/106-0-020-50",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/106-0-020-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/106-0-020-50(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/106-0-202-24",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/106-0-202-24",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/106-0-202-24(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/106-0-500-18",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/106-0-500-18",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/106-0-500-18(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/230-0-975",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/230-0-975",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/230-0-975(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/dokme-urunler",
+      "destination": "/urunler/yari-mamuller/kesilmis-katlanmis-bezler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/dokme-urunler(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/130-0-068",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammadde/130-0-068(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/130-0-804",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammadde/130-0-804(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/tabaka-hammadde",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/tabaka-hammadde(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/kece-lamineli-plaka",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar/kece-lamineli-plaka",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/kece-lamineli-plaka(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/103-0-505",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammadde/103-0-505(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/103-0-513",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammadde/103-0-513(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/103-0-512",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammadde/103-0-512(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/103-0-514",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammadde/103-0-514(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/ovucu-kece-plakalari",
+      "destination": "/urunler/yari-mamuller/kece-plakalari",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/ovucu-kece-plakalari(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/kece-plakasi",
+      "destination": "/urunler/yari-mamuller/kece-plakalari/kece-plakasi",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/kece-plakasi(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/inox-kece",
+      "destination": "/urunler/yari-mamuller/kece-plakalari/inox-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/inox-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/formlu-ve-kesilmis-kece",
+      "destination": "/urunler/yari-mamuller/kece-plakalari/formlu-ve-kesilmis-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/formlu-ve-kesilmis-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/kesilmis-katlanmis-bez",
+      "destination": "/urunler/yari-mamuller/kesilmis-katlanmis-bezler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/kesilmis-katlanmis-bez(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/111-0-999",
+      "destination": "/urunler/yari-mamuller/kesilmis-katlanmis-bezler/111-0-999",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/111-0-999(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/113-0-904",
+      "destination": "/urunler/yari-mamuller/kesilmis-katlanmis-bezler/113-0-904",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/113-0-904(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-non-woven-bez",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-non-woven-bez(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-temizlik-bezi-duz",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-duz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-temizlik-bezi-duz(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-temizlik-bezi-baskili",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-baskili",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-temizlik-bezi-baskili(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-temizlik-bezi-mikro",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-mikro",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-temizlik-bezi-mikro(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-yer-bezi-70-30",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-yer-bezi-70-30",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-yer-bezi-70-30(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-yer-bezi-60-40",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-yer-bezi-60-40",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-yer-bezi-60-40(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-yer-bezi-30-70",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-yer-bezi-30-70",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-yer-bezi-30-70(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/mop-ve-paspas-rulo-bezi",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri/mop-ve-paspas-rulo-bezi",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/mop-ve-paspas-rulo-bezi(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/bulasik-altligi-rulosu",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammadde/bulasik-altligi-rulosu(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-ovucu-kece",
+      "destination": "/urunler/hammaddeler/rulo-keceler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-ovucu-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-kece",
+      "destination": "/urunler/hammaddeler/rulo-keceler/rulo-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/genis-ve-dar-en-rulo-kece",
+      "destination": "/urunler/hammaddeler/rulo-keceler/genis-ve-dar-en-rulo-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/genis-ve-dar-en-rulo-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-sungerleri",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/urunler/temizlik-bezleri",
+      "destination": "/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/temizlik-bezleri(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler(?:/)?$"
+    },
+    {
+      "source": "/urunler/dogal-urunler",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/dogal-urunler(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde",
+      "destination": "/urunler/hammaddeler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-ve-plaka-kece",
+      "destination": "/urunler/hammaddeler/rulo-keceler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-ve-plaka-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/sanitex-urunleri/diger-urunler/103-0-508",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/sanitex-urunleri/diger-urunler/103-0-508(?:/)?$"
+    },
+    {
+      "source": "/urunler/sanitex-urunleri/diger-urunler/103-0-510",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/sanitex-urunleri/diger-urunler/103-0-510(?:/)?$"
+    },
+    {
+      "source": "/urunler/sanitex-urunleri/diger-urunler/130-0-068",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/sanitex-urunleri/diger-urunler/130-0-068(?:/)?$"
+    },
+    {
+      "source": "/urunler/sanitex-urunleri/diger-urunler/130-0-804",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/sanitex-urunleri/diger-urunler/130-0-804(?:/)?$"
+    },
+    {
+      "source": "/urunler/yari-mamuller/lamine-plakalar/103-0-505",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/yari-mamuller/lamine-plakalar/103-0-505(?:/)?$"
+    },
+    {
+      "source": "/urunler/yari-mamuller/lamine-plakalar/103-0-513",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/yari-mamuller/lamine-plakalar/103-0-513(?:/)?$"
+    },
+    {
+      "source": "/urunler/yari-mamuller/lamine-plakalar/103-0-512",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/yari-mamuller/lamine-plakalar/103-0-512(?:/)?$"
+    },
+    {
+      "source": "/urunler/yari-mamuller/lamine-plakalar/103-0-514",
+      "destination": "/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/yari-mamuller/lamine-plakalar/103-0-514(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammaddeler/rulo-temizlik-bezleri/bulasik-altligi-rulosu",
+      "destination": "/urunler/hammaddeler/rulo-temizlik-bezleri",
+      "statusCode": 307,
+      "regex": "^(?!/_next)/urunler/hammaddeler/rulo-temizlik-bezleri/bulasik-altligi-rulosu(?:/)?$"
+    },
+    {
+      "source": "/urunler/ovucu-materyaller/naturel-kece",
+      "destination": "/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ovucu-materyaller/naturel-kece(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/:old(oval-formlu-sunger|kavrama-formlu-sunger)",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler(?:/(oval-formlu-sunger|kavrama-formlu-sunger))(?:/)?$"
+    },
+    {
+      "source": "/urunler/ozel-formlu-sungerler/sihirli-sunger",
+      "destination": "/urunler/sanitex-urunleri/diger-urunler/106-0-202-24",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/ozel-formlu-sungerler/sihirli-sunger(?:/)?$"
+    },
+    {
+      "source": "/urunler/hammadde/rulo-hammadde",
+      "destination": "/urunler/hammaddeler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/urunler/hammadde/rulo-hammadde(?:/)?$"
+    },
+    {
+      "source": "/images/logo/logo.png",
+      "destination": "/images/logo/saniteks-logo.png",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/logo/logo\\.png(?:/)?$"
+    },
+    {
+      "source": "/icons/icon-192.png",
+      "destination": "/images/icons/saniteks-icon-192.png",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/icons/icon-192\\.png(?:/)?$"
+    },
+    {
+      "source": "/icons/icon-512.png",
+      "destination": "/images/icons/saniteks-icon-512.png",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/icons/icon-512\\.png(?:/)?$"
+    },
+    {
+      "source": "/icons/apple-icon.png",
+      "destination": "/images/icons/saniteks-apple-icon.png",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/icons/apple-icon\\.png(?:/)?$"
+    },
+    {
+      "source": "/icons/:file(saniteks-.*\\.png)",
+      "destination": "/images/icons/:file",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/icons(?:/(saniteks-.*\\.png))(?:/)?$"
+    },
+    {
+      "source": "/images/catalog/:slug(100-0-350-30|100-0-400-16|100-0-600-c|100-0-800-120t|100-0-850-60t|100-0-876-60t|101-0-302-72|101-0-303-36|101-0-304-36|101-0-350-40|101-0-376-24|101-0-410-30|101-0-750-48|101-0-800-66t|101-0-850-36t|102-0-090-16|102-0-101-16|102-0-102-16|102-0-600-60|103-0-003-20|103-0-200-40|103-0-302-45|104-0-102-80t|104-0-103-100|104-0-104-90|105-0-105-168t|105-0-204-168t|106-0-001-36|106-0-020-50|106-0-202-24|106-0-500-18|110-0-001-20|110-0-002-20|110-0-050-20|110-0-201-20|110-0-650-c|110-0-663-c|110-0-840-12|110-0-841-12|110-0-842-12|113-0-001-48|114-0-001-50|114-0-003-50|114-0-100-50|116-0-005-50|125-0-105-100|125-0-114-120|125-0-115-80|125-0-502-90|230-0-975){-2026}?.webp",
+      "destination": "/images/urunler/:slug-1.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/catalog(?:/(100-0-350-30|100-0-400-16|100-0-600-c|100-0-800-120t|100-0-850-60t|100-0-876-60t|101-0-302-72|101-0-303-36|101-0-304-36|101-0-350-40|101-0-376-24|101-0-410-30|101-0-750-48|101-0-800-66t|101-0-850-36t|102-0-090-16|102-0-101-16|102-0-102-16|102-0-600-60|103-0-003-20|103-0-200-40|103-0-302-45|104-0-102-80t|104-0-103-100|104-0-104-90|105-0-105-168t|105-0-204-168t|106-0-001-36|106-0-020-50|106-0-202-24|106-0-500-18|110-0-001-20|110-0-002-20|110-0-050-20|110-0-201-20|110-0-650-c|110-0-663-c|110-0-840-12|110-0-841-12|110-0-842-12|113-0-001-48|114-0-001-50|114-0-003-50|114-0-100-50|116-0-005-50|125-0-105-100|125-0-114-120|125-0-115-80|125-0-502-90|230-0-975))(?:-2026)?\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/catalog/rulo-kece.webp",
+      "destination": "/images/products/hammadde/ovucu-kece-rulo.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/catalog/rulo-kece\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/catalog/rulo-temizlik-bezi-20-80.webp",
+      "destination": "/images/products/hammadde/non-woven-bez-rulo.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/catalog/rulo-temizlik-bezi-20-80\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/catalog/super-tekli-duz.webp",
+      "destination": "/images/urunler/101-0-001-50-1.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/catalog/super-tekli-duz\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/catalog/super-tekli-oluklu{-2026}?.webp",
+      "destination": "/images/urunler/100-0-125-40-1.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/catalog/super-tekli-oluklu(?:-2026)?\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/products/kategori-:slug(temizlik-sungerleri|temizlik-bezleri|ovucu-materyaller|ozel-formlu-sungerler|dogal-urunler){-sayfa}?.webp",
+      "destination": "/images/products/kategori-:slug-foto.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/products/kategori-(temizlik-sungerleri|temizlik-bezleri|ovucu-materyaller|ozel-formlu-sungerler|dogal-urunler)(?:-sayfa)?\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/products/hammadde/rulo-nonwoven-kece-4x3.webp",
+      "destination": "/images/products/kategori-plaka-ve-rulo-urunler-foto.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/products/hammadde/rulo-nonwoven-kece-4x3\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/careers/textile-teamwork.webp",
+      "destination": "/images/careers/textile-teamwork-2.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/careers/textile-teamwork\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/sustainability/sanifoam-pet-donusum.webp",
+      "destination": "/images/sustainability/sanifoam-pet-donusum-acik.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/sustainability/sanifoam-pet-donusum\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/products/category-sponges{-2026}?.webp",
+      "destination": "/images/products/kategori-temizlik-sungerleri-foto.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/products/category-sponges(?:-2026)?\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/products/category-scourers{-2026}?.webp",
+      "destination": "/images/products/kategori-ovucu-materyaller-foto.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/products/category-scourers(?:-2026)?\\.webp(?:/)?$"
+    },
+    {
+      "source": "/images/products/category-specialty{-2026}?.webp",
+      "destination": "/images/products/kategori-ozel-formlu-sungerler-foto.webp",
+      "statusCode": 308,
+      "regex": "^(?!/_next)/images/products/category-specialty(?:-2026)?\\.webp(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/kurumsal",
+      "destination": "/:lang/kurumsal/hakkinda",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/kurumsal(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/kalite",
+      "destination": "/:lang/kalite/politikalarimiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/kalite(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/kalite/kalite-politikamiz",
+      "destination": "/:lang/kalite/politikalarimiz#kalite-politikamiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/kalite/kalite-politikamiz(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/kalite/cevre-politikamiz",
+      "destination": "/:lang/kalite/politikalarimiz#cevre-politikamiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/kalite/cevre-politikamiz(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/kalite/isg-politikasi",
+      "destination": "/:lang/kalite/politikalarimiz#isg-politikamiz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/kalite/isg-politikasi(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/klasik-temizlik-sungeri",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/klasik-temizlik-sungeri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/super-tekli-duz",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/super-tekli-duz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/super-tekli-duz(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-302-72",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-302-72",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-302-72(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-350-40",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-350-40",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-350-40(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-376-24",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-376-24",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-376-24(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-410-30",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-410-30",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-410-30(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-800-66t",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-800-66t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-800-66t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-750-48",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-750-48",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-750-48(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-850-36t",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-850-36t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-850-36t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/oluklu-temizlik-sungeri",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/oluklu-temizlik-sungeri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/super-tekli-oluklu",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/super-tekli-oluklu",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/super-tekli-oluklu(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/100-0-350-30",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-350-30",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/100-0-350-30(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/100-0-400-16",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-400-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/100-0-400-16(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/100-0-600-c",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-600-c",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/100-0-600-c(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/100-0-800-120t",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-800-120t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/100-0-800-120t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/100-0-850-60t",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-850-60t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/100-0-850-60t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/100-0-876-60t",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/100-0-876-60t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/100-0-876-60t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/ozel-bulasik-sungerleri",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/ozel-bulasik-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/101-0-304-36",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-304-36",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/101-0-304-36(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/endustriyel-temizlik-sungeri",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/endustriyel-temizlik-sungeri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/102-0-600-60",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-600-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/102-0-600-60(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/102-0-090-16",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-090-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/102-0-090-16(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/102-0-101-16",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-101-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/102-0-101-16(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri/102-0-102-16",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/102-0-102-16",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri/102-0-102-16(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/dogal-bulasik-sungerleri",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/dogal-bulasik-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/101-0-303-36",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/101-0-303-36",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/101-0-303-36(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/103-0-003-20",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri/103-0-003-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/103-0-003-20(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/cok-amacli-temizlik-bezi",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/cok-amacli-temizlik-bezi(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-050-20",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-050-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-050-20(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-001-20",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-001-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-001-20(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-002-20",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-002-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-002-20(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-201-20",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-201-20",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-201-20(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-650-c",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-650-c",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-650-c(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-663-c",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-663-c",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-663-c(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/rulo-temizlik-bezi",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/rulo-temizlik-bezi(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-840-12",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-840-12",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-840-12(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-841-12",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-841-12",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-841-12(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/110-0-842-12",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/110-0-842-12",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/110-0-842-12(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/cam-ve-mikrofiber-bez",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/cam-ve-mikrofiber-bez(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/113-0-001-48",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/113-0-001-48",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/113-0-001-48(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/116-0-005-50",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/116-0-005-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/116-0-005-50(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/112-0-002-60",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/112-0-002-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/112-0-002-60(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/yer-bezi",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/yer-bezi(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/114-0-003-50",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/114-0-003-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/114-0-003-50(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/114-0-001-50",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/114-0-001-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/114-0-001-50(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri/114-0-100-50",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri/114-0-100-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri/114-0-100-50(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/ovucu-kece",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/ovucu-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/125-0-105-100",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/125-0-105-100",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/125-0-105-100(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/125-0-114-120",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/125-0-114-120",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/125-0-114-120(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/125-0-502-90",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/125-0-502-90",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/125-0-502-90(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/125-0-115-80",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/125-0-115-80",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/125-0-115-80(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/ovma-teli",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/ovma-teli(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/120-0-101-60",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/120-0-101-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/120-0-101-60(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/120-0-401-60",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/120-0-401-60",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/120-0-401-60(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/120-0-910",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/120-0-910",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/120-0-910(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/banyo-ve-bakim-sungerleri",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/banyo-ve-bakim-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/104-0-102-80t",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/104-0-102-80t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/104-0-102-80t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/104-0-103-100",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/104-0-103-100",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/104-0-103-100(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/104-0-104-90",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/104-0-104-90",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/104-0-104-90(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/selulozik-banyo-ve-bakim",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/selulozik-banyo-ve-bakim(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/103-0-200-40",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/103-0-200-40",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/103-0-200-40(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/103-0-302-45",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/103-0-302-45",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/103-0-302-45(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/103-0-508",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/103-0-508(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler/103-0-510",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler/103-0-510(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/oto-sungerleri",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/oto-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/105-0-105-168t",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/105-0-105-168t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/105-0-105-168t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/105-0-204-168t",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/105-0-204-168t",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/105-0-204-168t(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/ev-ve-mutfak-yardimcilari",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/ev-ve-mutfak-yardimcilari(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/106-0-001-36",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/106-0-001-36",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/106-0-001-36(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/106-0-020-50",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/106-0-020-50",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/106-0-020-50(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/106-0-202-24",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/106-0-202-24",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/106-0-202-24(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/106-0-500-18",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/106-0-500-18",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/106-0-500-18(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/230-0-975",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/230-0-975",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/230-0-975(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/dokme-urunler",
+      "destination": "/:lang/urunler/yari-mamuller/kesilmis-katlanmis-bezler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/dokme-urunler(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/130-0-068",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/130-0-068(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/130-0-804",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/130-0-804(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/tabaka-hammadde",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/tabaka-hammadde(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/kece-lamineli-plaka",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar/kece-lamineli-plaka",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/kece-lamineli-plaka(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/103-0-505",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/103-0-505(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/103-0-513",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/103-0-513(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/103-0-512",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/103-0-512(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/103-0-514",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/103-0-514(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/ovucu-kece-plakalari",
+      "destination": "/:lang/urunler/yari-mamuller/kece-plakalari",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/ovucu-kece-plakalari(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/kece-plakasi",
+      "destination": "/:lang/urunler/yari-mamuller/kece-plakalari/kece-plakasi",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/kece-plakasi(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/inox-kece",
+      "destination": "/:lang/urunler/yari-mamuller/kece-plakalari/inox-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/inox-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/formlu-ve-kesilmis-kece",
+      "destination": "/:lang/urunler/yari-mamuller/kece-plakalari/formlu-ve-kesilmis-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/formlu-ve-kesilmis-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/kesilmis-katlanmis-bez",
+      "destination": "/:lang/urunler/yari-mamuller/kesilmis-katlanmis-bezler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/kesilmis-katlanmis-bez(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/111-0-999",
+      "destination": "/:lang/urunler/yari-mamuller/kesilmis-katlanmis-bezler/111-0-999",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/111-0-999(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/113-0-904",
+      "destination": "/:lang/urunler/yari-mamuller/kesilmis-katlanmis-bezler/113-0-904",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/113-0-904(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-non-woven-bez",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-non-woven-bez(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-temizlik-bezi-duz",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-duz",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-temizlik-bezi-duz(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-temizlik-bezi-baskili",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-baskili",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-temizlik-bezi-baskili(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-temizlik-bezi-mikro",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-mikro",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-temizlik-bezi-mikro(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-yer-bezi-70-30",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-yer-bezi-70-30",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-yer-bezi-70-30(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-yer-bezi-60-40",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-yer-bezi-60-40",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-yer-bezi-60-40(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-yer-bezi-30-70",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-yer-bezi-30-70",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-yer-bezi-30-70(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/mop-ve-paspas-rulo-bezi",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri/mop-ve-paspas-rulo-bezi",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/mop-ve-paspas-rulo-bezi(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/bulasik-altligi-rulosu",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/bulasik-altligi-rulosu(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-ovucu-kece",
+      "destination": "/:lang/urunler/hammaddeler/rulo-keceler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-ovucu-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-kece",
+      "destination": "/:lang/urunler/hammaddeler/rulo-keceler/rulo-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/genis-ve-dar-en-rulo-kece",
+      "destination": "/:lang/urunler/hammaddeler/rulo-keceler/genis-ve-dar-en-rulo-kece",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/genis-ve-dar-en-rulo-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-sungerleri",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-sungerleri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/temizlik-bezleri",
+      "destination": "/:lang/urunler/sanitex-urunleri/temizlik-bezleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/temizlik-bezleri(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/dogal-urunler",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/dogal-urunler(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde",
+      "destination": "/:lang/urunler/hammaddeler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-ve-plaka-kece",
+      "destination": "/:lang/urunler/hammaddeler/rulo-keceler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-ve-plaka-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/sanitex-urunleri/diger-urunler/103-0-508",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/sanitex-urunleri/diger-urunler/103-0-508(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/sanitex-urunleri/diger-urunler/103-0-510",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/sanitex-urunleri/diger-urunler/103-0-510(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/sanitex-urunleri/diger-urunler/130-0-068",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/sanitex-urunleri/diger-urunler/130-0-068(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/sanitex-urunleri/diger-urunler/130-0-804",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/sanitex-urunleri/diger-urunler/130-0-804(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/yari-mamuller/lamine-plakalar/103-0-505",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/yari-mamuller/lamine-plakalar/103-0-505(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/yari-mamuller/lamine-plakalar/103-0-513",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/yari-mamuller/lamine-plakalar/103-0-513(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/yari-mamuller/lamine-plakalar/103-0-512",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/yari-mamuller/lamine-plakalar/103-0-512(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/yari-mamuller/lamine-plakalar/103-0-514",
+      "destination": "/:lang/urunler/yari-mamuller/lamine-plakalar",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/yari-mamuller/lamine-plakalar/103-0-514(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammaddeler/rulo-temizlik-bezleri/bulasik-altligi-rulosu",
+      "destination": "/:lang/urunler/hammaddeler/rulo-temizlik-bezleri",
+      "statusCode": 307,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammaddeler/rulo-temizlik-bezleri/bulasik-altligi-rulosu(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ovucu-materyaller/naturel-kece",
+      "destination": "/:lang/urunler/sanitex-urunleri/bulasik-sungerleri",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ovucu-materyaller/naturel-kece(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/:old(oval-formlu-sunger|kavrama-formlu-sunger)",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler(?:/(oval-formlu-sunger|kavrama-formlu-sunger))(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/ozel-formlu-sungerler/sihirli-sunger",
+      "destination": "/:lang/urunler/sanitex-urunleri/diger-urunler/106-0-202-24",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/ozel-formlu-sungerler/sihirli-sunger(?:/)?$"
+    },
+    {
+      "source": "/:lang(en|de|ar|ru)/urunler/hammadde/rulo-hammadde",
+      "destination": "/:lang/urunler/hammaddeler",
+      "statusCode": 308,
+      "regex": "^(?!/_next)(?:/(en|de|ar|ru))/urunler/hammadde/rulo-hammadde(?:/)?$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ],
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/images/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ],
+      "regex": "^/images(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    },
+    {
+      "source": "/documents/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ],
+      "regex": "^/documents(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/arama/[lang]",
+      "regex": "^/api/arama/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/api/arama/(?<nxtPlang>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[lang]",
+      "regex": "^/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[lang]/arama",
+      "regex": "^/([^/]+?)/arama(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/arama(?:/)?$"
+    },
+    {
+      "page": "/[lang]/iletisim",
+      "regex": "^/([^/]+?)/iletisim(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/iletisim(?:/)?$"
+    },
+    {
+      "page": "/[lang]/insan-kaynaklari",
+      "regex": "^/([^/]+?)/insan\\-kaynaklari(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/insan\\-kaynaklari(?:/)?$"
+    },
+    {
+      "page": "/[lang]/kabiliyetler",
+      "regex": "^/([^/]+?)/kabiliyetler(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/kabiliyetler(?:/)?$"
+    },
+    {
+      "page": "/[lang]/kalite/[slug]",
+      "regex": "^/([^/]+?)/kalite/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang",
+        "nxtPslug": "nxtPslug"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/kalite/(?<nxtPslug>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[lang]/kataloglar",
+      "regex": "^/([^/]+?)/kataloglar(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/kataloglar(?:/)?$"
+    },
+    {
+      "page": "/[lang]/kurumsal/grup-sirketleri",
+      "regex": "^/([^/]+?)/kurumsal/grup\\-sirketleri(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/kurumsal/grup\\-sirketleri(?:/)?$"
+    },
+    {
+      "page": "/[lang]/kurumsal/hakkinda",
+      "regex": "^/([^/]+?)/kurumsal/hakkinda(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/kurumsal/hakkinda(?:/)?$"
+    },
+    {
+      "page": "/[lang]/kurumsal/uretim-tesisleri",
+      "regex": "^/([^/]+?)/kurumsal/uretim\\-tesisleri(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/kurumsal/uretim\\-tesisleri(?:/)?$"
+    },
+    {
+      "page": "/[lang]/kvkk-aydinlatma-metni",
+      "regex": "^/([^/]+?)/kvkk\\-aydinlatma\\-metni(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/kvkk\\-aydinlatma\\-metni(?:/)?$"
+    },
+    {
+      "page": "/[lang]/surdurulebilirlik",
+      "regex": "^/([^/]+?)/surdurulebilirlik(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/surdurulebilirlik(?:/)?$"
+    },
+    {
+      "page": "/[lang]/urunler",
+      "regex": "^/([^/]+?)/urunler(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/urunler(?:/)?$"
+    },
+    {
+      "page": "/[lang]/urunler/ozel-marka-uretimi",
+      "regex": "^/([^/]+?)/urunler/ozel\\-marka\\-uretimi(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/urunler/ozel\\-marka\\-uretimi(?:/)?$"
+    },
+    {
+      "page": "/[lang]/urunler/[grup]",
+      "regex": "^/([^/]+?)/urunler/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang",
+        "nxtPgrup": "nxtPgrup"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/urunler/(?<nxtPgrup>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[lang]/urunler/[grup]/[kategori]",
+      "regex": "^/([^/]+?)/urunler/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang",
+        "nxtPgrup": "nxtPgrup",
+        "nxtPkategori": "nxtPkategori"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/urunler/(?<nxtPgrup>[^/]+?)/(?<nxtPkategori>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/[lang]/urunler/[grup]/[kategori]/[urun]",
+      "regex": "^/([^/]+?)/urunler/([^/]+?)/([^/]+?)/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPlang": "nxtPlang",
+        "nxtPgrup": "nxtPgrup",
+        "nxtPkategori": "nxtPkategori",
+        "nxtPurun": "nxtPurun"
+      },
+      "namedRegex": "^/(?<nxtPlang>[^/]+?)/urunler/(?<nxtPgrup>[^/]+?)/(?<nxtPkategori>[^/]+?)/(?<nxtPurun>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/apply",
+      "regex": "^/api/apply(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/apply(?:/)?$"
+    },
+    {
+      "page": "/api/contact",
+      "regex": "^/api/contact(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/contact(?:/)?$"
+    },
+    {
+      "page": "/favicon.ico",
+      "regex": "^/favicon\\.ico(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/favicon\\.ico(?:/)?$"
+    },
+    {
+      "page": "/manifest.webmanifest",
+      "regex": "^/manifest\\.webmanifest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/manifest\\.webmanifest(?:/)?$"
+    },
+    {
+      "page": "/robots.txt",
+      "regex": "^/robots\\.txt(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/robots\\.txt(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

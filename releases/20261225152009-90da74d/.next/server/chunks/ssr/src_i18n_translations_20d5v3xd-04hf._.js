@@ -1,0 +1,3 @@
+module.exports=[24451,a=>{a.v(b=>Promise.all(["server/chunks/ssr/src_i18n_translations_ar_json_[json]_cjs_1ye0jbqo5d0ma._.js"].map(b=>a.l(b))).then(()=>b(55849)))},37566,a=>{a.v(b=>Promise.all(["server/chunks/ssr/src_i18n_translations_de_json_[json]_cjs_157-bl9l753jl._.js"].map(b=>a.l(b))).then(()=>b(17411)))},53921,a=>{a.v(b=>Promise.all(["server/chunks/ssr/src_i18n_translations_en_json_[json]_cjs_15x0ed24y83np._.js"].map(b=>a.l(b))).then(()=>b(81184)))},77155,a=>{a.v(b=>Promise.all(["server/chunks/ssr/src_i18n_translations_ru_json_[json]_cjs_0bkbivfc0ncxq._.js"].map(b=>a.l(b))).then(()=>b(70678)))}];
+
+//# sourceMappingURL=src_i18n_translations_20d5v3xd-04hf._.js.map
