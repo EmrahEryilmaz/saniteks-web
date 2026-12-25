@@ -14,17 +14,14 @@ import { CtaSection } from "@/components/ui/CtaSection";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { cx, focusStyle } from "@/components/ui/styles";
+import { pageTexts } from "@/lib/pageTexts";
 
 const PATH = "/kurumsal/grup-sirketleri";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return corporateMetadata({
-    title: t("Grup Şirketleri"),
-    description: t(
-      "Saniteks, Sanifoam çatısı altında faaliyet gösteren grup şirketlerinden biridir: Sanifoam, Saniteks, Sanifoam GmbH, Ultech, Corefix ve Sanicar.",
-    ),
-    path: PATH,
+    ...pageTexts.groupCompanies(t),
     image: await localized(corporateHeroImage),
   });
 }

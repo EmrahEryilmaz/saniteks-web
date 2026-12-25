@@ -120,7 +120,7 @@ export function SkuSearch({ entries, categories }: Props) {
                 <span className="min-w-0">
                   <span className="block font-semibold leading-snug break-words group-hover:text-link">{e.name}</span>
                   <span className="mt-0.5 block text-sm tabular-nums text-link">
-                    {e.code ?? t("Kod: talep üzerine")}
+                    {e.code ? <bdi dir="ltr">{e.code}</bdi> : t("Kod: talep üzerine")}
                     {e.madeToOrder ? <span className="ms-2 text-xs font-normal text-muted-foreground">· {t("Talep üzerine üretim")}</span> : null}
                   </span>
                   <span className="mt-0.5 block truncate text-xs text-subtle-foreground">

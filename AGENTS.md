@@ -41,6 +41,11 @@ unprefixed URLs) and English, German, Arabic (RTL), Russian under `/en`, `/de`, 
   `legacyProductRedirects` (built from `LEGACY_CATEGORY`, frozen: types added later are not listed); `products.ts` throws if
   a SKU slug equals a type slug.
 - Site-wide constants (contact info, nav) live in `src/lib/site.ts`.
+- Site search (2026-12-25): `/arama?q=` (server-rendered, works without JavaScript, `noindex`) and the header search
+  dialog (`HeaderSearch`, Ctrl/⌘+K) share the ranking in `src/lib/search.ts`; the index is built per language by
+  `buildSearchIndex` (`src/lib/searchIndex.ts`) from the data modules and `src/lib/pageTexts.ts` (title + description of
+  the stand-alone pages, also used by their metadata) and served statically at `/api/arama/<lang>` for the dialog.
+  A new page or data module that should be findable must be added to `buildSearchIndex`.
 - i18n (`src/i18n/`): routes live under `src/app/[lang]/`; `src/proxy.ts` rewrites unprefixed URLs to Turkish and sends
   first-time visitors to their browser language (not offered → English; no Accept-Language → Turkish; the choice is
   kept in the `NEXT_LOCALE` cookie). Gettext style: the Turkish text is the key — `const t = await getT()` (server) /

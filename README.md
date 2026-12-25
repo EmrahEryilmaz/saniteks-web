@@ -99,6 +99,13 @@ Kayıt eklendiğinde pozisyon kartı, formdaki seçenek, "Başvur" bağlantısı
 pozisyonu formda seçili getirir) ve sayfadaki JobPosting yapılandırılmış verisi kendiliğinden oluşur. Pozisyon kapandığında
 kaydı silin; eski `?pozisyon=` bağlantıları "Genel başvuru" seçili olarak açılır.
 
+## Site içi arama
+
+Üst menüdeki büyüteç (veya Ctrl/⌘ + K) arama penceresini açar; Enter `/arama?q=…` sayfasına gider. Arama ürünleri
+(ad, İngilizce ad, ürün kodu — noktalı ya da noktasız), ürün gruplarını ve sayfaları bulur. Dizin
+`src/lib/searchIndex.ts` içinde veri dosyalarından ve `src/lib/pageTexts.ts`'ten her dil için ayrı oluşturulur; yeni
+bir sayfanın aramada çıkması için oraya eklenmesi gerekir.
+
 ## Ürün veya SKU ekleme / düzenleme
 
 Tüm ürün bilgisi `src/data/products.ts` dosyasındadır. Yapı: **Ürün grubu → Kategori → Ürün tipi (süzgeç) → SKU (paket

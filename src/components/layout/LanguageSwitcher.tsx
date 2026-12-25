@@ -13,6 +13,9 @@ function remember(locale: Locale) {
   document.cookie = `${LOCALE_COOKIE}=${locale}; path=/; max-age=${ONE_YEAR}; samesite=lax`;
 }
 
+/** Pages whose query string is part of what is shown (the search term), kept when switching language. */
+const keepsQuery = new Set(["/arama"]);
+
 /**
  * Language menu: the same page in another language. Plain <a> (full page load): the root layout — <html lang/dir> —
  * differs per language.
@@ -57,7 +60,10 @@ export function LanguageSwitcher({ variant = "header" }: { variant?: "header" | 
                 hrefLang={o.locale}
                 lang={o.locale}
                 aria-current={o.locale === locale ? "true" : undefined}
-                onClick={() => remember(o.locale)}
+                onClick={(e) => {
+                  remember(o.locale);
+                  if (keepsQuery.has(path) && window.location.search) e.currentTarget.href = `${o.href}${window.location.search}`;
+                }}
                 className={cx(
                   "inline-flex min-h-11 items-center rounded-sm border px-3 text-sm font-semibold",
                   o.locale === locale ? "border-primary-foreground bg-primary-foreground text-foreground" : "border-primary-foreground/30 hover:border-primary-foreground",
@@ -109,7 +115,10 @@ export function LanguageSwitcher({ variant = "header" }: { variant?: "header" | 
                 hrefLang={o.locale}
                 lang={o.locale}
                 aria-current={o.locale === locale ? "true" : undefined}
-                onClick={() => remember(o.locale)}
+                onClick={(e) => {
+                  remember(o.locale);
+                  if (keepsQuery.has(path) && window.location.search) e.currentTarget.href = `${o.href}${window.location.search}`;
+                }}
                 className={cx(
                   "flex min-h-11 items-center justify-between gap-4 px-4 text-sm font-semibold hover:bg-surface-muted hover:text-link aria-[current=true]:text-link",
                   focusStyle,

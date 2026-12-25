@@ -15,6 +15,7 @@ import { CtaSection } from "@/components/ui/CtaSection";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Section } from "@/components/ui/Section";
 import { cx, headingHomeClass, headingLgClass } from "@/components/ui/styles";
+import { pageTexts } from "@/lib/pageTexts";
 
 const PATH = "/kabiliyetler";
 
@@ -31,11 +32,7 @@ async function getHeroImage() {
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return corporateMetadata({
-    title: t("Kabiliyetler"),
-    description: t(
-      "Saniteks üretim kabiliyetleri: non-woven keçe üretimi, non-woven temizlik bezi üretimi, laminasyon, sünger kesim ve şekillendirme, converting ve paketleme.",
-    ),
-    path: PATH,
+    ...pageTexts.capabilities(t),
     image: await getHeroImage(),
   });
 }

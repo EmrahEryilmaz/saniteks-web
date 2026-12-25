@@ -24,6 +24,7 @@ import { getLocale, getT } from "@/i18n/server";
 import type { Translate } from "@/i18n/translate";
 import { applyMessages, positionOptionsFor } from "@/lib/apply-validation";
 import { site } from "@/lib/site";
+import { pageTexts } from "@/lib/pageTexts";
 
 const PATH = "/insan-kaynaklari";
 const APPLICATION_TITLE_ID = "careers-application-title";
@@ -43,11 +44,7 @@ function heroImage(t: Translate): PageImage {
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return corporateMetadata({
-    title: t("İnsan Kaynakları"),
-    description: t(
-      "Saniteks’in çalışma yaklaşımını ve çalışma kültürünü keşfedin. Açık pozisyonlar ve genel başvuru olanakları hakkında bilgi edinin.",
-    ),
-    path: PATH,
+    ...pageTexts.careers(t),
     image: heroImage(t),
   });
 }

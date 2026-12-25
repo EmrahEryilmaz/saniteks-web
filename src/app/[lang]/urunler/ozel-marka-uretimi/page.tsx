@@ -10,15 +10,12 @@ import { breadcrumbJsonLd, type Crumb } from "@/components/ui/Breadcrumbs";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { pageTexts } from "@/lib/pageTexts";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return pageMetadata({
-    title: t("Özel Marka Üretimi"),
-    description: t(
-      "Saniteks; A101, BİM, FİLE, ŞOK, Metro, Gratis, CarrefourSA ve Koçtaş için zincirlerin kendi markalarıyla temizlik süngeri, bez ve ovucu ürünler üretir.",
-    ),
-    path: privateLabelPath,
+    ...pageTexts.privateLabel(t),
     image: { url: "/images/corporate/group/saniteks.webp", alt: t("Üretim hattında ilerleyen bulaşık süngerleri") },
   });
 }

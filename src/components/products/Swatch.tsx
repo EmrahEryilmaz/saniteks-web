@@ -21,7 +21,7 @@ export function ColorOptionList({ group }: { group: ColorOptionGroup }) {
           <Swatch color={option} />
           <span className="min-w-0">
             <span className="block font-semibold">{option.name}</span>
-            {option.code ? <span className="block text-sm tabular-nums text-muted-foreground">{option.code}</span> : null}
+            {option.code ? <span dir="ltr" className="block text-start text-sm tabular-nums text-muted-foreground">{option.code}</span> : null}
           </span>
         </li>
       ))}

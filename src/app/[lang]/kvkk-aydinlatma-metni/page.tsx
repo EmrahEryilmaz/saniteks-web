@@ -8,14 +8,14 @@ import { textLinkClass } from "@/components/ui/styles";
 import { pageMetadata } from "@/i18n/metadata";
 import { getLocale, getT } from "@/i18n/server";
 import { site } from "@/lib/site";
+import { pageTexts } from "@/lib/pageTexts";
 
 const path = kvkkNotice.path;
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   const metadata = await pageMetadata({
-    title: t("KVKK Aydınlatma Metni"),
-    description: t("Saniteks web sitesi ve iletişim formu kapsamındaki kişisel veri işleme süreçlerine ilişkin bilgilendirme."),
+    ...pageTexts.kvkk(t),
     path,
   });
   return { ...metadata, robots: kvkkNotice.draft ? { index: false, follow: false } : undefined };
