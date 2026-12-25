@@ -17,7 +17,7 @@ export async function jobPostingJsonLd(raw: JobPosition, pagePath: string) {
   const requirements = position.requirements?.length
     ? `<p>${escapeHtml(t("Aranan nitelikler:"))}</p><ul>${position.requirements.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`
     : "";
-  const { streetAddress, addressLocality, addressRegion } = raw.location;
+  const { streetAddress, postalCode, addressLocality, addressRegion } = raw.location;
 
   return {
     "@context": "https://schema.org",
@@ -38,10 +38,11 @@ export async function jobPostingJsonLd(raw: JobPosition, pagePath: string) {
     },
     jobLocation: {
       "@type": "Place",
-      // JSON.stringify drops streetAddress when it is undefined.
+      // JSON.stringify drops streetAddress and postalCode when they are undefined.
       address: {
         "@type": "PostalAddress",
         streetAddress,
+        postalCode,
         addressLocality,
         addressRegion,
         addressCountry: site.contact.addressParts.country,

@@ -37,6 +37,8 @@ const skipKeys = new Set([
   "phoneHref",
   "phoneE164",
   "mapsHref",
+  "mapsQuery",
+  "termLang",
   "path",
   "icon",
   "position",

@@ -76,6 +76,7 @@ export default async function RootLayout({ children, params }: { children: React
       address: {
         "@type": "PostalAddress",
         streetAddress: site.contact.addressParts.street,
+        postalCode: site.contact.addressParts.postalCode,
         addressLocality: site.contact.addressParts.district,
         addressRegion: site.contact.addressParts.city,
         addressCountry: site.contact.addressParts.country,

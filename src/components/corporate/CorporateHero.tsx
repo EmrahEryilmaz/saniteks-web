@@ -6,6 +6,9 @@ import { getT } from "@/i18n/server";
 import { Breadcrumbs, type Crumb } from "@/components/ui/Breadcrumbs";
 import { containerClass, cx, focusStyle } from "@/components/ui/styles";
 
+/** lang marks a label in another language than the page (e.g. the English term "Converting" on Turkish pages). */
+type HeroTab = { href: string; label: string; lang?: string };
+
 type CorporateHeroProps = {
   crumbs: Crumb[];
   title: string;
@@ -18,7 +21,7 @@ type CorporateHeroProps = {
   /** Section label above the title (already translated); defaults to the corporate section. */
   eyebrow?: string;
   /** Sibling pages shown as tabs (labels already translated); defaults to the corporate sub-pages. */
-  tabs?: { href: string; label: string }[];
+  tabs?: HeroTab[];
   /** Accessible name of the tab strip (already translated); defaults to "Kurumsal sayfalar". */
   tabsLabel?: string;
 };
@@ -41,7 +44,7 @@ export async function CorporateHero({
 }: CorporateHeroProps) {
   const t = await getT();
   const eyebrow = eyebrowProp ?? t("KURUMSAL");
-  const tabs = tabsProp ?? (await localized(corporatePages));
+  const tabs: HeroTab[] = tabsProp ?? (await localized(corporatePages));
   const tabsLabel = tabsLabelProp ?? t("Kurumsal sayfalar");
   const centered = align === "center";
   return (
@@ -97,6 +100,7 @@ export async function CorporateHero({
               <li key={page.href} className="shrink-0">
                 <Link
                   href={page.href}
+                  lang={page.lang}
                   aria-current={active ? "page" : undefined}
                   className={cx(
                     "relative flex min-h-12 items-center text-sm font-semibold whitespace-nowrap transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:origin-left rtl:after:origin-right after:scale-x-0 after:bg-primary after:transition-transform hover:text-primary-foreground hover:after:scale-x-100 aria-[current=page]:after:scale-x-100 motion-reduce:transition-none motion-reduce:after:transition-none",

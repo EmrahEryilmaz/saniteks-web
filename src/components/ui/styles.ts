@@ -4,6 +4,9 @@ export const focusStyle = "focus-visible:outline-2 focus-visible:outline-offset-
 
 export const containerClass = "mx-auto w-full max-w-[1440px] px-5 md:px-10 lg:px-16";
 
+/** Site logo width, shared by the header and the footer so both show it at the same size. */
+export const logoClass = "h-auto w-40 lg:w-44 xl:w-52";
+
 /** Section paddings used by every content band. */
 export const sectionClass = "scroll-mt-24 py-14 md:py-16 lg:py-20";
 
