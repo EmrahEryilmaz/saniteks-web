@@ -82,10 +82,29 @@ export type ProductType = {
   imageStyle: "styled" | "catalog";
   skus: Sku[];
   matrix?: SpecMatrix;
+  /** List the SKUs even without a photo (owner request for the bulk cloths); every other type hides photo-less SKUs. */
+  listWithoutPhoto?: boolean;
+};
+
+/**
+ * Product structure (owner decision 2026-12-25): Ürünler › group (Sanitex Ürünleri, Yarı Mamuller, Hammaddeler; plus the
+ * Özel Markalar page) › category (the shop page, e.g. Bulaşık Süngerleri) › product type (filter chip) › SKU.
+ */
+export type ProductGroup = {
+  slug: string;
+  name: string;
+  shortDescription: string;
+  intro: string[];
+  /** 4:3 image: group page hero and card. */
+  image: string;
+  imageAlt: string;
+  categorySlugs: string[];
 };
 
 export type Category = {
   slug: string;
+  /** Slug of the ProductGroup the category belongs to. */
+  groupSlug: string;
   name: string;
   shortDescription: string;
   intro: string[];
@@ -167,7 +186,7 @@ function fiberOptions(series: "100.0" | "101.0", caseQty: number): ColorOption[]
 
 const klasikTemizlikSungeri: ProductType = {
   slug: "klasik-temizlik-sungeri",
-  categorySlug: "temizlik-sungerleri",
+  categorySlug: "bulasik-sungerleri",
   name: "Düz Bulaşık Süngeri",
   shortDescription: "Düz dikdörtgen sünger gövde ve ovucu keçe yüzeyden oluşan temel bulaşık süngeri.",
   description: [
@@ -277,7 +296,7 @@ const klasikTemizlikSungeri: ProductType = {
 
 const olukluTemizlikSungeri: ProductType = {
   slug: "oluklu-temizlik-sungeri",
-  categorySlug: "temizlik-sungerleri",
+  categorySlug: "bulasik-sungerleri",
   name: "Oluklu Bulaşık Süngeri",
   shortDescription: "Yan yüzeyindeki oluklarla farklı bir kavrama formu sunan sünger seçeneği.",
   description: [
@@ -376,7 +395,7 @@ const olukluTemizlikSungeri: ProductType = {
 
 const ozelBulasikSungerleri: ProductType = {
   slug: "ozel-bulasik-sungerleri",
-  categorySlug: "temizlik-sungerleri",
+  categorySlug: "bulasik-sungerleri",
   name: "Özel Bulaşık Süngerleri",
   shortDescription: "Ovucu keçe yerine file kaplı yüzeye sahip bulaşık süngeri.",
   description: [
@@ -401,7 +420,7 @@ const ozelBulasikSungerleri: ProductType = {
 
 const endustriyelTemizlikSungeri: ProductType = {
   slug: "endustriyel-temizlik-sungeri",
-  categorySlug: "temizlik-sungerleri",
+  categorySlug: "bulasik-sungerleri",
   name: "Endüstriyel Temizlik Süngeri",
   shortDescription: "Büyük gövde ölçüleriyle ve kullanım alanına göre renk koduyla ayrışan sünger seçenekleri.",
   description: [
@@ -710,7 +729,7 @@ const yerBezi: ProductType = {
 
 const ovmaTeli: ProductType = {
   slug: "ovma-teli",
-  categorySlug: "ovucu-materyaller",
+  categorySlug: "diger-urunler",
   name: "Ovma Teli",
   shortDescription: "Spiral tel yapısıyla zorlu kirlerde güçlü ovma sağlayan ovucu ürün.",
   description: [
@@ -764,7 +783,7 @@ const ovmaTeli: ProductType = {
 
 const ovucuKece: ProductType = {
   slug: "ovucu-kece",
-  categorySlug: "ovucu-materyaller",
+  categorySlug: "diger-urunler",
   name: "Ovucu Keçe",
   shortDescription: "Farklı renk seçenekleriyle sunulan, mutfak ve yüzey temizliğinde etkili ovma sağlayan lifli keçe.",
   description: [
@@ -826,7 +845,7 @@ const ovucuKece: ProductType = {
 
 const banyoVeBakimSungerleri: ProductType = {
   slug: "banyo-ve-bakim-sungerleri",
-  categorySlug: "ozel-formlu-sungerler",
+  categorySlug: "diger-urunler",
   name: "Banyo ve Bakım Süngerleri",
   shortDescription: "Oval ve kelebek formlu masajlı banyo süngerleri ile masajlı banyo eldiveni.",
   description: [
@@ -873,7 +892,7 @@ const banyoVeBakimSungerleri: ProductType = {
 
 const otoSungerleri: ProductType = {
   slug: "oto-sungerleri",
-  categorySlug: "ozel-formlu-sungerler",
+  categorySlug: "diger-urunler",
   name: "Oto Süngerleri",
   shortDescription: "Araç yıkamaya yönelik, iri gözenekli büyük oval süngerler.",
   description: [
@@ -910,7 +929,7 @@ const otoSungerleri: ProductType = {
 
 const evVeMutfakYardimcilari: ProductType = {
   slug: "ev-ve-mutfak-yardimcilari",
-  categorySlug: "ozel-formlu-sungerler",
+  categorySlug: "diger-urunler",
   name: "Ev ve Mutfak Yardımcıları",
   shortDescription: "Bulaşık kurutma süngeri, lekesil sünger, küf matı ve kapı eşik süngeri gibi evde farklı ihtiyaçlara yönelik ürünler.",
   description: [
@@ -983,7 +1002,7 @@ const evVeMutfakYardimcilari: ProductType = {
 
 const dogalBulasikSungerleri: ProductType = {
   slug: "dogal-bulasik-sungerleri",
-  categorySlug: "dogal-urunler",
+  categorySlug: "bulasik-sungerleri",
   name: "Natürel ve Selülozik Bulaşık Süngerleri",
   shortDescription: "Doğal lif görünümlü yüzeye sahip natürel bulaşık süngeri ve selülozik konfor süngeri.",
   description: [
@@ -1020,7 +1039,7 @@ const dogalBulasikSungerleri: ProductType = {
 
 const selulozikBanyoVeBakim: ProductType = {
   slug: "selulozik-banyo-ve-bakim",
-  categorySlug: "dogal-urunler",
+  categorySlug: "diger-urunler",
   name: "Selülozik Banyo ve Bakım Süngerleri",
   shortDescription: "Selülozik sünger gövdeli banyo süngerleri ve makyaj temizleme süngerleri.",
   description: [
@@ -1077,21 +1096,8 @@ const selulozikBanyoVeBakim: ProductType = {
  * and form only. Customer-specific prints and brands, seconds and defective stock are deliberately left out.
  * Felt series codes carry the grammage: ST 25 = 250 gr/m², STA 55 = 550 gr/m² (matches the 2016 catalogue table).
  */
-const ruloVePlakaKece: ProductType = {
-  slug: "rulo-ve-plaka-kece",
-  categorySlug: "hammadde",
-  name: "Ovucu Keçe – Rulo ve Plaka",
-  shortDescription: "250–1000 gr/m² ovucu keçe; rulo, plaka ve kesilmiş formlarda, geniş renk seçeneğiyle.",
-  description: [
-    "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara rulo, plaka veya kesilmiş olarak tedarik ediyoruz.",
-    "Keçeler ST ve STA serilerinde, 250 gr/m²'den 1000 gr/m²'ye kadar farklı gramajlarda üretilir. Seri kodundaki sayı gramajı gösterir: STA 55, 550 gr/m² keçedir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.",
-    "Standart rulo eni 1,02 m'dir; 2 m geniş en ile 40 cm ve 68 cm dar en seçenekleri de hazırlanabilir. Gramaj, renk ve ölçü ihtiyaca göre birlikte değerlendirilir.",
-  ],
-  highlights: ["250–1000 gr/m² gramaj", "Yirmiye yakın renk", "1,02 m standart rulo eni", "Plaka ve kesilmiş form"],
-  image: "/images/products/hammadde/ovucu-kece-rulolari-4x3.webp",
-  imageAlt: "Natürel ve yeşil ovucu keçe ruloları, yanında natürel, beyaz, gri, açık yeşil, yeşil, mavi, kırmızı, fuşya ve mor dar keçe ruloları",
-  imageStyle: "styled",
-  matrix: {
+/** Felt grammage × colour table, shown with both the roll and the sheet felt. */
+const FELT_MATRIX: SpecMatrix = {
     title: "Ovucu keçe gramaj ve renk seçenekleri",
     note: "Keçeler aşağıdaki gramaj ve renk kombinasyonlarıyla üretilebilir. Listede olmayan bir kombinasyon için bize ulaşın.",
     rows: [
@@ -1119,7 +1125,23 @@ const ruloVePlakaKece: ProductType = {
       { label: "800 gr/m²", colors: [FIBER.green, FIBER.walnutGreen, FIBER.red, FIBER.brick, FIBER.black] },
       { label: "950–1000 gr/m²", colors: [FIBER.green, FIBER.red, FIBER.blue, FIBER.yellow] },
     ],
-  },
+  };
+
+const ruloOvucuKece: ProductType = {
+  slug: "rulo-ovucu-kece",
+  categorySlug: "rulo-keceler",
+  name: "Ovucu Keçe – Rulo",
+  shortDescription: "250–1000 gr/m² ovucu keçe; standart, geniş ve dar en rulolarda, geniş renk seçeneğiyle.",
+  description: [
+    "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara rulo, plaka veya kesilmiş olarak tedarik ediyoruz.",
+    "Keçeler ST ve STA serilerinde, 250 gr/m²'den 1000 gr/m²'ye kadar farklı gramajlarda üretilir. Seri kodundaki sayı gramajı gösterir: STA 55, 550 gr/m² keçedir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.",
+    "Standart rulo eni 1,02 m'dir; 2 m geniş en ile 40 cm ve 68 cm dar en seçenekleri de hazırlanabilir. Gramaj, renk ve ölçü ihtiyaca göre birlikte değerlendirilir.",
+  ],
+  highlights: ["250–1000 gr/m² gramaj", "Yirmiye yakın renk", "1,02 m standart rulo eni", "Geniş ve dar en seçenekleri"],
+  image: "/images/products/hammadde/ovucu-kece-rulolari-4x3.webp",
+  imageAlt: "Natürel ve yeşil ovucu keçe ruloları, yanında natürel, beyaz, gri, açık yeşil, yeşil, mavi, kırmızı, fuşya ve mor dar keçe ruloları",
+  imageStyle: "styled",
+  matrix: FELT_MATRIX,
   skus: [
     {
       slug: "rulo-kece",
@@ -1146,6 +1168,24 @@ const ruloVePlakaKece: ProductType = {
       image: "/images/products/hammadde/ovucu-kece-dar-rulolar.webp",
       imageAlt: "Yan yana dizilmiş dokuz renkte dar en ovucu keçe ruloları",
     },
+  ],
+};
+
+const ovucuKecePlakalari: ProductType = {
+  slug: "ovucu-kece-plakalari",
+  categorySlug: "kece-plakalari",
+  name: "Ovucu Keçe Plakaları",
+  shortDescription: "Ovucu keçe ve Inox keçe plakaları ile formlu ve kesilmiş keçe; farklı ölçü, gramaj ve renklerde.",
+  description: [
+    "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara plaka, formlu veya kesilmiş olarak tedarik ediyoruz.",
+    "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.",
+  ],
+  highlights: ["Farklı plaka ölçüleri", "250–750 gr/m² gramaj", "Inox keçe plakası", "Formlu ve kesilmiş keçe"],
+  image: "/images/products/hammadde/ovucu-kece-plakasi.webp",
+  imageAlt: "Zemine serilmiş 1 × 2 m yeşil ovucu keçe plakası",
+  imageStyle: "styled",
+  matrix: FELT_MATRIX,
+  skus: [
     {
       slug: "kece-plakasi",
       name: "Ovucu Keçe Plakası",
@@ -1186,7 +1226,7 @@ const ruloVePlakaKece: ProductType = {
 
 const ruloNonWovenBez: ProductType = {
   slug: "rulo-non-woven-bez",
-  categorySlug: "hammadde",
+  categorySlug: "rulo-temizlik-bezleri",
   name: "Non-Woven Temizlik Bezi – Rulo",
   shortDescription: "80–320 gr/m² non-woven temizlik, yer ve mop bezi; düz, baskılı ve mikro lifli rulolar.",
   description: [
@@ -1316,7 +1356,7 @@ const ruloNonWovenBez: ProductType = {
 
 const tabakaHammadde: ProductType = {
   slug: "tabaka-hammadde",
-  categorySlug: "hammadde",
+  categorySlug: "lamine-plakalar",
   name: "Sünger Plakaları",
   shortDescription: "Sünger gövde ile ovucu keçenin lamine edildiği, ölçüye göre kesime uygun plakalar.",
   description: [
@@ -1362,19 +1402,24 @@ const tabakaHammadde: ProductType = {
   ],
 };
 
-const dokmeUrunler: ProductType = {
-  slug: "dokme-urunler",
-  categorySlug: "hammadde",
-  name: "Dökme Ürünler",
-  shortDescription: "Ambalajsız, toplu olarak tedarik edilen temizlik bezi, sünger bez, silgi sünger ve kapı süngeri.",
+/**
+ * Bulk cloths: the owner calls them "kesilmiş katlanmış bezler" (2026-12-25). They have no photo yet but are listed
+ * anyway (listWithoutPhoto), so the Yarı Mamuller › Kesilmiş ve Katlanmış Bezler group is not empty.
+ */
+const kesilmisKatlanmisBezler: ProductType = {
+  slug: "kesilmis-katlanmis-bez",
+  categorySlug: "kesilmis-katlanmis-bezler",
+  name: "Kesilmiş ve Katlanmış Bezler",
+  shortDescription: "Ambalajsız, toplu (dökme) olarak tedarik edilen kesilmiş temizlik bezi ve sünger bez.",
   description: [
-    "Dökme ürünler, perakende ambalajı olmadan toplu olarak tedarik edilen yarı mamul ve mamullerdir; kendi ambalajında satış yapacak firmalar ve endüstriyel kullanıcılar için hazırlanır.",
+    "Kesilmiş ve katlanmış bezler, perakende ambalajı olmadan toplu (dökme) olarak tedarik edilen temizlik bezi ve sünger bezlerdir; kendi ambalajında satış yapacak firmalar ve endüstriyel kullanıcılar için hazırlanır.",
     "Ölçü, adet ve sevkiyat şekli ihtiyaca göre birlikte değerlendirilir.",
   ],
-  highlights: ["Ambalajsız toplu tedarik", "Kendi ambalajınızda satışa uygun", "Temizlik bezi, sünger bez, silgi ve kapı süngeri"],
+  highlights: ["Ambalajsız toplu tedarik", "Kendi ambalajınızda satışa uygun", "Temizlik bezi ve sünger bez"],
   image: "/images/products/category-cloths.webp",
   imageAlt: "Katlanmış ve rulo halinde temizlik bezleri",
   imageStyle: "styled",
+  listWithoutPhoto: true,
   skus: [
     {
       slug: "111-0-999",
@@ -1393,6 +1438,24 @@ const dokmeUrunler: ProductType = {
       productSize: "60 × 65 cm",
       imageAlt: "Dökme sarı sünger bez görseli",
     },
+  ],
+};
+
+/** Bulk sponges from the shipping list; hidden until they have a photo. */
+const dokmeUrunler: ProductType = {
+  slug: "dokme-urunler",
+  categorySlug: "diger-urunler",
+  name: "Dökme Ürünler",
+  shortDescription: "Ambalajsız, toplu olarak tedarik edilen silgi sünger ve kapı süngeri.",
+  description: [
+    "Dökme ürünler, perakende ambalajı olmadan toplu olarak tedarik edilen yarı mamul ve mamullerdir; kendi ambalajında satış yapacak firmalar ve endüstriyel kullanıcılar için hazırlanır.",
+    "Ölçü, adet ve sevkiyat şekli ihtiyaca göre birlikte değerlendirilir.",
+  ],
+  highlights: ["Ambalajsız toplu tedarik", "Kendi ambalajınızda satışa uygun", "Silgi sünger ve kapı süngeri"],
+  image: "/images/products/category-cloths.webp",
+  imageAlt: "Katlanmış ve rulo halinde temizlik bezleri",
+  imageStyle: "styled",
+  skus: [
     {
       slug: "130-0-068",
       code: "130.0.068",
@@ -1418,19 +1481,21 @@ const dokmeUrunler: ProductType = {
 
 export const categories: Category[] = [
   {
-    slug: "temizlik-sungerleri",
-    name: "Temizlik Süngerleri",
-    shortDescription: "Farklı kullanım alanları için sünger seçenekleri.",
+    slug: "bulasik-sungerleri",
+    groupSlug: "sanitex-urunleri",
+    name: "Bulaşık Süngerleri",
+    shortDescription: "Düz, oluklu, file kaplı, endüstriyel, natürel ve selülozik bulaşık süngerleri.",
     intro: [
-      "Temizlik süngerleri, yüzeyle temas eden katman ve elde kullanımı destekleyen gövde formuyla farklı uygulamalara uyum sağlayan seçenekler sunar.",
-      "Düz ve oluklu biçimler, file kaplı Ultra Parlak sünger ve endüstriyel boylar kullanım alışkanlığına göre değerlendirilebilir. Natürel ve selülozik bulaşık süngerleri Doğal Ürünler grubunda yer alır.",
+      "Bulaşık süngerleri, yüzeyle temas eden katman ve elde kullanımı destekleyen gövde formuyla farklı uygulamalara uyum sağlayan seçenekler sunar.",
+      "Düz ve oluklu biçimler, file kaplı Ultra Parlak sünger, endüstriyel boylar ile natürel ve selülozik bulaşık süngerleri kullanım alışkanlığına göre değerlendirilebilir.",
     ],
     image: "/images/products/kategori-temizlik-sungerleri-foto.webp",
     imageAlt: "Taş basamaklar üzerinde renkli düz bulaşık süngerleri, endüstriyel sünger, file kaplı sünger, düz ve oluklu bulaşık süngeri",
-    products: [klasikTemizlikSungeri, olukluTemizlikSungeri, ozelBulasikSungerleri, endustriyelTemizlikSungeri],
+    products: [klasikTemizlikSungeri, olukluTemizlikSungeri, ozelBulasikSungerleri, endustriyelTemizlikSungeri, dogalBulasikSungerleri],
   },
   {
     slug: "temizlik-bezleri",
+    groupSlug: "sanitex-urunleri",
     name: "Temizlik Bezleri",
     shortDescription: "Günlük temizlik rutinleri için bez seçenekleri.",
     intro: [
@@ -1442,54 +1507,166 @@ export const categories: Category[] = [
     products: [cokAmacliTemizlikBezi, ruloTemizlikBezi, camVeMikrofiberBez, yerBezi],
   },
   {
-    slug: "ovucu-materyaller",
-    name: "Ovucu Materyaller",
-    shortDescription: "Zorlu kirler için ovucu keçe ve ovma teli seçenekleri.",
+    slug: "diger-urunler",
+    groupSlug: "sanitex-urunleri",
+    name: "Diğer Ürünler",
+    shortDescription: "Ovma fiberi ve ovma teli ile banyo, oto ve ev–mutfak kullanımına yönelik süngerler.",
     intro: [
-      "Ovucu materyaller, yapışmış ve yanmış kalıntılar gibi zorlu kirlerde yüzeyle güçlü temas kurmaya yönelik ovucu keçe (ovma fiberi), ovma teli ve benzeri ovucu ürünleri kapsar.",
-      "Lif ve tel yapısı, yoğunluk ve form, kullanılacak yüzey ile kirin türüne göre değerlendirilir. İhtiyaca uygun seçeneği birlikte belirleyebiliriz.",
-    ],
-    image: "/images/products/kategori-ovucu-materyaller-foto.webp",
-    imageAlt: "Taş basamaklar üzerinde mor, pembe, turuncu, açık yeşil ve yeşil ovma fiberleri ile siyah ve yeşil ovma fiberi desteleri",
-    products: [ovucuKece, ovmaTeli],
-  },
-  {
-    slug: "ozel-formlu-sungerler",
-    name: "Özel Formlu Süngerler",
-    shortDescription: "Kullanım ihtiyacına göre şekillenen alternatifler.",
-    intro: [
-      "Özel formlu süngerler, standart dikdörtgen biçimlerin dışında farklı tutuş ve yüzey temas ihtiyaçlarına yönelik form alternatiflerini kapsar.",
-      "Banyo ve bakım, oto ve ev–mutfak kullanımına yönelik oval, kelebek ve özel kesim formlar, ürün formunun kullanım şekliyle birlikte değerlendirilebildiği seçenekler sunar.",
+      "Bu grupta zorlu kirler için ovma fiberi ve ovma teli ile banyo ve bakım, oto ve ev–mutfak kullanımına yönelik özel formlu ve selülozik süngerler yer alır.",
+      "Ürünün formu, yapısı ve kullanım alanı birlikte değerlendirilerek ihtiyaca uygun seçenek belirlenebilir.",
     ],
     image: "/images/products/kategori-ozel-formlu-sungerler-foto.webp",
     imageAlt: "Taş basamaklar üzerinde oto süngeri, masajlı oval banyo süngeri, masajlı kelebek süngerler ve renkli bulaşık kurutma süngerleri",
-    products: [banyoVeBakimSungerleri, otoSungerleri, evVeMutfakYardimcilari],
+    products: [ovucuKece, ovmaTeli, banyoVeBakimSungerleri, selulozikBanyoVeBakim, otoSungerleri, evVeMutfakYardimcilari, dokmeUrunler],
   },
   {
-    slug: "dogal-urunler",
-    name: "Doğal Ürünler",
-    shortDescription: "Natürel bulaşık süngeri ile selülozik bulaşık, banyo ve bakım süngerleri.",
+    slug: "lamine-plakalar",
+    groupSlug: "yari-mamuller",
+    name: "Lamine Plakalar",
+    shortDescription: "Sünger gövde ile ovucu keçenin lamine edildiği, ölçüye göre kesime uygun plakalar.",
     intro: [
-      "Doğal Ürünler grubunda doğal lif görünümlü yüzeye sahip natürel bulaşık süngeri ile selülozik süngerden üretilen bulaşık, banyo ve makyaj temizleme süngerleri yer alır.",
-      "Natürel bulaşık süngeri kâğıt bantlı ambalajda; selülozik süngerler oval, dalgalı, yıldız ve çiçek gibi farklı formlarda sunulur.",
+      "Keçe lamineli sünger plakaları, sünger gövde ile ovucu keçenin lamine edilerek tabaka halinde hazırlandığı yarı mamullerdir.",
+      "Plakalar, bulaşık süngeri ve benzeri ürünlerin üretiminde istenen ölçüye göre kesilmek üzere tedarik edilir. Keçe rengi, sünger rengi ve kalınlık ihtiyaca göre birlikte değerlendirilir.",
     ],
-    image: "/images/products/kategori-dogal-urunler-foto.webp",
-    imageAlt: "Taş basamaklar üzerinde natürel bulaşık süngeri, selülozik oval sünger, konfor süngeri ve çiçek kesimli selülozik süngerler",
-    products: [dogalBulasikSungerleri, selulozikBanyoVeBakim],
+    image: "/images/corporate/converting-robot.webp",
+    imageAlt: "Sarı sünger ve yeşil ovucu keçe lamineli plakaların üzerinde çalışan otomatik robot kafası",
+    products: [tabakaHammadde],
   },
   {
-    slug: "hammadde",
-    name: "Plaka ve Rulo Ürünler",
-    shortDescription: "Kendi tesisimizde ürettiğimiz, rulo halinde non-woven temizlik bezi ve ovucu keçe ile plaka ürünler.",
+    slug: "kece-plakalari",
+    groupSlug: "yari-mamuller",
+    name: "Keçe Plakaları",
+    shortDescription: "Ovucu keçe ve Inox keçe plakaları ile formlu ve kesilmiş keçe; farklı ölçü, gramaj ve renklerde.",
+    intro: [
+      "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara plaka, formlu veya kesilmiş olarak tedarik ediyoruz.",
+      "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.",
+    ],
+    image: "/images/products/hammadde/ovucu-kece-plakasi.webp",
+    imageAlt: "Zemine serilmiş 1 × 2 m yeşil ovucu keçe plakası",
+    products: [ovucuKecePlakalari],
+  },
+  {
+    slug: "kesilmis-katlanmis-bezler",
+    groupSlug: "yari-mamuller",
+    name: "Kesilmiş ve Katlanmış Bezler",
+    shortDescription: "Ambalajsız, toplu (dökme) olarak tedarik edilen kesilmiş temizlik bezi ve sünger bez.",
+    intro: [
+      "Kesilmiş ve katlanmış bezler, perakende ambalajı olmadan toplu (dökme) olarak tedarik edilen temizlik bezi ve sünger bezlerdir; kendi ambalajında satış yapacak firmalar ve endüstriyel kullanıcılar için hazırlanır.",
+      "Ölçü, adet ve sevkiyat şekli ihtiyaca göre birlikte değerlendirilir.",
+    ],
+    image: "/images/products/category-cloths.webp",
+    imageAlt: "Katlanmış ve rulo halinde temizlik bezleri",
+    products: [kesilmisKatlanmisBezler],
+  },
+  {
+    slug: "rulo-temizlik-bezleri",
+    groupSlug: "hammaddeler",
+    name: "Rulo Temizlik Bezleri",
+    shortDescription: "80–320 gr/m² non-woven temizlik, yer ve mop bezi; düz, baskılı ve mikro lifli rulolar.",
+    intro: [
+      "Non-woven (dokusuz) temizlik bezini kendi tesisimizde üretiyor; temizlik bezi, yer bezi ve mop üreten firmalara istenen ende dilimlenmiş rulolar halinde tedarik ediyoruz.",
+      "Gramaj, renk, desen ve ölçü ihtiyaca göre birlikte değerlendirilir.",
+    ],
+    image: "/images/products/hammadde/non-woven-bez-rulolari-4x3.webp",
+    imageAlt: "Sarı, beyaz, mavi, pembe ve antrasit non-woven temizlik bezi ruloları, uçları açılmış",
+    products: [ruloNonWovenBez],
+  },
+  {
+    slug: "rulo-keceler",
+    groupSlug: "hammaddeler",
+    name: "Rulo Keçeler",
+    shortDescription: "250–1000 gr/m² ovucu keçe; standart, geniş ve dar en rulolarda, geniş renk seçeneğiyle.",
+    intro: [
+      "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara rulo, plaka veya kesilmiş olarak tedarik ediyoruz.",
+      "Standart rulo eni 1,02 m'dir; 2 m geniş en ile 40 cm ve 68 cm dar en seçenekleri de hazırlanabilir. Gramaj, renk ve ölçü ihtiyaca göre birlikte değerlendirilir.",
+    ],
+    image: "/images/products/hammadde/ovucu-kece-rulolari-4x3.webp",
+    imageAlt: "Natürel ve yeşil ovucu keçe ruloları, yanında natürel, beyaz, gri, açık yeşil, yeşil, mavi, kırmızı, fuşya ve mor dar keçe ruloları",
+    products: [ruloOvucuKece],
+  },
+];
+
+export const productGroups: ProductGroup[] = [
+  {
+    slug: "sanitex-urunleri",
+    name: "Sanitex Ürünleri",
+    shortDescription: "Kendi markalarımızla ambalajlanan bulaşık süngerleri, temizlik bezleri ve diğer temizlik ürünleri.",
+    intro: [
+      "Sanitex başta olmak üzere kendi markalarımızla ambalajlanan bulaşık süngerleri, temizlik bezleri ve diğer temizlik ürünlerimiz bu grupta yer alır.",
+      "Ürün ölçüsü, paket içeriği ve koli bilgileri her ürünün kendi sayfasında yer alır.",
+    ],
+    image: "/images/products/sanitex-urunleri-paketler.webp",
+    imageAlt: "Sanitex ambalajlı bulaşık süngeri, temizlik bezi, ovma fiberi ve banyo süngeri paketleri",
+    categorySlugs: ["bulasik-sungerleri", "temizlik-bezleri", "diger-urunler"],
+  },
+  {
+    slug: "yari-mamuller",
+    name: "Yarı Mamuller",
+    shortDescription: "Lamine plakalar, keçe plakaları ile kesilmiş ve katlanmış bezler.",
+    intro: [
+      "Yarı mamuller, temizlik ürünleri üreten ve kendi ambalajında satış yapan firmalar için hazırladığımız plaka ve bez ürünlerdir.",
+      "Ölçü, gramaj, renk ve adet ihtiyaca göre birlikte değerlendirilir.",
+    ],
+    image: "/images/products/hammadde/sheet-raw-material.webp",
+    imageAlt: "Üst üste yerleştirilmiş tabaka hammaddeler",
+    categorySlugs: ["lamine-plakalar", "kece-plakalari", "kesilmis-katlanmis-bezler"],
+  },
+  {
+    slug: "hammaddeler",
+    name: "Hammaddeler",
+    shortDescription: "Kendi tesisimizde ürettiğimiz, rulo halinde non-woven temizlik bezi ve ovucu keçe.",
     intro: [
       "Saniteks, temizlik ürünlerinde kullanılan non-woven temizlik bezi ve ovucu keçeyi kendi tesisinde rulo halinde üretir. Bu ruloları farklı ürünler geliştiren üreticilere de tedarik ediyoruz.",
-      "Ürünlerimiz rulo ve plaka formunda hazırlanabilir. Gramaj, kalınlık, renk ve ölçü gibi özellikler ihtiyaca göre birlikte değerlendirilir.",
+      "Gramaj, en, renk ve rulo boyu gibi özellikler ihtiyaca göre birlikte değerlendirilir.",
     ],
     image: "/images/products/kategori-plaka-ve-rulo-urunler-foto.webp",
     imageAlt: "Sarı, mavi, pembe ve antrasit non-woven temizlik bezi ruloları, yeşil, mor ve natürel keçe ruloları ile üst üste keçe plakaları",
-    products: [ruloVePlakaKece, ruloNonWovenBez, tabakaHammadde, dokmeUrunler],
+    categorySlugs: ["rulo-temizlik-bezleri", "rulo-keceler"],
   },
 ];
+
+/**
+ * Category of every product type before the 2026-12-25 restructuring (URLs were /urunler/<category>/<sku>), for the
+ * redirects in next.config.ts (legacyProductRedirects below).
+ */
+const LEGACY_CATEGORY: Record<string, string> = {
+  "klasik-temizlik-sungeri": "temizlik-sungerleri",
+  "oluklu-temizlik-sungeri": "temizlik-sungerleri",
+  "ozel-bulasik-sungerleri": "temizlik-sungerleri",
+  "endustriyel-temizlik-sungeri": "temizlik-sungerleri",
+  "cok-amacli-temizlik-bezi": "temizlik-bezleri",
+  "rulo-temizlik-bezi": "temizlik-bezleri",
+  "cam-ve-mikrofiber-bez": "temizlik-bezleri",
+  "yer-bezi": "temizlik-bezleri",
+  "ovma-teli": "ovucu-materyaller",
+  "ovucu-kece": "ovucu-materyaller",
+  "banyo-ve-bakim-sungerleri": "ozel-formlu-sungerler",
+  "oto-sungerleri": "ozel-formlu-sungerler",
+  "ev-ve-mutfak-yardimcilari": "ozel-formlu-sungerler",
+  "dogal-bulasik-sungerleri": "dogal-urunler",
+  "selulozik-banyo-ve-bakim": "dogal-urunler",
+  "rulo-ovucu-kece": "hammadde",
+  "ovucu-kece-plakalari": "hammadde",
+  "rulo-non-woven-bez": "hammadde",
+  "tabaka-hammadde": "hammadde",
+  "kesilmis-katlanmis-bez": "hammadde",
+  "dokme-urunler": "hammadde",
+};
+
+/** Old product-type pages that go somewhere else than the type's current category. */
+const LEGACY_TYPE_TARGET: Record<string, string> = {
+  // "Dökme Ürünler" was mostly the bulk cloths, now Yarı Mamuller › Kesilmiş ve Katlanmış Bezler.
+  "dokme-urunler": "kesilmis-katlanmis-bezler",
+};
+
+/** Old category pages → their new place. */
+const LEGACY_CATEGORY_TARGET: Record<string, string> = {
+  "temizlik-sungerleri": "bulasik-sungerleri",
+  "temizlik-bezleri": "temizlik-bezleri",
+  "ovucu-materyaller": "diger-urunler",
+  "ozel-formlu-sungerler": "diger-urunler",
+  "dogal-urunler": "bulasik-sungerleri",
+};
 
 /**
  * Studio photos per product code (files /images/urunler/<code>-<n>.webp, n = 1…). One letter per photo, in display
@@ -1549,13 +1726,29 @@ export function getCategory(slug: string): Category | undefined {
   return categories.find((c) => c.slug === slug);
 }
 
-export function categoryHref(category: Pick<Category, "slug">): string {
-  return `/urunler/${category.slug}`;
+export function getGroup(slug: string): ProductGroup | undefined {
+  return productGroups.find((g) => g.slug === slug);
 }
 
-/** Product detail page of a SKU: /urunler/<category>/<sku>. Product types have no page of their own. */
+/** The categories of a group, in the group's order (works on localized copies too). */
+export function groupCategories<C extends Pick<Category, "slug">>(group: Pick<ProductGroup, "categorySlugs">, list: C[]): C[] {
+  return group.categorySlugs.map((slug) => list.find((c) => c.slug === slug)).filter((c): c is C => Boolean(c));
+}
+
+export function groupHref(group: Pick<ProductGroup, "slug">): string {
+  return `/urunler/${group.slug}`;
+}
+
+/** Shop page of a category: /urunler/<group>/<category>. */
+export function categoryHref(category: Pick<Category, "slug" | "groupSlug">): string {
+  return `/urunler/${category.groupSlug}/${category.slug}`;
+}
+
+/** Product detail page of a SKU: /urunler/<group>/<category>/<sku>. Product types have no page of their own. */
 export function skuHref(categorySlug: string, skuSlug: string): string {
-  return `/urunler/${categorySlug}/${skuSlug}`;
+  const category = getCategory(categorySlug);
+  if (!category) throw new Error(`Unknown category: ${categorySlug}`);
+  return `${categoryHref(category)}/${skuSlug}`;
 }
 
 export type SkuEntry = { category: Category; product: ProductType; sku: Sku };
@@ -1570,7 +1763,7 @@ export function getSku(categorySlug: string, skuSlug: string): SkuEntry | undefi
   return category ? categorySkus(category).find((e) => e.sku.slug === skuSlug) : undefined;
 }
 
-export type SkuIndexEntry = Sku & { category: Pick<Category, "slug" | "name">; product: Pick<ProductType, "slug" | "name" | "categorySlug"> };
+export type SkuIndexEntry = Sku & { category: Pick<Category, "slug" | "name" | "groupSlug">; product: Pick<ProductType, "slug" | "name" | "categorySlug"> };
 
 /** Flat list of every SKU with its parents — for search and the product-code index. */
 export function allSkus(): SkuIndexEntry[] {
@@ -1578,48 +1771,89 @@ export function allSkus(): SkuIndexEntry[] {
     category.products.flatMap((product) =>
       product.skus.map((sku) => ({
         ...sku,
-        category: { slug: category.slug, name: category.name },
+        category: { slug: category.slug, name: category.name, groupSlug: category.groupSlug },
         product: { slug: product.slug, name: product.name, categorySlug: product.categorySlug },
       })),
     ),
   );
 }
 
+export type ProductRedirect = { source: string; destination: string; permanent: boolean };
+
 /**
- * Old product-type pages (/urunler/<category>/<type>) were folded into the category pages; next.config.ts redirects
- * them. A SKU slug must therefore never equal a product-type slug, and SKU slugs must be unique within a category.
+ * Redirects for the URLs before the 2026-12-25 restructuring, built from LEGACY_CATEGORY: old category pages, old
+ * product-type pages (/urunler/<category>/<type>, folded into the shop pages earlier) and old product pages
+ * (/urunler/<category>/<sku>). Filled below, after hidden products are known (they go to their category page).
  */
-export const productTypePaths: { category: string; type: string }[] = categories.flatMap((c) =>
-  c.products.map((p) => ({ category: c.slug, type: p.slug })),
-);
+export const legacyProductRedirects: ProductRedirect[] = [];
 
 /**
  * Owner decision 2026-11-27: products without any photo are not listed. They stay in the data above (ready to come back
- * when a photo arrives) but are filtered out here; their old pages redirect to the category (next.config.ts), and a
- * product type left without products disappears from the filter chips (its old URL is in productTypePaths above).
+ * when a photo arrives) but are filtered out here; their pages redirect to the category (next.config.ts), and a
+ * product type left without products disappears from the filter chips. Exception: types with listWithoutPhoto.
  */
 export const hiddenSkuPaths: { category: string; sku: string }[] = [];
-for (const category of categories) {
-  for (const product of category.products) {
-    product.skus = product.skus.filter((sku) => {
-      if (sku.image) return true;
-      hiddenSkuPaths.push({ category: category.slug, sku: sku.slug });
-      return false;
-    });
+{
+  const hidden = new Set<Sku>();
+  for (const category of categories) {
+    for (const product of category.products) {
+      if (product.categorySlug !== category.slug) throw new Error(`${product.slug}: categorySlug ${product.categorySlug} ≠ ${category.slug}`);
+      const legacy = LEGACY_CATEGORY[product.slug];
+      if (!legacy) throw new Error(`${product.slug}: missing from LEGACY_CATEGORY`);
+      const typeTarget = LEGACY_TYPE_TARGET[product.slug] ? getCategory(LEGACY_TYPE_TARGET[product.slug])! : category;
+      legacyProductRedirects.push({ source: `/urunler/${legacy}/${product.slug}`, destination: categoryHref(typeTarget), permanent: true });
+      for (const sku of product.skus) {
+        const visible = Boolean(sku.image) || Boolean(product.listWithoutPhoto);
+        if (!visible) {
+          hidden.add(sku);
+          hiddenSkuPaths.push({ category: category.slug, sku: sku.slug });
+        }
+        legacyProductRedirects.push({
+          source: `/urunler/${legacy}/${sku.slug}`,
+          destination: visible ? `${categoryHref(category)}/${sku.slug}` : categoryHref(category),
+          permanent: visible,
+        });
+      }
+    }
   }
-  category.products = category.products.filter((p) => p.skus.length > 0);
+  for (const [legacy, target] of Object.entries(LEGACY_CATEGORY_TARGET)) {
+    legacyProductRedirects.push({ source: `/urunler/${legacy}`, destination: categoryHref(getCategory(target)!), permanent: true });
+  }
+  // The old raw-material category spanned two of the new groups; it goes to Hammaddeler, its larger part.
+  legacyProductRedirects.push({ source: "/urunler/hammadde", destination: groupHref(getGroup("hammaddeler")!), permanent: true });
+  // Product types that were split on 2026-12-25 (their old URLs are not in LEGACY_CATEGORY any more).
+  legacyProductRedirects.push(
+    { source: "/urunler/hammadde/rulo-ve-plaka-kece", destination: categoryHref(getCategory("rulo-keceler")!), permanent: true },
+  );
+
+  for (const category of categories) {
+    for (const product of category.products) product.skus = product.skus.filter((sku) => !hidden.has(sku));
+    category.products = category.products.filter((p) => p.skus.length > 0);
+  }
 }
 
 {
-  const typeSlugs = new Set(productTypePaths.map((p) => p.type));
+  const typeSlugs = new Set(Object.keys(LEGACY_CATEGORY));
+  const groupSlugs = new Set(productGroups.map((g) => g.slug));
+  for (const group of productGroups) {
+    for (const slug of group.categorySlugs) {
+      if (getCategory(slug)?.groupSlug !== group.slug) throw new Error(`${group.slug}: category ${slug} missing or in another group`);
+    }
+  }
   for (const category of categories) {
+    if (!groupSlugs.has(category.groupSlug)) throw new Error(`${category.slug}: unknown group ${category.groupSlug}`);
+    if (!getGroup(category.groupSlug)!.categorySlugs.includes(category.slug)) throw new Error(`${category.slug}: not listed in its group`);
     const seen = new Set<string>();
-    for (const { product, sku } of categorySkus(category)) {
-      if (product.categorySlug !== category.slug) throw new Error(`${product.slug}: categorySlug ${product.categorySlug} ≠ ${category.slug}`);
+    for (const { sku } of categorySkus(category)) {
       if (seen.has(sku.slug)) throw new Error(`Duplicate SKU slug in ${category.slug}: ${sku.slug}`);
       if (typeSlugs.has(sku.slug)) throw new Error(`SKU slug equals a product-type slug: ${sku.slug}`);
       seen.add(sku.slug);
     }
+  }
+  const sources = new Set<string>();
+  for (const r of legacyProductRedirects) {
+    if (sources.has(r.source)) throw new Error(`Duplicate legacy redirect: ${r.source}`);
+    sources.add(r.source);
   }
 }
 

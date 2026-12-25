@@ -36,9 +36,9 @@ export const capabilities: Capability[] = [
       height: 768,
     },
     related: [
-      { href: "/urunler/hammadde/rulo-kece", label: "Rulo ovucu keçe" },
-      { href: "/urunler/hammadde/kece-plakasi", label: "Ovucu keçe plakası" },
-      { href: "/urunler/ovucu-materyaller", label: "Ovucu materyaller" },
+      { href: "/urunler/hammaddeler/rulo-keceler/rulo-kece", label: "Rulo ovucu keçe" },
+      { href: "/urunler/yari-mamuller/kece-plakalari/kece-plakasi", label: "Ovucu keçe plakası" },
+      { href: "/urunler/sanitex-urunleri/diger-urunler", label: "Ovma fiberi ve ovma teli" },
     ],
   },
   {
@@ -57,9 +57,9 @@ export const capabilities: Capability[] = [
       height: 672,
     },
     related: [
-      { href: "/urunler/hammadde/rulo-temizlik-bezi-duz", label: "Rulo non-woven temizlik bezi" },
-      { href: "/urunler/hammadde/rulo-temizlik-bezi-baskili", label: "Baskılı rulo temizlik bezi" },
-      { href: "/urunler/temizlik-bezleri", label: "Temizlik bezleri" },
+      { href: "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-duz", label: "Rulo non-woven temizlik bezi" },
+      { href: "/urunler/hammaddeler/rulo-temizlik-bezleri/rulo-temizlik-bezi-baskili", label: "Baskılı rulo temizlik bezi" },
+      { href: "/urunler/sanitex-urunleri/temizlik-bezleri", label: "Temizlik bezleri" },
     ],
   },
   {
@@ -78,8 +78,8 @@ export const capabilities: Capability[] = [
       height: 706,
     },
     related: [
-      { href: "/urunler/hammadde/kece-lamineli-plaka", label: "Keçe lamineli sünger plakası" },
-      { href: "/urunler/temizlik-sungerleri", label: "Temizlik süngerleri" },
+      { href: "/urunler/yari-mamuller/lamine-plakalar/kece-lamineli-plaka", label: "Keçe lamineli sünger plakası" },
+      { href: "/urunler/sanitex-urunleri/bulasik-sungerleri", label: "Bulaşık süngerleri" },
     ],
   },
   {
@@ -98,9 +98,9 @@ export const capabilities: Capability[] = [
       height: 768,
     },
     related: [
-      { href: "/urunler/temizlik-sungerleri/super-tekli-oluklu", label: "Oluklu bulaşık süngeri" },
-      { href: "/urunler/ozel-formlu-sungerler/104-0-102-80t", label: "Masajlı oval banyo süngeri" },
-      { href: "/urunler/ozel-formlu-sungerler/105-0-105-168t", label: "Oval oto süngeri" },
+      { href: "/urunler/sanitex-urunleri/bulasik-sungerleri/super-tekli-oluklu", label: "Oluklu bulaşık süngeri" },
+      { href: "/urunler/sanitex-urunleri/diger-urunler/104-0-102-80t", label: "Masajlı oval banyo süngeri" },
+      { href: "/urunler/sanitex-urunleri/diger-urunler/105-0-105-168t", label: "Oval oto süngeri" },
     ],
   },
   {
@@ -120,8 +120,8 @@ export const capabilities: Capability[] = [
       height: 853,
     },
     related: [
-      { href: "/urunler/temizlik-bezleri/110-0-840-12", label: "Perforeli rulo temizlik bezi" },
-      { href: "/urunler/hammadde/kece-lamineli-plaka", label: "Keçe lamineli sünger plakası" },
+      { href: "/urunler/sanitex-urunleri/temizlik-bezleri/110-0-840-12", label: "Perforeli rulo temizlik bezi" },
+      { href: "/urunler/yari-mamuller/lamine-plakalar/kece-lamineli-plaka", label: "Keçe lamineli sünger plakası" },
     ],
   },
   {
@@ -141,7 +141,7 @@ export const capabilities: Capability[] = [
     },
     related: [
       { href: "/urunler/ozel-marka-uretimi", label: "Özel marka üretimi" },
-      { href: "/urunler/temizlik-sungerleri", label: "Temizlik süngerleri" },
+      { href: "/urunler/sanitex-urunleri/bulasik-sungerleri", label: "Bulaşık süngerleri" },
     ],
   },
 ];

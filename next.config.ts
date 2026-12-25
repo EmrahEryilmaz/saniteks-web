@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { hiddenSkuPaths, productTypePaths } from "./src/data/products";
+import { categoryHref, getCategory, hiddenSkuPaths, legacyProductRedirects, skuHref } from "./src/data/products";
 import { mergedPolicyPaths } from "./src/data/quality";
 
 const securityHeaders = [
@@ -52,16 +52,16 @@ const nextConfig: NextConfig = {
       { source: "/kalite", destination: "/kalite/politikalarimiz", permanent: true },
       // The quality, environment and OHS policies were merged into one page (owner decision 2026-11-23).
       ...mergedPolicyPaths.map(({ from, to }) => ({ source: `/kalite/${from}`, destination: `/kalite/${to}`, permanent: true })),
-      // Product-type pages (/urunler/<category>/<type>) were folded into the shop-style category pages; every product
-      // now has its own page /urunler/<category>/<sku>. products.ts guarantees no SKU slug equals a type slug.
-      ...productTypePaths.map(({ category, type }) => ({ source: `/urunler/${category}/${type}`, destination: `/urunler/${category}`, permanent: true })),
+      // Product structure of 2026-12-25 (Ürünler › group › category › product): old category, product-type and product
+      // URLs (/urunler/<category>/…) go to their new place; generated from products.ts › legacyProductRedirects.
+      ...legacyProductRedirects,
       // Products without a photo are not listed (owner decision 2026-11-27); temporary, they may come back.
-      ...hiddenSkuPaths.map(({ category, sku }) => ({ source: `/urunler/${category}/${sku}`, destination: `/urunler/${category}`, permanent: false })),
+      ...hiddenSkuPaths.map(({ category, sku }) => ({ source: skuHref(category, sku), destination: categoryHref(getCategory(category)!), permanent: false })),
       // Older product-type pages that no longer exist at all.
-      { source: "/urunler/ovucu-materyaller/naturel-kece", destination: "/urunler/dogal-urunler", permanent: true },
-      { source: "/urunler/ozel-formlu-sungerler/:old(oval-formlu-sunger|kavrama-formlu-sunger)", destination: "/urunler/ozel-formlu-sungerler", permanent: true },
-      { source: "/urunler/ozel-formlu-sungerler/sihirli-sunger", destination: "/urunler/ozel-formlu-sungerler/106-0-202-24", permanent: true },
-      { source: "/urunler/hammadde/rulo-hammadde", destination: "/urunler/hammadde", permanent: true },
+      { source: "/urunler/ovucu-materyaller/naturel-kece", destination: categoryHref(getCategory("bulasik-sungerleri")!), permanent: true },
+      { source: "/urunler/ozel-formlu-sungerler/:old(oval-formlu-sunger|kavrama-formlu-sunger)", destination: categoryHref(getCategory("diger-urunler")!), permanent: true },
+      { source: "/urunler/ozel-formlu-sungerler/sihirli-sunger", destination: skuHref("diger-urunler", "106-0-202-24"), permanent: true },
+      { source: "/urunler/hammadde/rulo-hammadde", destination: "/urunler/hammaddeler", permanent: true },
       // Logo/icons were recoloured (yellow cube) and renamed so cached green copies are never served.
       { source: "/images/logo/logo.png", destination: "/images/logo/saniteks-logo.png", permanent: true },
       // Icons live under /images/icons: on the Plesk/Apache host "/icons/" is a server-wide alias for Apache's own icon

@@ -20,6 +20,8 @@ const skipKeys = new Set([
   "id",
   "code",
   "categorySlug",
+  "categorySlugs",
+  "groupSlug",
   "packaging",
   "image",
   "src",

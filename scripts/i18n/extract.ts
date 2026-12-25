@@ -57,7 +57,7 @@ for (const file of walk(src)) {
 }
 
 const skipKeys = new Set([
-  "slug", "id", "code", "categorySlug", "packaging", "image", "src", "href", "url", "file", "logo", "hex", "nameEn",
+  "slug", "id", "code", "categorySlug", "categorySlugs", "groupSlug", "packaging", "image", "src", "href", "url", "file", "logo", "hex", "nameEn",
   "number", "validFrom", "validUntil", "email", "phone", "phoneHref", "phoneE164", "mapsHref", "mapsQuery", "termLang", "path", "icon",
   "position", "kind", "variant", "key", "published", "address", "streetAddress", "addressLocality", "addressRegion",
   "postalCode", "addressCountry", "phoneDisplay",

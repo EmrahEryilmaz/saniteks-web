@@ -8,13 +8,14 @@ import * as capabilities from "@/data/capabilities";
 import * as careers from "@/data/careers";
 import * as corporate from "@/data/corporate";
 import * as privateLabel from "@/data/privateLabel";
-import { categories } from "@/data/products";
+import { categories, productGroups } from "@/data/products";
 import * as quality from "@/data/quality";
 import { homeHero } from "@/components/home/homeHeroContent";
 import { footerNav, legalNav, mainNav, site } from "@/lib/site";
 
 export const translatableData: Record<string, unknown> = {
   categories,
+  productGroups,
   capabilities: { ...capabilities },
   careers: { ...careers },
   corporate: { ...corporate },

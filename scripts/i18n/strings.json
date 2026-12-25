@@ -78,10 +78,11 @@
     "src/components/careers/ApplicationForm.tsx"
   ],
   "{category} hakkında konuşalım.": [
-    "src/app/[lang]/urunler/[kategori]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/page.tsx"
   ],
   "{category} kategorisinden.": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx"
   ],
   "{count} görsel": [
     "src/components/products/ShopProductCard.tsx"
@@ -332,7 +333,10 @@
   "250–1000 gr/m² gramaj": [
     "data:categories"
   ],
-  "250–1000 gr/m² ovucu keçe; rulo, plaka ve kesilmiş formlarda, geniş renk seçeneğiyle.": [
+  "250–1000 gr/m² ovucu keçe; standart, geniş ve dar en rulolarda, geniş renk seçeneğiyle.": [
+    "data:categories"
+  ],
+  "250–750 gr/m² gramaj": [
     "data:categories"
   ],
   "26 × 405 cm": [
@@ -474,6 +478,9 @@
   "57 × 24 × 19 cm": [
     "data:categories"
   ],
+  "60 × 65 cm": [
+    "data:categories"
+  ],
   "60 gr / adet": [
     "data:categories"
   ],
@@ -595,6 +602,12 @@
   "Ambalajında mavi oval oto süngeri": [
     "data:categories"
   ],
+  "Ambalajsız toplu tedarik": [
+    "data:categories"
+  ],
+  "Ambalajsız, toplu (dökme) olarak tedarik edilen kesilmiş temizlik bezi ve sünger bez.": [
+    "data:categories"
+  ],
   "Ana içeriğe geç": [
     "src/app/[lang]/layout.tsx"
   ],
@@ -617,8 +630,9 @@
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx",
     "src/app/[lang]/not-found.tsx",
     "src/app/[lang]/surdurulebilirlik/page.tsx",
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx",
-    "src/app/[lang]/urunler/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/page.tsx",
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
     "src/app/[lang]/urunler/page.tsx"
   ],
@@ -706,9 +720,6 @@
   "Banyo ve bakım süngerleri, kişisel kullanım için şekillendirilmiş formlardan oluşur: oval ve kelebek formlu masajlı banyo süngerleri ile ele geçirilerek kullanılan masajlı banyo eldiveni.": [
     "data:categories"
   ],
-  "Banyo ve bakım, oto ve ev–mutfak kullanımına yönelik oval, kelebek ve özel kesim formlar, ürün formunun kullanım şekliyle birlikte değerlendirilebildiği seçenekler sunar.": [
-    "data:categories"
-  ],
   "Banyo ve yüz bakımı": [
     "data:categories"
   ],
@@ -794,7 +805,7 @@
     "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
   "BENZER ÜRÜNLER": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx"
   ],
   "Beyaz": [
     "data:categories"
@@ -815,13 +826,14 @@
     "src/app/[lang]/kalite/[slug]/page.tsx"
   ],
   "Bilgi alın": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx",
     "src/components/products/ShopProductCard.tsx"
   ],
   "BİLGİ ALIN": [
     "src/app/[lang]/kalite/[slug]/page.tsx",
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx",
-    "src/app/[lang]/urunler/[kategori]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/page.tsx"
   ],
   "Bilgiyi paylaşmak, birbirini dinlemek ve ortak amaçlara birlikte katkıda bulunmak.": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
@@ -884,6 +896,9 @@
   "Bu grupta temizlik rutininin yanında evde farklı ihtiyaçlara eşlik eden ürünler yer alır: bulaşıkların süzülmesi için kurutma süngeri ve bulaşık altlığı, yalnızca su ile ıslatılarak kullanılan melamin lekesil sünger, buzdolabı rafları için küf matı ve kapı altındaki boşluğu kapatan kendinden yapışkanlı eşik süngeri.": [
     "data:categories"
   ],
+  "Bu grupta zorlu kirler için ovma fiberi ve ovma teli ile banyo ve bakım, oto ve ev–mutfak kullanımına yönelik özel formlu ve selülozik süngerler yer alır.": [
+    "data:categories"
+  ],
   "Bu metin sayfa görünümünü değerlendirmek için geçici bilgilerle yayımlanmıştır ve henüz hukuk onayı almamıştır.": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
   ],
@@ -910,6 +925,16 @@
   ],
   "Bulaşık süngeri ve yer bezi üretimi kapsamında": [
     "data:quality"
+  ],
+  "Bulaşık süngerleri": [
+    "data:capabilities"
+  ],
+  "Bulaşık Süngerleri": [
+    "data:categories",
+    "data:privateLabel"
+  ],
+  "Bulaşık süngerleri, yüzeyle temas eden katman ve elde kullanımı destekleyen gövde formuyla farklı uygulamalara uyum sağlayan seçenekler sunar.": [
+    "data:categories"
   ],
   "Bulaşık süngerlerinin ve ovma fiberlerinin ovucu yüzeyini oluşturan non-woven ovucu keçeyi kendi tesisimizde üretiyoruz.": [
     "data:capabilities"
@@ -1080,10 +1105,17 @@
     "src/components/contact/ContactForm.tsx"
   ],
   "DİĞER KATEGORİLER": [
-    "src/app/[lang]/urunler/[kategori]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx"
+  ],
+  "Diğer ürün gruplarımız.": [
+    "src/app/[lang]/urunler/[grup]/page.tsx"
   ],
   "Diğer ürün gruplarını inceleyin.": [
-    "src/app/[lang]/urunler/[kategori]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx"
+  ],
+  "Diğer Ürünler": [
+    "data:categories",
+    "data:privateLabel"
   ],
   "Dikkat, disiplin ve tutarlılık.": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -1106,13 +1138,6 @@
   "Doğal lif görünümlü yüzeye sahip natürel bulaşık süngeri ve selülozik konfor süngeri.": [
     "data:categories"
   ],
-  "Doğal Ürünler": [
-    "data:categories",
-    "data:privateLabel"
-  ],
-  "Doğal Ürünler grubunda doğal lif görünümlü yüzeye sahip natürel bulaşık süngeri ile selülozik süngerden üretilen bulaşık, banyo ve makyaj temizleme süngerleri yer alır.": [
-    "data:categories"
-  ],
   "Doğaya atılmış PET şişelerden çıkan liflerin beyaz polyester yalıtım rulosuna dönüşümünü gösteren görsel": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
@@ -1124,6 +1149,18 @@
   ],
   "Dosyanın içeriği PDF, DOC veya DOCX biçimiyle uyuşmuyor. Lütfen CV dosyanızı kontrol edip yeniden seçin.": [
     "src/lib/apply-validation.ts"
+  ],
+  "Dökme Sarı Sünger Bez": [
+    "data:categories"
+  ],
+  "Dökme sarı sünger bez görseli": [
+    "data:categories"
+  ],
+  "Dökme Sarı Temizlik Bezi": [
+    "data:categories"
+  ],
+  "Dökme sarı temizlik bezi görseli": [
+    "data:categories"
   ],
   "Dört alanda ortak sorumluluk.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -1161,7 +1198,7 @@
   "Düz ve çiçek baskılı temizlik bezi ruloları": [
     "data:categories"
   ],
-  "Düz ve oluklu biçimler, file kaplı Ultra Parlak sünger ve endüstriyel boylar kullanım alışkanlığına göre değerlendirilebilir. Natürel ve selülozik bulaşık süngerleri Doğal Ürünler grubunda yer alır.": [
+  "Düz ve oluklu biçimler, file kaplı Ultra Parlak sünger, endüstriyel boylar ile natürel ve selülozik bulaşık süngerleri kullanım alışkanlığına göre değerlendirilebilir.": [
     "data:categories"
   ],
   "Düz ve oluklu formlar": [
@@ -1170,6 +1207,10 @@
   "Düz, baskılı ve mikro lifli": [
     "data:capabilities",
     "data:categories"
+  ],
+  "Düz, oluklu, file kaplı, endüstriyel, natürel ve selülozik bulaşık süngerleri.": [
+    "data:categories",
+    "data:privateLabel"
   ],
   "düzeltme, silme veya yok etme işlemlerinin aktarım yapılan kişilere bildirilmesini isteme,": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
@@ -1324,12 +1365,11 @@
   "Farklı günlük temizlik uygulamalarına eşlik eden katlanmış bez biçimi.": [
     "data:categories"
   ],
-  "Farklı kullanım alanları için sünger seçenekleri.": [
-    "data:categories",
-    "data:privateLabel"
-  ],
   "Farklı kullanım ihtiyaçlarına yönelik temizlik ürünlerimizi ve kendi ürettiğimiz hammaddeleri inceleyin.": [
     "src/app/[lang]/urunler/page.tsx"
+  ],
+  "Farklı plaka ölçüleri": [
+    "data:categories"
   ],
   "Farklı renk seçenekleriyle sunulan, mutfak ve yüzey temizliğinde etkili ovma sağlayan lifli keçe.": [
     "data:categories"
@@ -1360,6 +1400,9 @@
   ],
   "Form için JavaScript gereklidir. Telefon veya e-posta bağlantılarıyla bize ulaşabilirsiniz.": [
     "src/components/contact/ContactForm.tsx"
+  ],
+  "Formlu ve kesilmiş keçe": [
+    "data:categories"
   ],
   "Formlu ve Kesilmiş Keçe": [
     "data:categories"
@@ -1415,6 +1458,9 @@
   "Geniş ve Dar En Rulo Keçe": [
     "data:categories"
   ],
+  "Geniş ve dar en seçenekleri": [
+    "data:categories"
+  ],
   "Geri bildirim": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
@@ -1459,11 +1505,22 @@
     "data:categories",
     "src/components/products/Swatch.tsx"
   ],
+  "Gramaj, en, renk ve rulo boyu gibi özellikler ihtiyaca göre birlikte değerlendirilir.": [
+    "data:productGroups"
+  ],
+  "Gramaj, renk, desen ve ölçü ihtiyaca göre birlikte değerlendirilir.": [
+    "data:categories"
+  ],
   "Gramaja göre (tabloya bakın)": [
     "data:categories"
   ],
   "Gratis": [
     "data:privateLabel"
+  ],
+  "Grubu inceleyin": [
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/page.tsx",
+    "src/app/[lang]/urunler/page.tsx"
   ],
   "Grup çatısı": [
     "data:corporate"
@@ -1511,6 +1568,9 @@
   ],
   "Hammaddeden ambalajlı ürüne: non-woven keçe ve temizlik bezi üretimi, laminasyon, kesim, converting ve paketleme adımlarını kendi üretimimizde bir araya getiriyoruz.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
+  ],
+  "Hammaddeler": [
+    "data:productGroups"
   ],
   "Haritada göster": [
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
@@ -1561,6 +1621,9 @@
     "data:quality"
   ],
   "Inox Keçe": [
+    "data:categories"
+  ],
+  "Inox keçe plakası": [
     "data:categories"
   ],
   "INTERN": [
@@ -1650,7 +1713,8 @@
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx",
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx",
     "src/app/[lang]/surdurulebilirlik/page.tsx",
-    "src/app/[lang]/urunler/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/page.tsx",
     "src/app/[lang]/urunler/page.tsx"
   ],
   "İlgili kişinin hakları": [
@@ -1834,9 +1898,6 @@
   "KATALOGLAR": [
     "src/app/[lang]/kataloglar/page.tsx"
   ],
-  "KATEGORİLER": [
-    "src/app/[lang]/urunler/page.tsx"
-  ],
   "Kategoriye göre filtrele": [
     "src/components/products/SkuSearch.tsx"
   ],
@@ -1844,6 +1905,9 @@
     "src/components/ui/CategoryCard.tsx"
   ],
   "Katlanmış çok amaçlı temizlik bezleri": [
+    "data:categories"
+  ],
+  "Katlanmış ve rulo halinde temizlik bezleri": [
     "data:categories"
   ],
   "Kavrama oluklu gövde": [
@@ -1867,6 +1931,9 @@
   "Keçe Lamineli Sünger Plakası": [
     "data:categories"
   ],
+  "Keçe Plakaları": [
+    "data:categories"
+  ],
   "Keçe rengi aşağıdaki seçeneklerden belirlenebilir. Kod, seri ve koli içi adetle birlikte verilmiştir.": [
     "data:categories"
   ],
@@ -1877,7 +1944,7 @@
     "data:categories"
   ],
   "KEÇE RENKLERİ": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx"
   ],
   "Keçeler 250–1000 gr/m² aralığında, yirmiye yakın renkte üretilir; 1,02 m standart en ile 2 m geniş ve 40–68 cm dar enlerde rulo, plaka ya da kesilmiş form olarak hazırlanır. Kendi ürünlerimizde kullanıldığı gibi, farklı ürünler geliştiren üreticilere de tedarik edilir.": [
     "data:capabilities"
@@ -1891,8 +1958,14 @@
   "Kendi adını taşıyan markanın yanı sıra STAR ve Blues markalarıyla bulaşık, banyo ve oto süngerleri üretir. Mikrofiber temizlik bezleri, ovucu keçeler ve çelik ovma telleri ile geniş bir evsel ve endüstriyel temizlik ürün gamı sunar.": [
     "data:corporate"
   ],
-  "Kendi tesisimizde ürettiğimiz, rulo halinde non-woven temizlik bezi ve ovucu keçe ile plaka ürünler.": [
+  "Kendi ambalajınızda satışa uygun": [
     "data:categories"
+  ],
+  "Kendi markalarımızla ambalajlanan bulaşık süngerleri, temizlik bezleri ve diğer temizlik ürünleri.": [
+    "data:productGroups"
+  ],
+  "Kendi tesisimizde ürettiğimiz, rulo halinde non-woven temizlik bezi ve ovucu keçe.": [
+    "data:productGroups"
   ],
   "Kendinden yapışkanlı kapı eşik süngeri": [
     "data:categories"
@@ -1901,6 +1974,12 @@
     "data:categories"
   ],
   "Kesilmiş keçe parçası ve keçe lamineli bulaşık süngeri": [
+    "data:categories"
+  ],
+  "Kesilmiş ve Katlanmış Bezler": [
+    "data:categories"
+  ],
+  "Kesilmiş ve katlanmış bezler, perakende ambalajı olmadan toplu (dökme) olarak tedarik edilen temizlik bezi ve sünger bezlerdir; kendi ambalajında satış yapacak firmalar ve endüstriyel kullanıcılar için hazırlanır.": [
     "data:categories"
   ],
   "Kesilmiş yaprak": [
@@ -2002,15 +2081,12 @@
   "Köşesiz oval form": [
     "data:categories"
   ],
-  "Kullanım ihtiyacına göre şekillenen alternatifler.": [
-    "data:categories",
-    "data:privateLabel"
-  ],
   "Kullanım ihtiyacına göre şekillenen ürün grupları.": [
     "src/app/[lang]/urunler/page.tsx"
   ],
   "Kullanım ihtiyacınızı paylaşın; ürün grubu hakkında birlikte değerlendirme yapalım.": [
-    "src/app/[lang]/urunler/[kategori]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/page.tsx"
   ],
   "Kullanım ihtiyaçlarını ve verimlilik olanaklarını daha bütüncül değerlendirmek.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
@@ -2054,6 +2130,12 @@
   "Laminasyon": [
     "data:capabilities"
   ],
+  "Lamine Plakalar": [
+    "data:categories"
+  ],
+  "Lamine plakalar, keçe plakaları ile kesilmiş ve katlanmış bezler.": [
+    "data:productGroups"
+  ],
   "Lekesil Sünger 2'li (Sihirli Sünger)": [
     "data:categories"
   ],
@@ -2067,9 +2149,6 @@
     "data:categories"
   ],
   "Lekesil süngeri hassas ve parlak yüzeylerde kullanmadan önce görünmeyen küçük bir alanda deneme yapılması önerilir.": [
-    "data:categories"
-  ],
-  "Lif ve tel yapısı, yoğunluk ve form, kullanılacak yüzey ile kirin türüne göre değerlendirilir. İhtiyaca uygun seçeneği birlikte belirleyebiliriz.": [
     "data:categories"
   ],
   "Lokasyon": [
@@ -2273,13 +2352,6 @@
   "Natürel Bulaşık Süngeri 2'li: ürün": [
     "data:categories"
   ],
-  "Natürel bulaşık süngeri ile selülozik bulaşık, banyo ve bakım süngerleri.": [
-    "data:categories",
-    "data:privateLabel"
-  ],
-  "Natürel bulaşık süngeri kâğıt bantlı ambalajda; selülozik süngerler oval, dalgalı, yıldız ve çiçek gibi farklı formlarda sunulur.": [
-    "data:categories"
-  ],
   "Natürel bulaşık süngeri, doğal lif görünümlü ovucu yüzeyi sünger gövdeyle birleştirir ve kâğıt bantlı ambalajda 2'li olarak sunulur.": [
     "data:categories"
   ],
@@ -2397,6 +2469,13 @@
   "Ovma Fiberi 3'lü: ürün": [
     "data:categories"
   ],
+  "Ovma fiberi ve ovma teli": [
+    "data:capabilities"
+  ],
+  "Ovma fiberi ve ovma teli ile banyo, oto ve ev–mutfak kullanımına yönelik süngerler.": [
+    "data:categories",
+    "data:privateLabel"
+  ],
   "Ovma Teli": [
     "data:categories"
   ],
@@ -2406,7 +2485,7 @@
   "Ovucu Keçe": [
     "data:categories"
   ],
-  "Ovucu Keçe – Rulo ve Plaka": [
+  "Ovucu Keçe – Rulo": [
     "data:categories"
   ],
   "Ovucu keçe (ovma fiberi), sünger gövdesi olmadan doğrudan elde kullanılan lifli bir ovma malzemesidir; tezgâh, ocak ve tencere gibi yüzeylerdeki inatçı kirlere yöneliktir.": [
@@ -2415,10 +2494,16 @@
   "Ovucu keçe gramaj ve renk seçenekleri": [
     "data:categories"
   ],
+  "Ovucu Keçe Plakaları": [
+    "data:categories"
+  ],
   "Ovucu keçe plakası": [
     "data:capabilities"
   ],
   "Ovucu Keçe Plakası": [
+    "data:categories"
+  ],
+  "Ovucu keçe ve Inox keçe plakaları ile formlu ve kesilmiş keçe; farklı ölçü, gramaj ve renklerde.": [
     "data:categories"
   ],
   "Ovucu keçe yerine file kaplı yüzeye sahip bulaşık süngeri.": [
@@ -2427,21 +2512,14 @@
   "Ovucu keçe yüzey": [
     "data:categories"
   ],
+  "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara plaka, formlu veya kesilmiş olarak tedarik ediyoruz.": [
+    "data:categories"
+  ],
   "Ovucu keçeyi (ovma fiberi) kendi tesisimizde üretiyor; bulaşık süngeri, ovma fiberi ve benzeri ürünleri üreten firmalara rulo, plaka veya kesilmiş olarak tedarik ediyoruz.": [
     "data:categories"
   ],
   "Ovucu keçeyi sünger gövdeyle lamine ederek bulaşık süngerlerinin temelini oluşturan keçe lamineli sünger plakalarını hazırlıyoruz.": [
     "data:capabilities"
-  ],
-  "Ovucu materyaller": [
-    "data:capabilities"
-  ],
-  "Ovucu Materyaller": [
-    "data:categories",
-    "data:privateLabel"
-  ],
-  "Ovucu materyaller, yapışmış ve yanmış kalıntılar gibi zorlu kirlerde yüzeyle güçlü temas kurmaya yönelik ovucu keçe (ovma fiberi), ovma teli ve benzeri ovucu ürünleri kapsar.": [
-    "data:categories"
   ],
   "Ölçü": [
     "data:categories",
@@ -2450,8 +2528,14 @@
   "ölçü {size}": [
     "src/components/products/format.ts"
   ],
+  "Ölçü, adet ve sevkiyat şekli ihtiyaca göre birlikte değerlendirilir.": [
+    "data:categories"
+  ],
   "Ölçü, form ve kesim şekli kullanılacak ürüne göre birlikte belirlenir.": [
     "data:capabilities"
+  ],
+  "Ölçü, gramaj, renk ve adet ihtiyaca göre birlikte değerlendirilir.": [
+    "data:productGroups"
   ],
   "Ölçüye göre kesime uygun": [
     "data:capabilities",
@@ -2481,29 +2565,26 @@
   "Özel Bulaşık Süngerleri": [
     "data:categories"
   ],
-  "Özel Formlu Süngerler": [
-    "data:categories",
-    "data:privateLabel"
-  ],
-  "Özel formlu süngerler, standart dikdörtgen biçimlerin dışında farklı tutuş ve yüzey temas ihtiyaçlarına yönelik form alternatiflerini kapsar.": [
-    "data:categories"
-  ],
   "ÖZEL MARKA (PL) ÜRETİMİ": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
   "Özel marka üretimi": [
     "data:capabilities",
+    "src/app/[lang]/urunler/[grup]/page.tsx",
     "src/app/[lang]/urunler/page.tsx"
   ],
   "Özel Marka Üretimi": [
-    "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
-    "src/lib/navigation.ts"
-  ],
-  "ÖZEL MARKA ÜRETİMİ": [
-    "src/app/[lang]/urunler/page.tsx"
+    "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
   "Özel marka üretimi yaptığımız zincirler": [
     "src/components/products/PrivateLabel.tsx"
+  ],
+  "Özel Markalar": [
+    "src/app/[lang]/urunler/[grup]/page.tsx",
+    "src/lib/navigation.ts"
+  ],
+  "ÖZEL MARKALAR": [
+    "src/app/[lang]/urunler/page.tsx"
   ],
   "Özel ölçü, form, ambalaj ya da hammadde talepleriniz için ekibimizle iletişime geçin.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
@@ -2543,6 +2624,9 @@
   ],
   "Perakende zincirlerinin kendi markalarıyla raflarda yer alan temizlik süngeri, bez ve ovucu ürünleri üretiyoruz.": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
+  ],
+  "Perakende zincirlerinin kendi markalarıyla temizlik ürünleri üretiyoruz.": [
+    "src/app/[lang]/urunler/[grup]/page.tsx"
   ],
   "Perakende zincirlerinin kendi markalarıyla.": [
     "src/app/[lang]/urunler/page.tsx"
@@ -2589,10 +2673,7 @@
   "Plaka ölçüsü": [
     "data:categories"
   ],
-  "Plaka ve kesilmiş form": [
-    "data:categories"
-  ],
-  "Plaka ve Rulo Ürünler": [
+  "Plaka ölçüsü, gramaj ve renk ihtiyaca göre birlikte değerlendirilir. Her gramajda üretilebilen renkler aşağıdaki tabloda yer alır.": [
     "data:categories"
   ],
   "Plakalar kendi ürünlerimizde kullanılmanın yanı sıra, istenen ölçüye göre kesilmek üzere tabaka hammadde olarak da tedarik edilebilir. Keçe rengi, sünger rengi ve kalınlık ihtiyaca göre birlikte değerlendirilir.": [
@@ -2627,7 +2708,7 @@
     "src/components/products/Swatch.tsx"
   ],
   "RENK VE GRAMAJ": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx"
   ],
   "Renk ve kalınlık seçenekleri": [
     "data:categories"
@@ -2659,6 +2740,9 @@
   "Rulo formunda sunulan dokulu temizlik bezi seçeneği.": [
     "data:categories"
   ],
+  "Rulo Keçeler": [
+    "data:categories"
+  ],
   "Rulo non-woven temizlik bezi": [
     "data:capabilities"
   ],
@@ -2669,6 +2753,9 @@
     "data:categories"
   ],
   "Rulo Temizlik Bezi": [
+    "data:categories"
+  ],
+  "Rulo Temizlik Bezleri": [
     "data:categories"
   ],
   "Rulo temizlik bezleri aşağıdaki gramaj ve renk kombinasyonlarıyla üretilebilir. Baskılı ve desenli seçenekler ağırlıklı olarak 100–160 gr/m² aralığındadır.": [
@@ -2777,9 +2864,6 @@
     "src/app/[lang]/layout.tsx",
     "src/app/[lang]/page.tsx"
   ],
-  "Saniteks temizlik süngerleri, temizlik bezleri, ovucu materyaller, özel formlu süngerler, doğal ürünler ile rulo non-woven temizlik bezi ve ovucu keçe ürün gruplarını keşfedin.": [
-    "src/app/[lang]/urunler/page.tsx"
-  ],
   "Saniteks üretim kabiliyetleri: non-woven keçe üretimi, non-woven temizlik bezi üretimi, laminasyon, sünger kesim ve şekillendirme, converting ve paketleme.": [
     "src/app/[lang]/kabiliyetler/page.tsx"
   ],
@@ -2788,6 +2872,9 @@
   ],
   "Saniteks ürün kataloglarını yayımlandıklarında görüntüleyin veya PDF olarak indirin.": [
     "src/app/[lang]/kataloglar/page.tsx"
+  ],
+  "Saniteks ürünleri: Sanitex bulaşık süngerleri ve temizlik bezleri, lamine ve keçe plakalar, kesilmiş bezler, rulo non-woven temizlik bezi ve ovucu keçe ile özel marka üretimi.": [
+    "src/app/[lang]/urunler/page.tsx"
   ],
   "Saniteks ürünlerinin üretimine ilişkin ISO 9001 kalite yönetim sistemi belgesi.": [
     "data:quality"
@@ -2811,7 +2898,7 @@
     "data:quality"
   ],
   "Saniteks, temizlik ürünlerinde kullanılan non-woven temizlik bezi ve ovucu keçeyi kendi tesisinde rulo halinde üretir. Bu ruloları farklı ürünler geliştiren üreticilere de tedarik ediyoruz.": [
-    "data:categories"
+    "data:productGroups"
   ],
   "Saniteks; A101, BİM, FİLE, ŞOK, Metro, Gratis, CarrefourSA ve Koçtaş için zincirlerin kendi markalarıyla temizlik süngeri, bez ve ovucu ürünler üretir.": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
@@ -2831,6 +2918,15 @@
   "Saniteks’te Çalışmak": [
     "src/app/[lang]/insan-kaynaklari/page.tsx"
   ],
+  "Sanitex ambalajlı bulaşık süngeri, temizlik bezi, ovma fiberi ve banyo süngeri paketleri": [
+    "data:productGroups"
+  ],
+  "Sanitex başta olmak üzere kendi markalarımızla ambalajlanan bulaşık süngerleri, temizlik bezleri ve diğer temizlik ürünlerimiz bu grupta yer alır.": [
+    "data:productGroups"
+  ],
+  "Sanitex Ürünleri": [
+    "data:productGroups"
+  ],
   "Sarı": [
     "data:categories"
   ],
@@ -2838,7 +2934,8 @@
     "data:capabilities"
   ],
   "Sarı sünger ve yeşil ovucu keçe lamineli plakaların üzerinde çalışan otomatik robot kafası": [
-    "data:capabilities"
+    "data:capabilities",
+    "data:categories"
   ],
   "Sarı, beyaz, mavi, pembe ve antrasit non-woven temizlik bezi ruloları, uçları açılmış": [
     "data:categories"
@@ -2856,7 +2953,7 @@
     "data:categories"
   ],
   "Sarı, mavi, pembe ve antrasit non-woven temizlik bezi ruloları, yeşil, mor ve natürel keçe ruloları ile üst üste keçe plakaları": [
-    "data:categories"
+    "data:productGroups"
   ],
   "Satın alma yeri ve tarihi": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -3290,14 +3387,6 @@
   "Taslak ön izleme:": [
     "src/app/[lang]/kvkk-aydinlatma-metni/page.tsx"
   ],
-  "Taş basamaklar üzerinde mor, pembe, turuncu, açık yeşil ve yeşil ovma fiberleri ile siyah ve yeşil ovma fiberi desteleri": [
-    "data:categories",
-    "data:privateLabel"
-  ],
-  "Taş basamaklar üzerinde natürel bulaşık süngeri, selülozik oval sünger, konfor süngeri ve çiçek kesimli selülozik süngerler": [
-    "data:categories",
-    "data:privateLabel"
-  ],
   "Taş basamaklar üzerinde oto süngeri, masajlı oval banyo süngeri, masajlı kelebek süngerler ve renkli bulaşık kurutma süngerleri": [
     "data:categories",
     "data:privateLabel"
@@ -3361,6 +3450,9 @@
   "Temizlik bezi gramaj ve renk seçenekleri": [
     "data:categories"
   ],
+  "Temizlik bezi ve sünger bez": [
+    "data:categories"
+  ],
   "Temizlik bezi, yer bezi ve mop bezinde kullanılan non-woven (dokusuz) bezi kendi tesisimizde rulo halinde üretiyoruz.": [
     "data:capabilities"
   ],
@@ -3377,24 +3469,11 @@
   "Temizlik ihtiyaçlarına odaklanan ürünler. Birlikte şekillenen çözümler.": [
     "data:siteText"
   ],
-  "Temizlik rutinlerinden farklı uygulama alanlarına uzanan temel ürün gruplarımız.": [
-    "src/app/[lang]/urunler/page.tsx"
-  ],
-  "Temizlik süngerleri": [
-    "data:capabilities"
-  ],
-  "Temizlik Süngerleri": [
-    "data:categories",
-    "data:privateLabel"
-  ],
   "temizlik süngerleri, temizlik bezleri, ovucu materyaller ve özel formlu süngerler": [
     "src/app/[lang]/kurumsal/hakkinda/page.tsx"
   ],
   "Temizlik süngerleri, temizlik bezleri, ovucu materyaller ve özel formlu süngerler.": [
     "data:corporate"
-  ],
-  "Temizlik süngerleri, yüzeyle temas eden katman ve elde kullanımı destekleyen gövde formuyla farklı uygulamalara uyum sağlayan seçenekler sunar.": [
-    "data:categories"
   ],
   "TEMPORARY": [
     "data:careers"
@@ -3427,7 +3506,7 @@
     "data:categories"
   ],
   "Tüm {category}": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx"
   ],
   "Tüm faaliyetlerimiz “Toplam Kalite Sorumluluğu” bilinciyle sürdürülür ve geliştirilir.": [
     "data:quality"
@@ -3440,7 +3519,7 @@
     "src/components/products/SkuSearch.tsx"
   ],
   "Tümünü görün": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx"
   ],
   "Ultech Ulaşım Araçları": [
     "data:corporate"
@@ -3477,6 +3556,7 @@
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx"
   ],
   "Üretim hattında ilerleyen bulaşık süngerleri": [
+    "src/app/[lang]/urunler/[grup]/page.tsx",
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
   ],
   "Üretim hattında ilerleyen sarı gövdeli, yeşil keçeli bulaşık süngerleri": [
@@ -3546,6 +3626,10 @@
   "Ürün bilgilerine düzenli ve kolay erişim.": [
     "src/app/[lang]/kataloglar/page.tsx"
   ],
+  "ÜRÜN GRUBU": [
+    "src/app/[lang]/urunler/[grup]/page.tsx",
+    "src/app/[lang]/urunler/page.tsx"
+  ],
   "Ürün grupları ve mevcut dokümanlar hakkında bilgi almak için ekibimize ulaşın.": [
     "src/app/[lang]/kataloglar/page.tsx"
   ],
@@ -3558,11 +3642,11 @@
   "Ürün gruplarımıza ilişkin yayımlanan katalog ve dokümanlara bu sayfadan ulaşabilirsiniz.": [
     "src/app/[lang]/kataloglar/page.tsx"
   ],
-  "Ürün gruplarımızı keşfedin.": [
-    "src/app/[lang]/urunler/page.tsx"
+  "Ürün gruplarını inceleyin.": [
+    "src/app/[lang]/urunler/[grup]/page.tsx"
   ],
   "ÜRÜN HAKKINDA": [
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx"
   ],
   "Ürün ihtiyaçlarınız ve kurumsal iş birliği olanakları için ekibimizle iletişime geçin.": [
     "src/app/[lang]/kurumsal/grup-sirketleri/page.tsx"
@@ -3572,9 +3656,6 @@
   ],
   "ÜRÜN KATALOĞU": [
     "src/app/[lang]/urunler/page.tsx"
-  ],
-  "ÜRÜN KATEGORİSİ": [
-    "src/app/[lang]/urunler/[kategori]/page.tsx"
   ],
   "Ürün kodu": [
     "src/components/products/format.ts"
@@ -3586,10 +3667,13 @@
     "src/app/[lang]/urunler/page.tsx"
   ],
   "Ürün listesi": [
-    "src/app/[lang]/urunler/[kategori]/page.tsx"
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx"
   ],
   "Ürün ölçüsü": [
     "src/components/products/format.ts"
+  ],
+  "Ürün ölçüsü, paket içeriği ve koli bilgileri her ürünün kendi sayfasında yer alır.": [
+    "data:productGroups"
   ],
   "Ürün seçiminde dikkatli bir değerlendirme.": [
     "src/app/[lang]/urunler/page.tsx"
@@ -3614,11 +3698,15 @@
     "data:mainNav",
     "src/app/[lang]/kurumsal/uretim-tesisleri/page.tsx",
     "src/app/[lang]/not-found.tsx",
-    "src/app/[lang]/urunler/[kategori]/[urun]/page.tsx",
-    "src/app/[lang]/urunler/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/[kategori]/[urun]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/[kategori]/page.tsx",
+    "src/app/[lang]/urunler/[grup]/page.tsx",
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx",
     "src/app/[lang]/urunler/page.tsx",
     "src/i18n/server.ts"
+  ],
+  "ÜRÜNLER": [
+    "src/app/[lang]/urunler/[grup]/page.tsx"
   ],
   "ÜRÜNLER HAKKINDA": [
     "src/app/[lang]/urunler/page.tsx"
@@ -3631,9 +3719,6 @@
   ],
   "Ürünleri tekli paketten 12'li askılı karta kadar farklı ambalajlarda hazırlıyoruz.": [
     "data:capabilities"
-  ],
-  "Ürünlerimiz rulo ve plaka formunda hazırlanabilir. Gramaj, kalınlık, renk ve ölçü gibi özellikler ihtiyaca göre birlikte değerlendirilir.": [
-    "data:categories"
   ],
   "Ürünlerimiz, iş birliği olanakları ve genel sorularınız için bizimle iletişime geçin.": [
     "src/app/[lang]/iletisim/page.tsx"
@@ -3650,6 +3735,9 @@
   "Ürünlerimizin üretimi, ISO 9001 kalite yönetim sistemi standardı çerçevesinde yürütülür.": [
     "data:quality"
   ],
+  "Ürünün formu, yapısı ve kullanım alanı birlikte değerlendirilerek ihtiyaca uygun seçenek belirlenebilir.": [
+    "data:categories"
+  ],
   "Ürünün kullanım amacına uygunluğunu ve süreçteki iyileştirme alanlarını değerlendirmek.": [
     "src/app/[lang]/surdurulebilirlik/page.tsx"
   ],
@@ -3660,7 +3748,8 @@
     "data:categories"
   ],
   "Üst üste yerleştirilmiş tabaka hammaddeler": [
-    "data:categories"
+    "data:categories",
+    "data:productGroups"
   ],
   "Üzerinde tava ve tencere bulunan, zemine serilmiş beyaz Inox keçe plakası": [
     "data:categories"
@@ -3706,6 +3795,12 @@
   ],
   "Yaprak sayısı": [
     "data:categories"
+  ],
+  "Yarı Mamuller": [
+    "data:productGroups"
+  ],
+  "Yarı mamuller, temizlik ürünleri üreten ve kendi ambalajında satış yapan firmalar için hazırladığımız plaka ve bez ürünlerdir.": [
+    "data:productGroups"
   ],
   "Yarına, bugünden bir özen.": [
     "src/app/[lang]/kalite/[slug]/page.tsx"
@@ -3813,10 +3908,6 @@
   ],
   "Zincir adları ve logoları ilgili şirketlerin tescilli markalarıdır ve izinleriyle kullanılmaktadır.": [
     "src/app/[lang]/urunler/ozel-marka-uretimi/page.tsx"
-  ],
-  "Zorlu kirler için ovucu keçe ve ovma teli seçenekleri.": [
-    "data:categories",
-    "data:privateLabel"
   ],
   "zorunlu": [
     "src/components/careers/ApplicationForm.tsx",
