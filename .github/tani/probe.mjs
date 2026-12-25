@@ -32,3 +32,6 @@ for (const u of ["/urunler", "/urunler/sanitex-urunleri", "/urunler/yari-mamulle
   const h = await (await get(u)).text();
   console.log("page", u, "h1:", (h.match(/<h1[^>]*>(.*?)<\/h1>/s) || [])[1]?.replace(/<[^>]+>/g, ""), "| Doğal Ürünler:", h.includes("Doğal Ürünler"));
 }
+for (const s of ["/images/products/sanitex-urunleri-paketler.webp", "/images/products/kesilmis-katlanmis-bezler.webp", "/_next/image?url=%2Fimages%2Fproducts%2Fsanitex-urunleri-paketler.webp&w=1080&q=75", "/_next/image?url=%2Fimages%2Fproducts%2Fkesilmis-katlanmis-bezler.webp&w=640&q=75"]) {
+  const r = await get(s); console.log("asset", r.status, r.headers.get("content-type"), s);
+}
